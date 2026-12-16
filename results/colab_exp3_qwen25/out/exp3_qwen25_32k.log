@@ -1,0 +1,65 @@
+download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json (download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json: <urlopen error [Errno -2] Name or service not known>)
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   0%|          | 1/434 [00:01<09:08,  1.27s/it]Loading weights:   9%|▉         | 40/434 [00:01<00:09, 39.83it/s]Loading weights:  14%|█▍        | 61/434 [00:01<00:06, 55.90it/s]Loading weights:  18%|█▊        | 78/434 [00:01<00:06, 58.42it/s]Loading weights:  21%|██        | 91/434 [00:01<00:05, 63.58it/s]Loading weights:  24%|██▎       | 103/434 [00:02<00:04, 69.78it/s]Loading weights:  26%|██▋       | 114/434 [00:02<00:04, 69.08it/s]Loading weights:  29%|██▊       | 124/434 [00:02<00:06, 46.59it/s]Loading weights:  30%|███       | 132/434 [00:03<00:08, 37.43it/s]Loading weights:  32%|███▏      | 138/434 [00:03<00:10, 27.46it/s]Loading weights:  34%|███▍      | 147/434 [00:03<00:10, 27.27it/s]Loading weights:  35%|███▍      | 151/434 [00:04<00:12, 22.27it/s]Loading weights:  37%|███▋      | 159/434 [00:04<00:10, 26.99it/s]Loading weights:  38%|███▊      | 163/434 [00:04<00:12, 21.48it/s]Loading weights:  39%|███▉      | 171/434 [00:05<00:12, 21.85it/s]Loading weights:  40%|████      | 174/434 [00:05<00:14, 17.49it/s]Loading weights:  42%|████▏     | 183/434 [00:05<00:10, 24.21it/s]Loading weights:  43%|████▎     | 187/434 [00:05<00:12, 19.57it/s]Loading weights:  45%|████▍     | 195/434 [00:06<00:11, 20.61it/s]Loading weights:  46%|████▌     | 198/434 [00:06<00:14, 16.58it/s]Loading weights:  48%|████▊     | 207/434 [00:06<00:09, 23.57it/s]Loading weights:  49%|████▊     | 211/434 [00:07<00:11, 19.53it/s]Loading weights:  50%|█████     | 219/434 [00:07<00:10, 20.95it/s]Loading weights:  51%|█████     | 222/434 [00:07<00:12, 16.55it/s]Loading weights:  53%|█████▎    | 231/434 [00:08<00:08, 23.05it/s]Loading weights:  54%|█████▍    | 234/434 [00:08<00:11, 17.85it/s]Loading weights:  56%|█████▌    | 243/434 [00:08<00:09, 20.61it/s]Loading weights:  57%|█████▋    | 246/434 [00:09<00:11, 16.59it/s]Loading weights:  59%|█████▉    | 255/434 [00:09<00:07, 23.08it/s]Loading weights:  59%|█████▉    | 258/434 [00:09<00:09, 17.84it/s]Loading weights:  62%|██████▏   | 267/434 [00:09<00:08, 20.87it/s]Loading weights:  62%|██████▏   | 270/434 [00:10<00:09, 16.67it/s]Loading weights:  64%|██████▍   | 279/434 [00:10<00:06, 23.20it/s]Loading weights:  65%|██████▍   | 282/434 [00:10<00:08, 17.82it/s]Loading weights:  67%|██████▋   | 291/434 [00:11<00:07, 19.79it/s]Loading weights:  68%|██████▊   | 294/434 [00:11<00:09, 15.26it/s]Loading weights:  70%|██████▉   | 303/434 [00:11<00:06, 20.80it/s]Loading weights:  71%|███████   | 306/434 [00:12<00:08, 15.62it/s]Loading weights:  73%|███████▎  | 315/434 [00:12<00:06, 17.77it/s]Loading weights:  73%|███████▎  | 318/434 [00:13<00:08, 14.23it/s]Loading weights:  75%|███████▌  | 327/434 [00:13<00:05, 19.82it/s]Loading weights:  76%|███████▌  | 330/434 [00:13<00:06, 16.40it/s]Loading weights:  78%|███████▊  | 339/434 [00:13<00:04, 20.25it/s]Loading weights:  79%|███████▉  | 342/434 [00:14<00:05, 16.28it/s]Loading weights:  81%|████████  | 351/434 [00:14<00:03, 22.65it/s]Loading weights:  82%|████████▏ | 354/434 [00:14<00:04, 17.45it/s]Loading weights:  84%|████████▎ | 363/434 [00:15<00:03, 20.29it/s]Loading weights:  84%|████████▍ | 366/434 [00:15<00:04, 16.36it/s]Loading weights:  86%|████████▋ | 375/434 [00:15<00:02, 22.86it/s]Loading weights:  87%|████████▋ | 378/434 [00:16<00:03, 17.76it/s]Loading weights:  89%|████████▉ | 387/434 [00:16<00:02, 20.40it/s]Loading weights:  90%|████████▉ | 390/434 [00:16<00:02, 16.47it/s]Loading weights:  92%|█████████▏| 399/434 [00:17<00:01, 23.29it/s]Loading weights:  93%|█████████▎| 403/434 [00:17<00:01, 19.00it/s]Loading weights:  95%|█████████▍| 411/434 [00:17<00:01, 20.20it/s]Loading weights:  95%|█████████▌| 414/434 [00:18<00:01, 16.23it/s]Loading weights:  97%|█████████▋| 423/434 [00:18<00:00, 22.98it/s]Loading weights:  98%|█████████▊| 426/434 [00:18<00:00, 17.89it/s]Loading weights: 100%|██████████| 434/434 [00:18<00:00, 23.32it/s]
+[04:22:17] Exp3 real-weights parity gate PASS: {'n_tokens': 256, 'field_n_wells': 0, 'full_vs_native': {'max_abs_logit_diff': 0.18359, 'kl_mean': 1.1e-06, 'top1_agree': 1.0}, 'sgf_vs_native': {'max_abs_logit_diff': 0.28125, 'kl_mean': 1.3e-06, 'top1_agree': 1.0}, 'sgf_vs_full': {'max_abs_logit_diff': 0.125, 'kl_mean': 7e-07, 'top1_agree': 1.0}}
+[04:22:18] Exp3 start: model=/tmp/nb43 anchor=88 tasks=['vt', 'vt_essay', 'cwe', 'fwe', 'qa_1', 'qa_2'] n=10 budget_s=8931.0
+[04:22:42] Exp3 vt       #10 (22.0s): rag= 80.0 mask= 60.0 sgf= 80.0 orb_c4=100.0 orb_rs=100.0
+[04:23:03] Exp3 vt       #11 (21.37s): rag= 80.0 mask=100.0 sgf= 20.0 orb_c4= 80.0 orb_rs=100.0
+[04:23:24] Exp3 vt       #12 (20.94s): rag=100.0 mask=100.0 sgf= 60.0 orb_c4=100.0 orb_rs=100.0
+[04:23:46] Exp3 vt       #13 (22.14s): rag= 80.0 mask=100.0 sgf= 60.0 orb_c4=100.0 orb_rs=100.0
+[04:24:09] Exp3 vt       #14 (22.76s): rag= 80.0 mask= 80.0 sgf= 20.0 orb_c4= 40.0 orb_rs= 40.0
+[04:24:32] Exp3 vt       #15 (22.39s): rag=100.0 mask= 80.0 sgf= 80.0 orb_c4= 60.0 orb_rs= 60.0
+[04:24:54] Exp3 vt       #16 (22.38s): rag= 80.0 mask= 60.0 sgf= 60.0 orb_c4= 60.0 orb_rs= 60.0
+[04:25:16] Exp3 vt       #17 (21.89s): rag= 80.0 mask= 80.0 sgf= 60.0 orb_c4=100.0 orb_rs=100.0
+[04:25:38] Exp3 vt       #18 (22.56s): rag=100.0 mask=100.0 sgf=100.0 orb_c4=100.0 orb_rs=100.0
+[04:26:01] Exp3 vt       #19 (22.15s): rag= 80.0 mask=100.0 sgf= 80.0 orb_c4=100.0 orb_rs=100.0
+[04:26:25] Exp3 vt_essay #10 (21.52s): rag= 80.0 mask=100.0 sgf=  0.0 orb_c4= 60.0 orb_rs= 60.0
+[04:26:47] Exp3 vt_essay #11 (21.81s): rag= 80.0 mask= 80.0 sgf=  0.0 orb_c4= 60.0 orb_rs= 60.0
+[04:27:09] Exp3 vt_essay #12 (22.38s): rag=100.0 mask=100.0 sgf=  0.0 orb_c4= 60.0 orb_rs= 60.0
+[04:27:31] Exp3 vt_essay #13 (21.73s): rag= 80.0 mask= 40.0 sgf= 40.0 orb_c4= 40.0 orb_rs= 40.0
+[04:27:53] Exp3 vt_essay #14 (21.97s): rag= 80.0 mask=100.0 sgf=  0.0 orb_c4= 60.0 orb_rs= 40.0
+[04:28:15] Exp3 vt_essay #15 (22.18s): rag=100.0 mask= 80.0 sgf= 40.0 orb_c4= 60.0 orb_rs= 60.0
+[04:28:38] Exp3 vt_essay #16 (22.34s): rag= 80.0 mask= 60.0 sgf=  0.0 orb_c4= 60.0 orb_rs= 60.0
+[04:28:59] Exp3 vt_essay #17 (21.95s): rag=100.0 mask=100.0 sgf=  0.0 orb_c4=100.0 orb_rs= 40.0
+[04:29:21] Exp3 vt_essay #18 (21.13s): rag=100.0 mask= 20.0 sgf=  0.0 orb_c4= 60.0 orb_rs= 60.0
+[04:29:43] Exp3 vt_essay #19 (22.21s): rag= 40.0 mask=100.0 sgf=  0.0 orb_c4= 60.0 orb_rs= 60.0
+[04:30:24] Exp3 cwe      #10 (37.76s): rag=  0.0 mask=  0.0 sgf= 10.0 orb_c4= 10.0 orb_rs= 10.0
+[04:31:04] Exp3 cwe      #11 (39.85s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:31:44] Exp3 cwe      #12 (40.15s): rag=  0.0 mask=  0.0 sgf= 20.0 orb_c4= 20.0 orb_rs= 20.0
+[04:32:25] Exp3 cwe      #13 (40.4s): rag=  0.0 mask=  0.0 sgf= 20.0 orb_c4= 20.0 orb_rs= 20.0
+[04:33:07] Exp3 cwe      #14 (42.24s): rag=  0.0 mask=  0.0 sgf= 30.0 orb_c4= 30.0 orb_rs= 30.0
+[04:33:48] Exp3 cwe      #15 (41.67s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:34:27] Exp3 cwe      #16 (39.02s): rag=  0.0 mask=  0.0 sgf= 10.0 orb_c4= 10.0 orb_rs= 10.0
+[04:35:07] Exp3 cwe      #17 (39.97s): rag=  0.0 mask= 30.0 sgf= 10.0 orb_c4= 10.0 orb_rs= 10.0
+[04:35:51] Exp3 cwe      #18 (43.09s): rag=  0.0 mask=  0.0 sgf= 30.0 orb_c4= 30.0 orb_rs= 30.0
+[04:36:36] Exp3 cwe      #19 (45.29s): rag=  0.0 mask=  0.0 sgf= 30.0 orb_c4= 30.0 orb_rs= 30.0
+[04:36:57] Exp3 fwe      #10 (17.6s): rag= 33.3 mask= 33.3 sgf= 66.7 orb_c4= 66.7 orb_rs= 66.7
+[04:37:14] Exp3 fwe      #11 (17.4s): rag= 33.3 mask= 66.7 sgf= 66.7 orb_c4= 66.7 orb_rs= 66.7
+[04:37:33] Exp3 fwe      #12 (18.64s): rag= 33.3 mask= 33.3 sgf= 66.7 orb_c4= 66.7 orb_rs= 66.7
+[04:37:51] Exp3 fwe      #13 (18.6s): rag= 33.3 mask=100.0 sgf= 66.7 orb_c4= 66.7 orb_rs= 66.7
+[04:38:10] Exp3 fwe      #14 (18.24s): rag= 33.3 mask= 66.7 sgf= 66.7 orb_c4= 66.7 orb_rs= 66.7
+[04:38:29] Exp3 fwe      #15 (19.97s): rag= 33.3 mask= 66.7 sgf= 66.7 orb_c4= 66.7 orb_rs= 66.7
+[04:38:47] Exp3 fwe      #16 (17.99s): rag= 33.3 mask= 33.3 sgf= 33.3 orb_c4= 33.3 orb_rs= 33.3
+[04:39:07] Exp3 fwe      #17 (19.98s): rag= 33.3 mask= 33.3 sgf= 66.7 orb_c4= 66.7 orb_rs= 66.7
+[04:39:26] Exp3 fwe      #18 (18.48s): rag= 33.3 mask= 66.7 sgf= 66.7 orb_c4= 66.7 orb_rs= 66.7
+[04:39:43] Exp3 fwe      #19 (16.67s): rag= 33.3 mask= 66.7 sgf= 33.3 orb_c4= 33.3 orb_rs= 33.3
+[04:40:10] Exp3 qa_1     #10 (22.34s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:40:27] Exp3 qa_1     #11 (17.22s): rag=100.0 mask=100.0 sgf=100.0 orb_c4=100.0 orb_rs=100.0
+[04:40:43] Exp3 qa_1     #12 (16.42s): rag=100.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:41:01] Exp3 qa_1     #13 (17.16s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:41:23] Exp3 qa_1     #14 (22.41s): rag=100.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:41:41] Exp3 qa_1     #15 (17.51s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:42:00] Exp3 qa_1     #16 (19.67s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:42:21] Exp3 qa_1     #17 (20.83s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=100.0 orb_rs=100.0
+[04:42:38] Exp3 qa_1     #18 (17.22s): rag=100.0 mask=100.0 sgf=  0.0 orb_c4=100.0 orb_rs=100.0
+[04:42:58] Exp3 qa_1     #19 (19.71s): rag=  0.0 mask=100.0 sgf=  0.0 orb_c4=100.0 orb_rs=100.0
+[04:43:21] Exp3 qa_2     #10 (17.21s): rag=100.0 mask=100.0 sgf=  0.0 orb_c4=100.0 orb_rs=100.0
+[04:43:39] Exp3 qa_2     #11 (17.35s): rag=100.0 mask=100.0 sgf=  0.0 orb_c4=100.0 orb_rs=100.0
+[04:43:56] Exp3 qa_2     #12 (17.42s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:44:13] Exp3 qa_2     #13 (16.3s): rag=100.0 mask=100.0 sgf=100.0 orb_c4=100.0 orb_rs=100.0
+[04:44:31] Exp3 qa_2     #14 (18.63s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:44:48] Exp3 qa_2     #15 (16.89s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:45:05] Exp3 qa_2     #16 (16.61s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:45:20] Exp3 qa_2     #17 (15.2s): rag=100.0 mask=100.0 sgf=100.0 orb_c4=100.0 orb_rs=100.0
+[04:45:37] Exp3 qa_2     #18 (17.05s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0
+[04:45:54] Exp3 qa_2     #19 (17.05s): rag=  0.0 mask=  0.0 sgf=  0.0 orb_c4=  0.0 orb_rs=  0.0

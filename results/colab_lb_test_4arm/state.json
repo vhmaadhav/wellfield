@@ -1,0 +1,119 @@
+{
+ "started_utc": "2026-12-15 06:52:54",
+ "env": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4 14.6 GiB"
+  ]
+ },
+ "plan": {
+  "stages": [
+   "ruler"
+  ],
+  "ruler_jobs": [
+   {
+    "bench": "longbench",
+    "name": "lb_sgf_orb",
+    "arm": "sgf_orb",
+    "tasks": "passage_count,gov_report",
+    "split": "test",
+    "n": 10,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--recall-mass-cap",
+     "4",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "bench": "longbench",
+    "name": "lb_rag",
+    "arm": "rag",
+    "tasks": "passage_count,gov_report",
+    "split": "test",
+    "n": 10,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--fast-kernels",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "bench": "longbench",
+    "name": "lb_sgf",
+    "arm": "sgf",
+    "tasks": "passage_count,gov_report",
+    "split": "test",
+    "n": 10,
+    "extra": [
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "bench": "longbench",
+    "name": "lb_stream",
+    "arm": "stream",
+    "tasks": "passage_count,gov_report",
+    "split": "test",
+    "n": 10,
+    "extra": [
+     "--fast-kernels"
+    ]
+   }
+  ],
+  "budget_h": 1.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+ },
+ "stages": {
+  "ruler": {
+   "status": "ok",
+   "seconds": 1886.0,
+   "result": [
+    {
+     "name": "lb_sgf_orb",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 496.6,
+     "args": "--model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split test --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/lb_sgf_orb.jsonl --budget-s 5284 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "lb_rag",
+     "arm": "rag",
+     "returncode": 0,
+     "seconds": 208.1,
+     "args": "--model /tmp/nb43 --arm rag --tasks passage_count,gov_report --split test --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/lb_rag.jsonl --budget-s 4787 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --recall-v2 --R 512 --fast-kernels --cuda-graph"
+    },
+    {
+     "name": "lb_sgf",
+     "arm": "sgf",
+     "returncode": 0,
+     "seconds": 497.3,
+     "args": "--model /tmp/nb43 --arm sgf --tasks passage_count,gov_report --split test --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/lb_sgf.jsonl --budget-s 4579 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "lb_stream",
+     "arm": "stream",
+     "returncode": 0,
+     "seconds": 567.8,
+     "args": "--model /tmp/nb43 --arm stream --tasks passage_count,gov_report --split test --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/lb_stream.jsonl --budget-s 4081 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --fast-kernels"
+    }
+   ]
+  }
+ },
+ "finished_s": 1886.0
+}

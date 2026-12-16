@@ -1,0 +1,29 @@
+[21:49:58] SGF CUDA kernels=[True] setup=2.66s
+[21:49:58] arm=sgf_orb devices=('cuda:0',) tp2=False quant=none fast=True ward_fp16=True merge_cuda=True graph=True recall_v2=True recall_cap=2.0 well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[21:50:40] sgf_orb L=32768 niah_single_1 #0 score=100.0 prefill=948.87 tok/s decode=12.3 tok/s
+[21:51:39] sgf_orb L=32768 niah_single_1 #1 score=100.0 prefill=846.69 tok/s decode=6.61 tok/s
+[21:52:28] sgf_orb L=32768 niah_single_2 #0 score=100.0 prefill=792.94 tok/s decode=9.93 tok/s
+[21:53:17] sgf_orb L=32768 niah_single_2 #1 score=100.0 prefill=813.87 tok/s decode=8.68 tok/s
+[21:54:11] sgf_orb L=32768 niah_single_3 #0 score=100.0 prefill=802.49 tok/s decode=9.85 tok/s
+[21:55:04] sgf_orb L=32768 niah_single_3 #1 score=100.0 prefill=806.2 tok/s decode=9.53 tok/s
+[21:55:56] sgf_orb L=32768 niah_multikey_1 #0 score=100.0 prefill=785.51 tok/s decode=9.37 tok/s
+[21:56:42] sgf_orb L=32768 niah_multikey_1 #1 score=100.0 prefill=815.42 tok/s decode=9.3 tok/s
+[21:57:27] sgf_orb L=32768 niah_multikey_2 #0 score=100.0 prefill=802.99 tok/s decode=9.42 tok/s
+[21:58:18] sgf_orb L=32768 niah_multikey_2 #1 score=100.0 prefill=812.57 tok/s decode=9.43 tok/s
+[21:59:10] sgf_orb L=32768 niah_multikey_3 #0 score=100.0 prefill=804.77 tok/s decode=9.55 tok/s
+[22:00:04] sgf_orb L=32768 niah_multikey_3 #1 score=100.0 prefill=812.92 tok/s decode=9.44 tok/s
+[22:00:58] sgf_orb L=32768 niah_multivalue #0 score=100.0 prefill=798.91 tok/s decode=9.59 tok/s
+[22:01:53] sgf_orb L=32768 niah_multivalue #1 score=100.0 prefill=799.23 tok/s decode=9.55 tok/s
+[22:02:46] sgf_orb L=32768 niah_multiquery #0 score=100.0 prefill=798.37 tok/s decode=9.31 tok/s
+[22:03:41] sgf_orb L=32768 niah_multiquery #1 score=100.0 prefill=778.31 tok/s decode=9.36 tok/s
+[22:04:25] sgf_orb L=32768 vt #0 score=60.0 prefill=805.05 tok/s decode=9.37 tok/s
+[22:05:09] sgf_orb L=32768 vt #1 score=100.0 prefill=813.92 tok/s decode=9.88 tok/s
+[22:06:02] sgf_orb L=32768 cwe #0 score=30.0 prefill=814.24 tok/s decode=9.09 tok/s
+[22:06:55] sgf_orb L=32768 cwe #1 score=40.0 prefill=811.22 tok/s decode=9.7 tok/s
+[22:07:36] sgf_orb L=32768 fwe #0 score=100.0 prefill=823.75 tok/s decode=9.0 tok/s
+[22:08:18] sgf_orb L=32768 fwe #1 score=66.66666666666667 prefill=834.32 tok/s decode=9.8 tok/s
+[22:09:00] sgf_orb L=32768 qa_1 #0 score=100.0 prefill=782.03 tok/s decode=7.13 tok/s
+[22:09:44] sgf_orb L=32768 qa_1 #1 score=100.0 prefill=794.46 tok/s decode=9.69 tok/s
+[22:10:27] sgf_orb L=32768 qa_2 #0 score=100.0 prefill=785.14 tok/s decode=9.24 tok/s
+[22:11:11] sgf_orb L=32768 qa_2 #1 score=0.0 prefill=795.32 tok/s decode=9.61 tok/s
+[22:11:11] summary -> /vol/runs/modal_phase2_dev_tune/out/dev32k_n2_v2_cap2.jsonl.summary.json

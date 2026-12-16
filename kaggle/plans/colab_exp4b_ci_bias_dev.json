@@ -1,0 +1,20 @@
+{
+  "stages": ["ruler"],
+  "model_repo": "Qwen/Qwen2.5-3B-Instruct",
+  "ruler_jobs": [
+    {
+      "bench": "mechanisms",
+      "exp": "exp4b",
+      "name": "exp4b_qwen25_ci_bias_dev",
+      "arm": "mechanisms",
+      "backend": "hf",
+      "n": 5,
+      "extra": ["--seed", "42", "--start-idx", "0", "--lengths", "32768", "--tasks", "vt_essay,niah_single_2,niah_multivalue,vt,qa_1,qa_2", "--metrics", "cosine_inv"]
+    }
+  ],
+  "budget_h": 1.2,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

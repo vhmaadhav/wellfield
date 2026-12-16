@@ -1,0 +1,17 @@
+{
+ "sgf_orb@1048576": {
+  "arm": "sgf_orb",
+  "length": 1048576,
+  "n": 3,
+  "errors": 0,
+  "per_task": {
+   "niah_multikey_1": 100.0,
+   "niah_multiquery": 0.0,
+   "qa_2": 100.0
+  },
+  "overall": 66.6667,
+  "median_prefill_tok_s": 395.49,
+  "median_decode_tok_s": 7.09,
+  "median_resident_bytes": 396492800
+ }
+}

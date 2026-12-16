@@ -1,0 +1,5 @@
+[07:36:34] SGF CUDA kernels=[True] setup=0.15s
+[07:36:34] arm=sgf_orb devices=('cuda:1',) dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[07:37:09] sgf_orb L=16384 niah_multivalue #0 score=100.0 prefill=679.23 tok/s decode=11.56 tok/s
+[07:37:36] sgf_orb L=16384 qa_1 #0 score=100.0 prefill=619.95 tok/s decode=12.33 tok/s
+[07:37:36] summary -> /kaggle/working/out/sgf_orb_3.jsonl.summary.json

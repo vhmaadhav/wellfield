@@ -1,0 +1,11 @@
+[04:33:56] Exp2 start: lane=1/2 lengths=[32768, 131072] n=10 budget_s=7653.0
+[04:38:54] Exp2 L=32768 #11 (296.73s): noise(sgf=100, orb=100, mask=100, shufWP=100) shufOrd(sgf=100, orb=100) essay(sgf=0, orb=40, mask=40, rag=20)
+[04:44:02] Exp2 L=32768 #13 (307.6s): noise(sgf=100, orb=40, mask=20, shufWP=40) shufOrd(sgf=100, orb=100) essay(sgf=0, orb=20, mask=20, rag=40)
+[04:49:09] Exp2 L=32768 #15 (307.51s): noise(sgf=100, orb=100, mask=20, shufWP=100) shufOrd(sgf=100, orb=100) essay(sgf=0, orb=40, mask=20, rag=100)
+[04:54:17] Exp2 L=32768 #17 (307.44s): noise(sgf=80, orb=40, mask=20, shufWP=40) shufOrd(sgf=100, orb=100) essay(sgf=0, orb=40, mask=20, rag=20)
+[04:59:24] Exp2 L=32768 #19 (307.51s): noise(sgf=100, orb=40, mask=40, shufWP=100) shufOrd(sgf=100, orb=100) essay(sgf=0, orb=20, mask=20, rag=40)
+[05:13:47] Exp2 L=131072 #11 (854.41s): noise(sgf=80, orb=100, mask=20, shufWP=100) shufOrd(sgf=40, orb=20) essay(sgf=0, orb=20, mask=20, rag=20)
+[05:28:03] Exp2 L=131072 #13 (855.61s): noise(sgf=100, orb=100, mask=100, shufWP=100) shufOrd(sgf=100, orb=80) essay(sgf=40, orb=40, mask=40, rag=20)
+[05:42:16] Exp2 L=131072 #15 (852.51s): noise(sgf=80, orb=100, mask=20, shufWP=100) shufOrd(sgf=100, orb=100) essay(sgf=40, orb=40, mask=20, rag=100)
+[05:56:32] Exp2 L=131072 #17 (856.56s): noise(sgf=80, orb=80, mask=40, shufWP=80) shufOrd(sgf=40, orb=60) essay(sgf=0, orb=20, mask=20, rag=20)
+[06:10:48] Exp2 L=131072 #19 (855.91s): noise(sgf=20, orb=80, mask=40, shufWP=80) shufOrd(sgf=0, orb=80) essay(sgf=0, orb=20, mask=20, rag=40)

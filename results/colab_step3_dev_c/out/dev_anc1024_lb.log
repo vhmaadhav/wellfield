@@ -1,0 +1,26 @@
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[07:47:42] LongBench CUDA kernels=[True]
+[07:48:02] ERROR LB sgf_orb passage_count #0
+[07:48:23] LB sgf_orb dev passage_count #1 tok=13524->13524 score=0.0 wall=20.862s
+[07:48:33] ERROR LB sgf_orb passage_count #2
+[W1215 07:49:01.470581400 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 20774912, total: 15637086208).
+[07:49:04] LB sgf_orb dev passage_count #3 tok=22603->22603 score=0.0 wall=30.94s
+[07:49:18] ERROR LB sgf_orb passage_count #4
+[07:49:32] LB sgf_orb dev passage_count #5 tok=7537->7537 score=0.0 wall=14.313s
+[W1215 07:49:59.250544118 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 6094848, total: 15637086208).
+[07:49:59] LB sgf_orb dev passage_count #6 tok=18979->18979 score=0.0 wall=26.94s
+[07:50:21] ERROR LB sgf_orb passage_count #7
+[07:50:45] LB sgf_orb dev passage_count #8 tok=16695->16695 score=0.0 wall=23.972s
+[07:51:10] ERROR LB sgf_orb passage_count #9
+[07:51:22] ERROR LB sgf_orb gov_report #0
+[07:51:42] ERROR LB sgf_orb gov_report #1
+[07:51:52] ERROR LB sgf_orb gov_report #2
+[07:52:28] LB sgf_orb dev gov_report #3 tok=8870->8870 score=13.3333 wall=35.892s
+[07:52:43] ERROR LB sgf_orb gov_report #4
+[07:52:52] ERROR LB sgf_orb gov_report #5
+[07:52:56] ERROR LB sgf_orb gov_report #6
+[07:53:14] ERROR LB sgf_orb gov_report #7
+[07:53:18] ERROR LB sgf_orb gov_report #8
+[07:53:36] ERROR LB sgf_orb gov_report #9
+[07:53:36] summary -> /content/work/out/dev_anc1024_lb.jsonl.summary.json

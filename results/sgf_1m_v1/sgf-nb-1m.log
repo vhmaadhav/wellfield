@@ -1,0 +1,24 @@
+[{"stream_name":"stdout","time":8.284222011,"data":"[06:48:31 +    0.0s] sgf_nb start: budget=3.5 h, out=/kaggle/working/out, stages=['ruler']\n"}
+,{"stream_name":"stdout","time":8.573196128,"data":"[06:48:31 +    0.3s] env: {\"python\": \"3.13.16\", \"torch\": \"2.11.0+cu130\", \"cuda\": \"13.0\", \"gpus\": [\"Tesla T4 14.6 GiB\", \"Tesla T4 14.6 GiB\"], \"disk_free_gb\": {\"/tmp\": 2698.4, \"/kaggle/working\": 20.9}, \"transformers\": \"5.20.2\", \"accelerate\": \"1.15.0\", \"tokenizers\": \"0.23.3\", \"huggingface_hub\": \"1.33.0\"}\n"}
+,{"stream_name":"stdout","time":8.602898647,"data":"[06:48:31 +    0.3s] src: ['sgf/__init__.py', 'sgf/caches.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/report.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py']\n"}
+,{"stream_name":"stderr","time":12.912433469,"data":"\rFetching 12 files:   0%|          | 0/12 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":46.493482298,"data":"\rFetching 12 files:   8%|▊         | 1/12 [00:00\u003c00:01,  6.88it/s]\rFetching 12 files:  33%|███▎      | 4/12 [00:00\u003c00:00, 18.23it/s]\rFetching 12 files:  67%|██████▋   | 8/12 [00:00\u003c00:00, 24.43it/s]\rFetching 12 files:  92%|█████████▏| 11/12 [00:19\u003c00:02,  2.48s/it]\rFetching 12 files: 100%|██████████| 12/12 [00:33\u003c00:00,  4.39s/it]\rFetching 12 files: 100%|██████████| 12/12 [00:33\u003c00:00,  2.81s/it]\n"}
+,{"stream_name":"stdout","time":46.493486484,"data":"[06:49:09 +   38.2s] downloaded Nanbeige/Nanbeige4.3-3B -\u003e /tmp/nb43: 8.36 GB\n"}
+,{"stream_name":"stderr","time":118.020730905,"data":"download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json (download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json: \u003curlopen error [Errno -2] Name or service not known\u003e)\n"}
+,{"stream_name":"stdout","time":894.576198083,"data":"[07:03:17 +  886.3s] data L=1048576 n=1 (8 tasks): 841 s\n"}
+,{"stream_name":"stdout","time":894.577652288,"data":"[07:03:17 +  886.3s] launch sgf_orb: budget 2.92 h, devices cuda:0\n"}
+,{"stream_name":"stdout","time":894.577787579,"data":"[07:03:17 +  886.3s] launch sgf_orb_1: budget 2.92 h, devices cuda:1\n"}
+,{"stream_name":"stdout","time":8834.806055729,"data":"[09:15:37 + 8826.5s] done sgf_orb: rc=0 in 7940.2 s\n"}
+,{"stream_name":"stdout","time":8892.598155353,"data":"[09:16:35 + 8884.3s] done sgf_orb_1: rc=0 in 7998.0 s\n"}
+,{"stream_name":"stdout","time":8892.599626328,"data":"[09:16:35 + 8884.3s] == sgf_orb.jsonl.summary.json\n"}
+,{"stream_name":"stdout","time":8892.601303458,"data":"[09:16:35 + 8884.3s]   sgf_orb@1048576: n=3 errors=0 overall=33.3333 prefill_tok_s=397.52 decode_tok_s=7.13 resident_bytes=396492800\n"}
+,{"stream_name":"stdout","time":8892.601318736,"data":"[09:16:35 + 8884.3s] == sgf_orb_1.jsonl.summary.json\n"}
+,{"stream_name":"stdout","time":8892.601324036,"data":"[09:16:35 + 8884.3s]   sgf_orb@1048576: n=3 errors=0 overall=66.6667 prefill_tok_s=395.49 decode_tok_s=7.09 resident_bytes=396492800\n"}
+,{"stream_name":"stdout","time":8892.601329419,"data":"[09:16:35 + 8884.3s] out files: {\"sgf_nb.log\": 1298, \"sgf_orb.jsonl\": 14043, \"sgf_orb.jsonl.summary.json\": 306, \"sgf_orb.log\": 492, \"sgf_orb_1.jsonl\": 14244, \"sgf_orb_1.jsonl.summary.json\": 312, \"sgf_orb_1.log\": 501}\n"}
+,{"stream_name":"stderr","time":8894.918108475,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":8894.918139208,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":8895.154215108,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":8895.154256347,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":8895.955773754,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":8897.048496277,"data":"[NbConvertApp] Writing 429356 bytes to __results__.html\n"}
+]

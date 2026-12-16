@@ -1,0 +1,3 @@
+[23:00:30] SGF CUDA kernels=[True] setup=2.38s
+[23:00:30] arm=sgf_orb devices=('cuda:0',) tp2=False quant=none fast=True ward_fp16=True merge_cuda=True graph=True recall_v2=True recall_cap=4.0 well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[23:17:29] sgf_orb L=1048576 vt #0 score=20.0 prefill=1031.46 tok/s decode=14.27 tok/s

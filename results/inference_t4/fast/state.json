@@ -1,0 +1,288 @@
+{
+ "started_utc": "2026-12-14 07:32:50",
+ "stages": {
+  "env": {
+   "result": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "gpus": [
+     "Tesla T4 14.6 GiB",
+     "Tesla T4 14.6 GiB"
+    ],
+    "disk_free_gb": {
+     "/tmp": 2698.4,
+     "/kaggle/working": 20.9
+    },
+    "transformers": "5.20.2",
+    "accelerate": "1.15.0",
+    "tokenizers": "0.23.3",
+    "huggingface_hub": "1.33.0"
+   },
+   "status": "ok",
+   "seconds": 0.3
+  },
+  "src": {
+   "result": {
+    "files": [
+     "sgf/__init__.py",
+     "sgf/caches.py",
+     "sgf/cuda_ops.py",
+     "sgf/nb_model.py",
+     "sgf/orbital.py",
+     "sgf/report.py",
+     "sgf/ruler_gen.py",
+     "sgf/run_ruler.py",
+     "tests/test_fast.py",
+     "tests/test_sgf.py"
+    ]
+   },
+   "status": "ok",
+   "seconds": 0.0
+  },
+  "deps": {
+   "result": {
+    "installed": [
+     "wonderwords"
+    ]
+   },
+   "status": "ok",
+   "seconds": 2.8
+  },
+  "test": {
+   "result": "22 passed in 7.17s",
+   "status": "ok",
+   "seconds": 10.1
+  },
+  "download": {
+   "result": {
+    "path": "/tmp/nb43",
+    "gb": 8.36
+   },
+   "status": "ok",
+   "seconds": 32.1
+  },
+  "data": {
+   "result": {
+    "pairs": [
+     [
+      4096,
+      1
+     ],
+     [
+      16384,
+      1
+     ]
+    ],
+    "samples": {
+     "L=4096,n=1": {
+      "niah_single_1@4096": 1,
+      "niah_single_2@4096": 1,
+      "niah_single_3@4096": 1,
+      "niah_multikey_1@4096": 1,
+      "niah_multikey_2@4096": 1,
+      "niah_multikey_3@4096": 1,
+      "niah_multivalue@4096": 1,
+      "niah_multiquery@4096": 1,
+      "vt@4096": 1,
+      "cwe@4096": 1,
+      "fwe@4096": 1,
+      "qa_1@4096": 1,
+      "qa_2@4096": 1
+     },
+     "L=16384,n=1": {
+      "niah_single_2@16384": 1,
+      "niah_multivalue@16384": 1,
+      "vt@16384": 1,
+      "qa_1@16384": 1
+     }
+    }
+   },
+   "status": "ok",
+   "seconds": 84.5
+  },
+  "ruler": {
+   "result": [
+    {
+     "name": "sgf_orb_1",
+     "arm": "sgf_orb",
+     "budget_s": 2270,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 4096 --tasks niah_multiquery,vt,cwe,fwe,qa_1,qa_2 --n 1 --devices cuda:1 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/sgf_orb_1.jsonl --budget-s 2270 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1",
+     "returncode": 0,
+     "seconds": 75.4
+    },
+    {
+     "name": "sgf_orb",
+     "arm": "sgf_orb",
+     "budget_s": 2270,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 4096 --tasks niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multikey_3,niah_multivalue --n 1 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/sgf_orb.jsonl --budget-s 2270 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1",
+     "returncode": 0,
+     "seconds": 109.1
+    },
+    {
+     "name": "sgf_orb_3",
+     "arm": "sgf_orb",
+     "budget_s": 2194,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 16384 --tasks niah_multivalue,qa_1 --n 1 --devices cuda:1 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/sgf_orb_3.jsonl --budget-s 2194 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1",
+     "returncode": 0,
+     "seconds": 81.5
+    },
+    {
+     "name": "sgf_orb_2",
+     "arm": "sgf_orb",
+     "budget_s": 2161,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 16384 --tasks niah_single_2,vt --n 1 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/sgf_orb_2.jsonl --budget-s 2161 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1",
+     "returncode": 0,
+     "seconds": 71.8
+    }
+   ],
+   "status": "ok",
+   "seconds": 180.8
+  },
+  "summary": {
+   "result": {
+    "summaries": {
+     "sgf_orb.jsonl.summary.json": {
+      "sgf_orb@4096": {
+       "arm": "sgf_orb",
+       "length": 4096,
+       "n": 7,
+       "errors": 0,
+       "per_task": {
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 100.0,
+        "niah_multikey_3": 100.0,
+        "niah_multivalue": 100.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 100.0
+       },
+       "overall": 100.0,
+       "median_prefill_tok_s": 831.47,
+       "median_decode_tok_s": 13.21,
+       "median_resident_bytes": 396492800
+      }
+     },
+     "sgf_orb_1.jsonl.summary.json": {
+      "sgf_orb@4096": {
+       "arm": "sgf_orb",
+       "length": 4096,
+       "n": 6,
+       "errors": 0,
+       "per_task": {
+        "cwe": 100.0,
+        "fwe": 100.0,
+        "niah_multiquery": 50.0,
+        "qa_1": 100.0,
+        "qa_2": 100.0,
+        "vt": 100.0
+       },
+       "overall": 91.6667,
+       "median_prefill_tok_s": 805.63,
+       "median_decode_tok_s": 13.165,
+       "median_resident_bytes": 396492800
+      }
+     },
+     "sgf_orb_2.jsonl.summary.json": {
+      "sgf_orb@16384": {
+       "arm": "sgf_orb",
+       "length": 16384,
+       "n": 2,
+       "errors": 0,
+       "per_task": {
+        "niah_single_2": 100.0,
+        "vt": 100.0
+       },
+       "overall": 100.0,
+       "median_prefill_tok_s": 704.43,
+       "median_decode_tok_s": 12.645,
+       "median_resident_bytes": 396492800
+      }
+     },
+     "sgf_orb_3.jsonl.summary.json": {
+      "sgf_orb@16384": {
+       "arm": "sgf_orb",
+       "length": 16384,
+       "n": 2,
+       "errors": 0,
+       "per_task": {
+        "niah_multivalue": 100.0,
+        "qa_1": 100.0
+       },
+       "overall": 100.0,
+       "median_prefill_tok_s": 649.59,
+       "median_decode_tok_s": 11.945,
+       "median_resident_bytes": 396492800
+      }
+     }
+    },
+    "files": {
+     "pytest.log": 99,
+     "sgf_nb.log": 2141,
+     "sgf_orb.jsonl": 28165,
+     "sgf_orb.jsonl.summary.json": 428,
+     "sgf_orb.log": 903,
+     "sgf_orb_1.jsonl": 23612,
+     "sgf_orb_1.jsonl.summary.json": 348,
+     "sgf_orb_1.log": 753,
+     "sgf_orb_2.jsonl": 8385,
+     "sgf_orb_2.jsonl.summary.json": 277,
+     "sgf_orb_2.log": 413,
+     "sgf_orb_3.jsonl": 8668,
+     "sgf_orb_3.jsonl.summary.json": 281,
+     "sgf_orb_3.log": 417
+    }
+   },
+   "status": "ok",
+   "seconds": 0.0
+  }
+ },
+ "flags": {},
+ "plan": {
+  "stages": [
+   "test",
+   "ruler"
+  ],
+  "ruler_jobs": [
+   {
+    "lane": "0",
+    "arm": "sgf_orb",
+    "devices": "cuda:0",
+    "lengths": "4096",
+    "n": 1,
+    "tasks": "niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multikey_3,niah_multivalue"
+   },
+   {
+    "lane": "1",
+    "arm": "sgf_orb",
+    "devices": "cuda:1",
+    "lengths": "4096",
+    "n": 1,
+    "tasks": "niah_multiquery,vt,cwe,fwe,qa_1,qa_2"
+   },
+   {
+    "lane": "0",
+    "arm": "sgf_orb",
+    "devices": "cuda:0",
+    "lengths": "16384",
+    "n": 1,
+    "tasks": "niah_single_2,vt"
+   },
+   {
+    "lane": "1",
+    "arm": "sgf_orb",
+    "devices": "cuda:1",
+    "lengths": "16384",
+    "n": 1,
+    "tasks": "niah_multivalue,qa_1"
+   }
+  ],
+  "budget_h": 1,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+ },
+ "updated_s": 310.7,
+ "finished_s": 310.7
+}

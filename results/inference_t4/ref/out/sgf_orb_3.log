@@ -1,0 +1,4 @@
+[19:11:10] arm=sgf_orb devices=('cuda:1',) dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[19:12:11] sgf_orb L=16384 niah_multivalue #0 score=100.0 prefill=447.4 tok/s decode=5.32 tok/s
+[19:12:49] sgf_orb L=16384 qa_1 #0 score=100.0 prefill=437.34 tok/s decode=6.3 tok/s
+[19:12:49] summary -> /kaggle/working/out/sgf_orb_3.jsonl.summary.json

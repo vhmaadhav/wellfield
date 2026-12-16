@@ -1,0 +1,138 @@
+{
+  "run_name": "modal_proof_1m_s1234",
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096,
+  "chunk": 512,
+  "seed": 1234,
+  "sink_filter": 1,
+  "jobs": [
+    {
+      "name": "proof1m_compact_v2_fp16",
+      "arm": "orb_compact",
+      "lengths": "1048576",
+      "tasks": "niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multikey_3,niah_multivalue,niah_multiquery,vt,fwe,qa_1,qa_2",
+      "n": 2,
+      "budget_s": 3600,
+      "extra": ["--recall-v2", "--compact-prefix", "600", "--compact-context", "0", "--R", "512", "--fast-kernels", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_compact_v2_w4hyb",
+      "arm": "orb_compact",
+      "lengths": "1048576",
+      "tasks": "niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multikey_3,niah_multivalue,niah_multiquery,vt,fwe,qa_1,qa_2",
+      "n": 2,
+      "budget_s": 3600,
+      "extra": ["--recall-v2", "--compact-prefix", "600", "--compact-context", "0", "--R", "512", "--fast-kernels", "--cuda-graph", "--quant", "w4a16_hybrid_lm8"]
+    },
+    {
+      "name": "proof1m_sgf_niah_single_1",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "niah_single_1",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_niah_single_2",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "niah_single_2",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_niah_single_3",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "niah_single_3",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_niah_multikey_1",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "niah_multikey_1",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_niah_multikey_2",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "niah_multikey_2",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_niah_multikey_3",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "niah_multikey_3",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_niah_multivalue",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "niah_multivalue",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_niah_multiquery",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "niah_multiquery",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_vt",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "vt",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_fwe",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "fwe",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_qa_1",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "qa_1",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "proof1m_sgf_qa_2",
+      "arm": "sgf_orb",
+      "lengths": "1048576",
+      "tasks": "qa_2",
+      "n": 2,
+      "budget_s": 7200,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    }
+  ]
+}

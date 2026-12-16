@@ -1,0 +1,16 @@
+{
+ "env": {
+  "torch": "2.11.0+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4",
+   "Tesla T4"
+  ]
+ },
+ "test_rc": 0,
+ "pytest_out": "...................................                                      [100%]\n35 passed in 10.35s\n",
+ "profile": null,
+ "profile_error": "Traceback (most recent call last):\n  File \"/root/modal_runner.py\", line 144, in test_and_profile_remote\n    prof = profile(MODEL_DIR, device=\"cuda:0\")\n           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/usr/local/lib/python3.12/dist-packages/torch/utils/_contextlib.py\", line 124, in decorate_context\n    return func(*args, **kwargs)\n           ^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/sgf/profile_inference.py\", line 249, in profile\n    qm = NBModel.from_pretrained(model_dir, devices=(device,)) if qmode == \"w4a16_lm8\" else model\n         ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/root/sgf/nb_model.py\", line 132, in from_pretrained\n    m._put(name, fh.get_tensor(name))\n  File \"/root/sgf/nb_model.py\", line 101, in _put\n    self.lm_head = t.to(self.devices[-1], self.dtype)\n                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\ntorch.OutOfMemoryError: CUDA out of memory. Tried to allocate 974.00 MiB. GPU 0 has a total capacity of 14.58 GiB of which 710.62 MiB is free. Process 1 has 13.88 GiB memory in use. Of the allocated memory 13.62 GiB is allocated by PyTorch, with 11.88 MiB allocated in private pools (e.g., CUDA Graphs), and 112.72 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://docs.pytorch.org/docs/stable/notes/cuda.html#optimizing-memory-usage-with-pytorch-cuda-alloc-conf)\n",
+ "seconds": 92.2,
+ "est_usd": 0.032
+}

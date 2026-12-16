@@ -1,0 +1,11 @@
+[07:22:00] Exp5 start: model=/tmp/nb43 backend=nb lane=1/2 metric=cosine_inv bias=(default, wcap=4.0, rcap=4.0, mbias=1.0) G=1024 L=[131072] seed=1234 idx=10..19 tasks=['vt_essay', 'niah_single_2']
+[07:27:01] Exp5 L=131072 vt_essay        #11 (291.88s): rag= 20.0 mask= 20.0 | ward(sgf=  0.0,orb= 20.0) | cosine_inv(sgf=100.0,orb=  0.0)
+[07:31:57] Exp5 L=131072 vt_essay        #13 (295.71s): rag= 20.0 mask= 40.0 | ward(sgf= 40.0,orb= 40.0) | cosine_inv(sgf= 40.0,orb=  0.0)
+[07:36:50] Exp5 L=131072 vt_essay        #15 (293.22s): rag=100.0 mask= 40.0 | ward(sgf= 40.0,orb= 40.0) | cosine_inv(sgf=100.0,orb=100.0)
+[07:41:45] Exp5 L=131072 vt_essay        #17 (294.94s): rag= 20.0 mask= 20.0 | ward(sgf=  0.0,orb= 20.0) | cosine_inv(sgf=100.0,orb=  0.0)
+[07:46:40] Exp5 L=131072 vt_essay        #19 (294.81s): rag= 40.0 mask= 20.0 | ward(sgf=  0.0,orb= 20.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:53:15] Exp5 L=131072 niah_single_2   #11 (366.24s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[07:59:18] Exp5 L=131072 niah_single_2   #13 (363.59s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[08:05:32] Exp5 L=131072 niah_single_2   #15 (373.31s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[08:11:47] Exp5 L=131072 niah_single_2   #17 (375.59s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[08:17:54] Exp5 L=131072 niah_single_2   #19 (366.31s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)

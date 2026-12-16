@@ -1,0 +1,33 @@
+transformers 5.20.2
+reference logits saved [(512, 166144), (512, 166144), (512, 166144), (512, 166144)]
+
+--- stderr ---
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]
+Loading weights:   0%|          | 1/201 [00:02<08:03,  2.42s/it]
+Loading weights:   1%|          | 2/201 [00:02<03:32,  1.07s/it]
+Loading weights:  20%|█▉        | 40/201 [00:02<00:05, 27.38it/s]
+Loading weights:  25%|██▌       | 51/201 [00:03<00:05, 29.32it/s]
+Loading weights:  29%|██▉       | 59/201 [00:03<00:04, 31.37it/s]
+Loading weights:  33%|███▎      | 67/201 [00:03<00:04, 32.93it/s]
+Loading weights:  38%|███▊      | 76/201 [00:03<00:03, 32.25it/s]
+Loading weights:  42%|████▏     | 85/201 [00:03<00:03, 33.87it/s]
+Loading weights:  47%|████▋     | 94/201 [00:04<00:03, 35.24it/s]
+Loading weights:  51%|█████     | 103/201 [00:04<00:02, 38.36it/s]
+Loading weights:  56%|█████▌    | 112/201 [00:04<00:02, 37.66it/s]
+Loading weights:  59%|█████▊    | 118/201 [00:04<00:02, 39.13it/s]
+Loading weights:  61%|██████    | 123/201 [00:04<00:02, 36.30it/s]
+Loading weights:  65%|██████▍   | 130/201 [00:05<00:01, 38.02it/s]
+Loading weights:  68%|██████▊   | 136/201 [00:05<00:01, 41.48it/s]
+Loading weights:  70%|███████   | 141/201 [00:05<00:01, 35.27it/s]
+Loading weights:  74%|███████▎  | 148/201 [00:05<00:01, 34.40it/s]
+Loading weights:  78%|███████▊  | 157/201 [00:05<00:01, 37.24it/s]
+Loading weights:  83%|████████▎ | 166/201 [00:06<00:00, 37.61it/s]
+Loading weights:  87%|████████▋ | 175/201 [00:06<00:00, 35.81it/s]
+Loading weights:  92%|█████████▏| 184/201 [00:06<00:00, 37.47it/s]
+Loading weights:  96%|█████████▌| 193/201 [00:06<00:00, 35.15it/s]
+Loading weights: 100%|██████████| 201/201 [00:06<00:00, 29.38it/s]
+[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!
+/usr/local/lib/python3.13/dist-packages/transformers/modeling_attn_mask_utils.py:281: FutureWarning: The attention mask API under `transformers.modeling_attn_mask_utils` (`AttentionMaskConverter`) is deprecated and will be removed in Transformers v5.10. Please use the new API in `transformers.masking_utils`.
+  warnings.warn(DEPRECATION_MESSAGE, FutureWarning)

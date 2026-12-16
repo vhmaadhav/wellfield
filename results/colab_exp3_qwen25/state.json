@@ -1,0 +1,52 @@
+{
+ "started_utc": "2026-12-16 04:19:24",
+ "env": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4 14.6 GiB"
+  ]
+ },
+ "plan": {
+  "stages": [
+   "ruler"
+  ],
+  "model_repo": "Qwen/Qwen2.5-3B-Instruct",
+  "ruler_jobs": [
+   {
+    "bench": "mechanisms",
+    "exp": "exp3",
+    "name": "exp3_qwen25_32k",
+    "arm": "mechanisms",
+    "backend": "hf",
+    "n": 10,
+    "extra": [
+     "--tasks",
+     "vt,vt_essay,cwe,fwe,qa_1,qa_2"
+    ]
+   }
+  ],
+  "budget_h": 2.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+ },
+ "stages": {
+  "ruler": {
+   "status": "ok",
+   "seconds": 1599.5,
+   "result": [
+    {
+     "name": "exp3_qwen25_32k",
+     "arm": "mechanisms",
+     "returncode": 0,
+     "seconds": 1530.7,
+     "args": "--exp exp3 --model /tmp/nb43 --backend hf --device cuda:0 --data-dir /tmp/ruler_data --out /content/work/out/exp3_qwen25_32k.jsonl --budget-s 8931 --n 10 --tasks vt,vt_essay,cwe,fwe,qa_1,qa_2"
+    }
+   ]
+  }
+ },
+ "finished_s": 1599.5
+}

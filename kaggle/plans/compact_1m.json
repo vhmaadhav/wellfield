@@ -1,0 +1,38 @@
+{
+  "stages": [
+    "test",
+    "profile",
+    "ruler"
+  ],
+  "ruler_jobs": [
+    {
+      "lane": "0",
+      "arm": "orb_compact",
+      "devices": "cuda:0",
+      "lengths": "1048576",
+      "tasks": "niah_single_2,niah_multivalue,vt,qa_1,niah_multikey_1,niah_multiquery,qa_2,fwe",
+      "n": 1,
+      "extra": [
+        "--compact-context",
+        "0"
+      ]
+    },
+    {
+      "lane": "1",
+      "arm": "orb_compact",
+      "devices": "cuda:1",
+      "lengths": "1048576",
+      "tasks": "niah_single_2,niah_multivalue,vt,qa_1,niah_multikey_1,niah_multiquery,qa_2,fwe",
+      "n": 1,
+      "extra": [
+        "--compact-context",
+        "96"
+      ]
+    }
+  ],
+  "budget_h": 1.75,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

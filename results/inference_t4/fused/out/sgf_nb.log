@@ -1,0 +1,31 @@
+[19:09:10 +    0.0s] sgf_nb start: budget=1.0 h, out=/kaggle/working/out, stages=['test', 'ruler']
+[19:09:11 +    0.3s] env: {"python": "3.13.16", "torch": "2.11.0+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB", "Tesla T4 14.6 GiB"], "disk_free_gb": {"/tmp": 2698.4, "/kaggle/working": 20.9}, "transformers": "5.20.2", "accelerate": "1.15.0", "tokenizers": "0.23.3", "huggingface_hub": "1.33.0"}
+[19:09:11 +    0.3s] src: ['sgf/__init__.py', 'sgf/caches.py', 'sgf/cuda_ops.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/report.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py', 'tests/test_fast.py', 'tests/test_sgf.py']
+[19:09:32 +   21.7s] ........................                                                 [100%]
+24 passed in 11.00s
+
+[19:10:03 +   53.0s] downloaded Nanbeige/Nanbeige4.3-3B -> /tmp/nb43: 8.36 GB
+[19:12:12 +  181.4s] data L=4096 n=1 (13 tasks): 121 s
+[19:12:15 +  184.7s] data L=16384 n=1 (4 tasks): 3 s
+[19:12:39 +  209.1s] data L=131072 n=1 (3 tasks): 24 s
+[19:12:39 +  209.1s] launch sgf_orb: budget 0.61 h, devices cuda:0
+[19:12:39 +  209.1s] launch orb_compact: budget 0.61 h, devices cuda:1
+[19:14:22 +  311.4s] done orb_compact: rc=0 in 102.3 s
+[19:14:22 +  311.4s] launch orb_compact_3: budget 0.58 h, devices cuda:1
+[19:15:05 +  354.7s] done orb_compact_3: rc=0 in 43.3 s
+[19:15:05 +  354.7s] launch orb_compact_4: budget 0.57 h, devices cuda:1
+[19:15:19 +  369.0s] done sgf_orb: rc=0 in 159.9 s
+[19:15:19 +  369.0s] launch sgf_orb_1: budget 0.56 h, devices cuda:0
+[19:15:47 +  396.3s] done orb_compact_4: rc=0 in 41.6 s
+[19:17:19 +  488.6s] done sgf_orb_1: rc=0 in 119.6 s
+[19:17:19 +  488.6s] == orb_compact.jsonl.summary.json
+[19:17:19 +  488.6s]   orb_compact@4096: n=13 errors=0 overall=89.2308 prefill_tok_s=1077.17 decode_tok_s=15.23 resident_bytes=140574720
+[19:17:19 +  488.6s] == orb_compact_3.jsonl.summary.json
+[19:17:19 +  488.6s]   orb_compact@16384: n=4 errors=0 overall=95.0 prefill_tok_s=969.57 decode_tok_s=14.875 resident_bytes=149225472
+[19:17:19 +  488.6s] == orb_compact_4.jsonl.summary.json
+[19:17:19 +  488.6s]   orb_compact@131072: n=3 errors=0 overall=100.0 prefill_tok_s=468.92 decode_tok_s=14.44 resident_bytes=135708672
+[19:17:19 +  488.6s] == sgf_orb.jsonl.summary.json
+[19:17:19 +  488.6s]   sgf_orb@4096: n=13 errors=0 overall=96.1538 prefill_tok_s=845.91 decode_tok_s=13.23 resident_bytes=396492800
+[19:17:19 +  488.6s] == sgf_orb_1.jsonl.summary.json
+[19:17:19 +  488.6s]   sgf_orb@16384: n=4 errors=0 overall=100.0 prefill_tok_s=771.03 decode_tok_s=12.89 resident_bytes=396492800
+[19:17:19 +  488.6s] out files: {"orb_compact.jsonl": 12390, "orb_compact.jsonl.summary.json": 552, "orb_compact.log": 1443, "orb_compact_3.jsonl": 3714, "orb_compact_3.jsonl.summary.json": 330, "orb_compact_3.log": 571, "orb_compact_4.jsonl": 2782, "orb_compact_4.jsonl.summary.json": 315, "orb_compact_4.log": 484, "pytest.log": 100, "sgf_nb.log": 2549, "sgf_orb.jsonl": 51986, "sgf_orb.jsonl.summary.json": 545, "sgf_orb.log": 1425, "sgf_orb_1.jsonl": 16961, "sgf_orb_1.jsonl.summary.json": 323, "sgf_orb_1.log": 597}

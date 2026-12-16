@@ -1,0 +1,22 @@
+[06:52:50 +    0.0s] sgf_nb start: budget=3.0 h, out=/kaggle/working/out, stages=['ruler']
+[06:52:50 +    0.3s] env: {"python": "3.13.16", "torch": "2.11.0+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB", "Tesla T4 14.6 GiB"], "disk_free_gb": {"/tmp": 2698.4, "/kaggle/working": 20.9}, "transformers": "5.20.2", "accelerate": "1.15.0", "tokenizers": "0.23.3", "huggingface_hub": "1.33.0"}
+[06:52:50 +    0.4s] src: ['sgf/__init__.py', 'sgf/answer.py', 'sgf/caches.py', 'sgf/cuda_ops.py', 'sgf/longbench.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/profile_inference.py', 'sgf/quant.py', 'sgf/report.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py', 'sgf/tp2.py', 'tests/test_fast.py', 'tests/test_research.py', 'tests/test_sgf.py']
+[06:53:33 +   43.2s] downloaded Nanbeige/Nanbeige4.3-3B -> /tmp/nb43: 8.36 GB
+[06:57:17 +  267.5s] data L=131072 n=5 seed=1234 (6 tasks): 224 s
+[06:57:17 +  267.5s] launch r128k_sgf_orb: budget 2.59 h, devices cuda:0
+[06:57:17 +  267.5s] launch r128k_sgf: budget 2.59 h, devices cuda:1
+[08:04:51 + 4321.6s] done r128k_sgf_orb: rc=0 in 4054.2 s
+[08:04:51 + 4321.6s] launch r128k_rag: budget 1.47 h, devices cuda:0
+[08:07:54 + 4504.4s] done r128k_rag: rc=0 in 182.8 s
+[08:13:16 + 4826.6s] done r128k_sgf: rc=0 in 4559.1 s
+[08:13:16 + 4826.6s] launch r128k_stream: budget 1.33 h, devices cuda:1
+[09:29:20 + 9390.2s] done r128k_stream: rc=0 in 4563.6 s
+[09:29:20 + 9390.2s] == r128k_rag.jsonl.summary.json
+[09:29:20 + 9390.2s]   rag@131072: n=30 errors=0 overall=64.2222 prefill_tok_s=335.98 decode_tok_s=16.47 resident_bytes=46497792
+[09:29:20 + 9390.2s] == r128k_sgf.jsonl.summary.json
+[09:29:20 + 9390.2s]   sgf@131072: n=30 errors=0 overall=30.6667 prefill_tok_s=895.94 decode_tok_s=12.475 resident_bytes=396492800
+[09:29:20 + 9390.2s] == r128k_sgf_orb.jsonl.summary.json
+[09:29:20 + 9390.2s]   sgf_orb@131072: n=30 errors=0 overall=74.4445 prefill_tok_s=1008.455 decode_tok_s=13.705 resident_bytes=419561472
+[09:29:20 + 9390.2s] == r128k_stream.jsonl.summary.json
+[09:29:20 + 9390.2s]   stream@131072: n=30 errors=0 overall=23.0 prefill_tok_s=904.195 decode_tok_s=10.485 resident_bytes=327286784
+[09:29:20 + 9390.2s] out files: {"r128k_rag.jsonl": 29126, "r128k_rag.jsonl.summary.json": 351, "r128k_rag.log": 2999, "r128k_sgf.jsonl": 136910, "r128k_sgf.jsonl.summary.json": 346, "r128k_sgf.log": 2940, "r128k_sgf_orb.jsonl": 140147, "r128k_sgf_orb.jsonl.summary.json": 364, "r128k_sgf_orb.log": 3123, "r128k_stream.jsonl": 26261, "r128k_stream.jsonl.summary.json": 350, "r128k_stream.log": 3046, "sgf_nb.log": 2131}

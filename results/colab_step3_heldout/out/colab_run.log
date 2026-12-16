@@ -1,0 +1,13 @@
+[08:21:18 +    3.4s] env: {"python": "3.13.18", "torch": "2.14.1+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB"]}
+[08:21:18 +    3.4s] installing ['wonderwords']
+[08:21:36 +   21.4s] pytest rc=0 (16.2s):
+..................s........................                              [100%]
+42 passed, 1 skipped in 13.89s
+
+[08:23:23 +  128.2s] downloaded Nanbeige/Nanbeige4.3-3B in 106.8s
+[08:25:44 +  269.3s] data L=32768 n=5 seed=1234 (13 tasks) in 140.9s
+[08:25:45 +  270.7s] data longbench (['gov_report', 'passage_count']) in 1.4s
+[08:25:45 +  270.7s] launch ho_g2048_recsub_r32k: --model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks all --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/ho_g2048_recsub_r32k.jsonl --budget-s 6929 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 1234 --sink-filter 1 --G 2048 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[09:30:38 + 4162.8s] done ho_g2048_recsub_r32k: rc=0 in 3892.1s
+[09:30:38 + 4163.1s] launch ho_g2048_recsub_lb: --model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split test --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/ho_g2048_recsub_lb.jsonl --budget-s 3036 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --G 2048 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[09:43:20 + 4925.5s] done ho_g2048_recsub_lb: rc=0 in 762.4s

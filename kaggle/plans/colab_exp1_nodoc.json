@@ -1,0 +1,18 @@
+{
+  "stages": ["test", "ruler"],
+  "ruler_jobs": [
+    {
+      "bench": "mechanisms",
+      "exp": "exp1",
+      "name": "exp1_nodoc_cov",
+      "arm": "mechanisms",
+      "backend": "nb",
+      "n": 10
+    }
+  ],
+  "budget_h": 1.0,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

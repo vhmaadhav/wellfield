@@ -1,0 +1,42 @@
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[08:11:59] LongBench CUDA kernels=[True]
+[08:12:22] ERROR LB sgf_orb passage_count #0
+[W1215 08:12:42.647972397 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 8192000, total: 15637086208).
+[W1215 08:12:44.067655044 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 20774912, total: 15637086208).
+[W1215 08:12:44.493982157 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 6094848, total: 15637086208).
+[08:12:48] LB sgf_orb dev passage_count #1 tok=13524->13524 score=0.0 wall=25.847s
+[08:12:59] ERROR LB sgf_orb passage_count #2
+[W1215 08:13:30.580540060 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 24969216, total: 15637086208).
+[W1215 08:13:33.233179586 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 18677760, total: 15637086208).
+[W1215 08:13:33.596024386 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 18677760, total: 15637086208).
+[W1215 08:13:34.718121938 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 18677760, total: 15637086208).
+[08:13:34] ERROR LB sgf_orb passage_count #3
+[08:13:49] ERROR LB sgf_orb passage_count #4
+[08:14:05] LB sgf_orb dev passage_count #5 tok=7537->7537 score=0.0 wall=15.562s
+[W1215 08:14:32.178438662 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 22872064, total: 15637086208).
+[W1215 08:14:35.743183732 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 18677760, total: 15637086208).
+[W1215 08:14:35.862128357 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 18677760, total: 15637086208).
+[08:14:35] ERROR LB sgf_orb passage_count #6
+[08:15:00] ERROR LB sgf_orb passage_count #7
+[W1215 08:15:23.531171030 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 24969216, total: 15637086208).
+[W1215 08:15:26.953271114 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 18677760, total: 15637086208).
+[W1215 08:15:26.285927159 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 18677760, total: 15637086208).
+[W1215 08:15:26.395703044 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 18677760, total: 15637086208).
+[W1215 08:15:26.401143044 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 18677760, total: 15637086208).
+[08:15:26] ERROR LB sgf_orb passage_count #8
+[08:15:56] ERROR LB sgf_orb passage_count #9
+[08:16:10] ERROR LB sgf_orb gov_report #0
+[08:16:32] ERROR LB sgf_orb gov_report #1
+[08:16:44] ERROR LB sgf_orb gov_report #2
+[W1215 08:16:57.196115792 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 6094848, total: 15637086208).
+[W1215 08:16:59.362512422 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 20971520 bytes (free: 18677760, total: 15637086208).
+[W1215 08:16:59.546728378 CUDACachingAllocator.cpp:528] expandable_segments: memory mapping failed with OOM on device 0 while trying to map 2097152 bytes (free: 6094848, total: 15637086208).
+[08:17:23] LB sgf_orb dev gov_report #3 tok=8870->8870 score=14.455 wall=38.972s
+[08:17:40] ERROR LB sgf_orb gov_report #4
+[08:17:49] ERROR LB sgf_orb gov_report #5
+[08:17:54] ERROR LB sgf_orb gov_report #6
+[08:18:14] ERROR LB sgf_orb gov_report #7
+[08:18:19] ERROR LB sgf_orb gov_report #8
+[08:18:39] ERROR LB sgf_orb gov_report #9
+[08:18:39] summary -> /content/work/out/dev_anc1024_g2048_lb.jsonl.summary.json

@@ -1,0 +1,73 @@
+{
+ "seconds": 192.5,
+ "est_usd": 0.0064,
+ "summary": {
+  "L=[4096, 16384]_n=2_s=42": {
+   "counts": {
+    "niah_single_1@4096": 2,
+    "niah_single_1@16384": 2,
+    "niah_single_2@4096": 2,
+    "niah_single_2@16384": 2,
+    "niah_single_3@4096": 2,
+    "niah_single_3@16384": 2,
+    "niah_multikey_1@4096": 2,
+    "niah_multikey_1@16384": 2,
+    "niah_multikey_2@4096": 2,
+    "niah_multikey_2@16384": 2,
+    "niah_multikey_3@4096": 2,
+    "niah_multikey_3@16384": 2,
+    "niah_multivalue@4096": 2,
+    "niah_multivalue@16384": 2,
+    "niah_multiquery@4096": 2,
+    "niah_multiquery@16384": 2,
+    "vt@4096": 2,
+    "vt@16384": 2,
+    "cwe@4096": 2,
+    "cwe@16384": 2,
+    "fwe@4096": 2,
+    "fwe@16384": 2,
+    "qa_1@4096": 2,
+    "qa_1@16384": 2,
+    "qa_2@4096": 2,
+    "qa_2@16384": 2
+   },
+   "seconds": 124.0
+  },
+  "L=[32768]_n=2_s=42": {
+   "counts": {
+    "niah_single_1@32768": 2,
+    "niah_single_2@32768": 2,
+    "niah_single_3@32768": 2,
+    "niah_multikey_1@32768": 2,
+    "niah_multikey_2@32768": 2,
+    "niah_multikey_3@32768": 2,
+    "niah_multivalue@32768": 2,
+    "niah_multiquery@32768": 2,
+    "vt@32768": 2,
+    "cwe@32768": 2,
+    "fwe@32768": 2,
+    "qa_1@32768": 2,
+    "qa_2@32768": 2
+   },
+   "seconds": 12.6
+  },
+  "L=[32768]_n=2_s=1234": {
+   "counts": {
+    "niah_single_1@32768": 2,
+    "niah_single_2@32768": 2,
+    "niah_single_3@32768": 2,
+    "niah_multikey_1@32768": 2,
+    "niah_multikey_2@32768": 2,
+    "niah_multikey_3@32768": 2,
+    "niah_multivalue@32768": 2,
+    "niah_multiquery@32768": 2,
+    "vt@32768": 2,
+    "cwe@32768": 2,
+    "fwe@32768": 2,
+    "qa_1@32768": 2,
+    "qa_2@32768": 2
+   },
+   "seconds": 12.3
+  }
+ }
+}

@@ -1,0 +1,5 @@
+[05:09:18 +    4.8s] env: {"python": "3.13.18", "torch": "2.14.1+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB"]}
+[05:09:18 +    4.8s] installing ['wonderwords']
+[05:10:25 +   71.4s] downloaded Qwen/Qwen2.5-3B-Instruct in 64.6s
+[05:10:25 +   71.5s] launch exp4_qwen25_merge_dev: --exp exp4 --model /tmp/nb43 --backend hf --device cuda:0 --data-dir /tmp/ruler_data --out /content/work/out/exp4_qwen25_merge_dev.jsonl --budget-s 5328 --n 5 --seed 42 --start-idx 0 --tasks vt_essay,niah_single_2,vt,cwe --metrics ward,l2,cosine,inv_ward,cosine_inv
+[05:47:28 + 2295.0s] done exp4_qwen25_merge_dev: rc=0 in 2223.6s

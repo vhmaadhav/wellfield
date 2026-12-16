@@ -1,0 +1,5 @@
+[05:49:08 +    4.1s] env: {"python": "3.13.18", "torch": "2.14.1+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB"]}
+[05:49:08 +    4.1s] installing ['wonderwords']
+[05:50:31 +   87.0s] downloaded Qwen/Qwen2.5-3B-Instruct in 81.1s
+[05:50:31 +   87.2s] launch exp4b_qwen25_ci_bias_dev: --exp exp4b --model /tmp/nb43 --backend hf --device cuda:0 --data-dir /tmp/ruler_data --out /content/work/out/exp4b_qwen25_ci_bias_dev.jsonl --budget-s 4232 --n 5 --seed 42 --start-idx 0 --lengths 32768 --tasks vt_essay,niah_single_2,niah_multivalue,vt,qa_1,qa_2 --metrics cosine_inv
+[06:17:03 + 1679.3s] done exp4b_qwen25_ci_bias_dev: rc=0 in 1592.1s

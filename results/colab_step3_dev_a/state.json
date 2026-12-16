@@ -1,0 +1,194 @@
+{
+ "started_utc": "2026-12-15 03:50:39",
+ "env": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4 14.6 GiB"
+  ]
+ },
+ "plan": {
+  "stages": [
+   "test",
+   "ruler"
+  ],
+  "ruler_jobs": [
+   {
+    "name": "dev_base_r32k",
+    "arm": "sgf_orb",
+    "lengths": "32768",
+    "tasks": "cwe,fwe,niah_multivalue,vt",
+    "n": 5,
+    "seed": 42,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--recall-mass-cap",
+     "4",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "bench": "longbench",
+    "name": "dev_base_lb",
+    "arm": "sgf_orb",
+    "tasks": "passage_count,gov_report",
+    "split": "dev",
+    "n": 10,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--recall-mass-cap",
+     "4",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "dev_centered_r32k",
+    "arm": "sgf_orb",
+    "lengths": "32768",
+    "tasks": "cwe,fwe,niah_multivalue,vt",
+    "n": 5,
+    "seed": 42,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--bias-mode",
+     "centered",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "bench": "longbench",
+    "name": "dev_centered_lb",
+    "arm": "sgf_orb",
+    "tasks": "passage_count,gov_report",
+    "split": "dev",
+    "n": 10,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--bias-mode",
+     "centered",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "dev_sublinear_r32k",
+    "arm": "sgf_orb",
+    "lengths": "32768",
+    "tasks": "cwe,fwe,niah_multivalue,vt",
+    "n": 5,
+    "seed": 42,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--bias-mode",
+     "sublinear",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "bench": "longbench",
+    "name": "dev_sublinear_lb",
+    "arm": "sgf_orb",
+    "tasks": "passage_count,gov_report",
+    "split": "dev",
+    "n": 10,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--bias-mode",
+     "sublinear",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   }
+  ],
+  "budget_h": 2.0,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+ },
+ "stages": {
+  "test": {
+   "status": "ok",
+   "rc": 0,
+   "seconds": 16.3
+  },
+  "ruler": {
+   "status": "ok",
+   "seconds": 4846.9,
+   "result": [
+    {
+     "name": "dev_base_r32k",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 921.6,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks cwe,fwe,niah_multivalue,vt --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_base_r32k.jsonl --budget-s 6907 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev_base_lb",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 590.2,
+     "args": "--model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split dev --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_base_lb.jsonl --budget-s 5985 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev_centered_r32k",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 926.4,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks cwe,fwe,niah_multivalue,vt --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_centered_r32k.jsonl --budget-s 5395 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-v2 --R 512 --bias-mode centered --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev_centered_lb",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 594.9,
+     "args": "--model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split dev --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_centered_lb.jsonl --budget-s 4468 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --recall-v2 --R 512 --bias-mode centered --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev_sublinear_r32k",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 927.4,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks cwe,fwe,niah_multivalue,vt --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_sublinear_r32k.jsonl --budget-s 3873 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-v2 --R 512 --bias-mode sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev_sublinear_lb",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 592.2,
+     "args": "--model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split dev --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_sublinear_lb.jsonl --budget-s 2945 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --recall-v2 --R 512 --bias-mode sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    }
+   ]
+  }
+ },
+ "finished_s": 4846.9
+}

@@ -1,0 +1,17 @@
+[07:25:13 +    6.2s] env: {"python": "3.13.18", "torch": "2.14.1+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB"]}
+[07:25:13 +    6.2s] installing ['wonderwords']
+[07:25:33 +   26.1s] pytest rc=0 (17.8s):
+..................s.......................                               [100%]
+41 passed, 1 skipped in 14.94s
+
+[07:26:34 +   87.6s] downloaded Nanbeige/Nanbeige4.3-3B in 61.6s
+[07:31:43 +  396.7s] data L=32768 n=5 seed=42 (4 tasks) in 308.9s
+[07:31:45 +  398.9s] data longbench (['gov_report', 'passage_count']) in 2.2s
+[07:31:45 +  398.9s] launch dev_anc1024_r32k: --model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks cwe,fwe,niah_multivalue,vt --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_anc1024_r32k.jsonl --budget-s 6801 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --anchor-len 1024 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[07:47:03 + 1316.6s] done dev_anc1024_r32k: rc=0 in 917.7s
+[07:47:03 + 1316.8s] launch dev_anc1024_lb: --model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split dev --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_anc1024_lb.jsonl --budget-s 5883 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --anchor-len 1024 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[07:53:39 + 1712.2s] done dev_anc1024_lb: rc=0 in 395.4s
+[07:53:39 + 1712.5s] launch dev_anc1024_g2048_r32k: --model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks cwe,fwe,niah_multivalue,vt --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_anc1024_g2048_r32k.jsonl --budget-s 5487 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --anchor-len 1024 --G 2048 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[08:11:21 + 2774.5s] done dev_anc1024_g2048_r32k: rc=0 in 1062.0s
+[08:11:21 + 2774.8s] launch dev_anc1024_g2048_lb: --model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split dev --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_anc1024_g2048_lb.jsonl --budget-s 4425 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --anchor-len 1024 --G 2048 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[08:18:42 + 3215.1s] done dev_anc1024_g2048_lb: rc=0 in 440.3s

@@ -1,0 +1,20 @@
+{
+ "stream@131072": {
+  "arm": "stream",
+  "length": 131072,
+  "n": 30,
+  "errors": 0,
+  "per_task": {
+   "cwe": 18.0,
+   "fwe": 80.0,
+   "niah_multivalue": 0.0,
+   "niah_single_2": 0.0,
+   "qa_2": 40.0,
+   "vt": 0.0
+  },
+  "overall": 23.0,
+  "median_prefill_tok_s": 904.195,
+  "median_decode_tok_s": 10.485,
+  "median_resident_bytes": 327286784
+ }
+}

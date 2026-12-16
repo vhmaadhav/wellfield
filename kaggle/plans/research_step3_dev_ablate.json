@@ -1,0 +1,142 @@
+{
+  "stages": ["test", "ruler"],
+  "ruler_jobs": [
+    {
+      "lane": "0",
+      "name": "dev_base_r32k",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt,qa_1",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "0",
+      "bench": "longbench",
+      "name": "dev_base_lb",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "0",
+      "name": "dev_centered_r32k",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt,qa_1",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--bias-mode", "centered", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "0",
+      "bench": "longbench",
+      "name": "dev_centered_lb",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--bias-mode", "centered", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "0",
+      "name": "dev_sublinear_r32k",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt,qa_1",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--bias-mode", "sublinear", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "0",
+      "bench": "longbench",
+      "name": "dev_sublinear_lb",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--bias-mode", "sublinear", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "name": "dev_coherence_r32k",
+      "arm": "sgf_orb",
+      "devices": "cuda:1",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt,qa_1",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--coherence-alpha", "1.5", "--fast-kernels", "--ward-fp16", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "bench": "longbench",
+      "name": "dev_coherence_lb",
+      "arm": "sgf_orb",
+      "devices": "cuda:1",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--coherence-alpha", "1.5", "--fast-kernels", "--ward-fp16", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "name": "dev_freqmerge_r32k",
+      "arm": "sgf_orb",
+      "devices": "cuda:1",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt,qa_1",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--freq-merge-power", "1.5", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "bench": "longbench",
+      "name": "dev_freqmerge_lb",
+      "arm": "sgf_orb",
+      "devices": "cuda:1",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--freq-merge-power", "1.5", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "name": "dev_combo_r32k",
+      "arm": "sgf_orb",
+      "devices": "cuda:1",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt,qa_1",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--bias-mode", "centered", "--coherence-alpha", "1.5", "--freq-merge-power", "1.5", "--fast-kernels", "--ward-fp16", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "bench": "longbench",
+      "name": "dev_combo_lb",
+      "arm": "sgf_orb",
+      "devices": "cuda:1",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--bias-mode", "centered", "--coherence-alpha", "1.5", "--freq-merge-power", "1.5", "--fast-kernels", "--ward-fp16", "--cuda-graph"]
+    }
+  ],
+  "budget_h": 1.8,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

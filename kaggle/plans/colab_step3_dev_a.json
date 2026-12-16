@@ -1,0 +1,64 @@
+{
+  "stages": ["test", "ruler"],
+  "ruler_jobs": [
+    {
+      "name": "dev_base_r32k",
+      "arm": "sgf_orb",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "bench": "longbench",
+      "name": "dev_base_lb",
+      "arm": "sgf_orb",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "dev_centered_r32k",
+      "arm": "sgf_orb",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--bias-mode", "centered", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "bench": "longbench",
+      "name": "dev_centered_lb",
+      "arm": "sgf_orb",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--bias-mode", "centered", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "dev_sublinear_r32k",
+      "arm": "sgf_orb",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--bias-mode", "sublinear", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "bench": "longbench",
+      "name": "dev_sublinear_lb",
+      "arm": "sgf_orb",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--bias-mode", "sublinear", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    }
+  ],
+  "budget_h": 2.0,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

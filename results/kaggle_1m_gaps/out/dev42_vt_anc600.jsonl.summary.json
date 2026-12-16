@@ -1,0 +1,15 @@
+{
+ "sgf_orb@1048576": {
+  "arm": "sgf_orb",
+  "length": 1048576,
+  "n": 1,
+  "errors": 0,
+  "per_task": {
+   "vt": 100.0
+  },
+  "overall": 100.0,
+  "median_prefill_tok_s": 863.89,
+  "median_decode_tok_s": 11.13,
+  "median_resident_bytes": 523370496
+ }
+}

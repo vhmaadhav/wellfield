@@ -1,0 +1,4 @@
+[04:05:09] SGF CUDA kernels=[True] setup=0.51s
+[04:05:09] arm=sgf_orb devices=('cuda:1',) tp2=False quant=none fast=True ward_fp16=True merge_cuda=True graph=True recall_v2=True recall_cap=4.0 well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[04:24:27] sgf_orb L=1048576 niah_single_2 #0 score=100.0 prefill=909.93 tok/s decode=11.7 tok/s
+[04:24:27] summary -> /kaggle/working/out/dev42_s2_chunk1024.jsonl.summary.json

@@ -1,0 +1,16 @@
+[19:13:00] SGF CUDA kernels=[True] setup=0.15s
+[19:13:00] arm=sgf_orb devices=('cuda:0',) dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[19:13:10] sgf_orb L=4096 niah_single_1 #0 score=100.0 prefill=881.53 tok/s decode=13.84 tok/s
+[19:13:19] sgf_orb L=4096 niah_single_2 #0 score=100.0 prefill=982.28 tok/s decode=13.71 tok/s
+[19:13:33] sgf_orb L=4096 niah_single_3 #0 score=100.0 prefill=959.46 tok/s decode=13.58 tok/s
+[19:13:43] sgf_orb L=4096 niah_multikey_1 #0 score=100.0 prefill=946.46 tok/s decode=13.54 tok/s
+[19:13:54] sgf_orb L=4096 niah_multikey_2 #0 score=100.0 prefill=909.07 tok/s decode=13.43 tok/s
+[19:14:08] sgf_orb L=4096 niah_multikey_3 #0 score=100.0 prefill=882.02 tok/s decode=13.34 tok/s
+[19:14:22] sgf_orb L=4096 niah_multivalue #0 score=100.0 prefill=827.96 tok/s decode=13.06 tok/s
+[19:14:37] sgf_orb L=4096 niah_multiquery #0 score=50.0 prefill=821.06 tok/s decode=12.48 tok/s
+[19:14:45] sgf_orb L=4096 vt #0 score=100.0 prefill=753.13 tok/s decode=12.94 tok/s
+[19:15:00] sgf_orb L=4096 cwe #0 score=100.0 prefill=796.74 tok/s decode=12.97 tok/s
+[19:15:07] sgf_orb L=4096 fwe #0 score=100.0 prefill=845.91 tok/s decode=12.83 tok/s
+[19:15:11] sgf_orb L=4096 qa_1 #0 score=100.0 prefill=739.68 tok/s decode=12.82 tok/s
+[19:15:18] sgf_orb L=4096 qa_2 #0 score=100.0 prefill=812.38 tok/s decode=13.23 tok/s
+[19:15:18] summary -> /kaggle/working/out/sgf_orb.jsonl.summary.json

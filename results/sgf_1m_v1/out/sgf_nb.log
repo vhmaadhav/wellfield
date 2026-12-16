@@ -1,0 +1,14 @@
+[06:48:31 +    0.0s] sgf_nb start: budget=3.5 h, out=/kaggle/working/out, stages=['ruler']
+[06:48:31 +    0.3s] env: {"python": "3.13.16", "torch": "2.11.0+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB", "Tesla T4 14.6 GiB"], "disk_free_gb": {"/tmp": 2698.4, "/kaggle/working": 20.9}, "transformers": "5.20.2", "accelerate": "1.15.0", "tokenizers": "0.23.3", "huggingface_hub": "1.33.0"}
+[06:48:31 +    0.3s] src: ['sgf/__init__.py', 'sgf/caches.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/report.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py']
+[06:49:09 +   38.2s] downloaded Nanbeige/Nanbeige4.3-3B -> /tmp/nb43: 8.36 GB
+[07:03:17 +  886.3s] data L=1048576 n=1 (8 tasks): 841 s
+[07:03:17 +  886.3s] launch sgf_orb: budget 2.92 h, devices cuda:0
+[07:03:17 +  886.3s] launch sgf_orb_1: budget 2.92 h, devices cuda:1
+[09:15:37 + 8826.5s] done sgf_orb: rc=0 in 7940.2 s
+[09:16:35 + 8884.3s] done sgf_orb_1: rc=0 in 7998.0 s
+[09:16:35 + 8884.3s] == sgf_orb.jsonl.summary.json
+[09:16:35 + 8884.3s]   sgf_orb@1048576: n=3 errors=0 overall=33.3333 prefill_tok_s=397.52 decode_tok_s=7.13 resident_bytes=396492800
+[09:16:35 + 8884.3s] == sgf_orb_1.jsonl.summary.json
+[09:16:35 + 8884.3s]   sgf_orb@1048576: n=3 errors=0 overall=66.6667 prefill_tok_s=395.49 decode_tok_s=7.09 resident_bytes=396492800
+[09:16:35 + 8884.3s] out files: {"sgf_nb.log": 1298, "sgf_orb.jsonl": 14043, "sgf_orb.jsonl.summary.json": 306, "sgf_orb.log": 492, "sgf_orb_1.jsonl": 14244, "sgf_orb_1.jsonl.summary.json": 312, "sgf_orb_1.log": 501}

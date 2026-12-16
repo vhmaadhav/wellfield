@@ -1,0 +1,24 @@
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[09:31:20] LongBench CUDA kernels=[True]
+[09:31:43] LB sgf_orb test passage_count #50 tok=14892->14892 score=0.0 wall=23.107s
+[09:32:10] LB sgf_orb test passage_count #51 tok=16834->16834 score=0.0 wall=27.009s
+[09:32:30] LB sgf_orb test passage_count #52 tok=13157->13157 score=0.0 wall=20.043s
+[09:32:47] LB sgf_orb test passage_count #53 tok=11249->11249 score=0.0 wall=16.369s
+[09:33:01] LB sgf_orb test passage_count #54 tok=9603->9603 score=0.0 wall=14.013s
+[09:33:31] LB sgf_orb test passage_count #55 tok=19480->19480 score=0.0 wall=30.113s
+[09:34:10] LB sgf_orb test passage_count #56 tok=24771->24771 score=100.0 wall=38.377s
+[09:34:41] LB sgf_orb test passage_count #57 tok=20748->20748 score=0.0 wall=31.558s
+[09:35:07] LB sgf_orb test passage_count #58 tok=16951->16951 score=0.0 wall=26.165s
+[09:35:35] LB sgf_orb test passage_count #59 tok=18201->18201 score=100.0 wall=27.307s
+[09:36:26] LB sgf_orb test gov_report #50 tok=13135->13135 score=15.3846 wall=50.7s
+[09:37:21] LB sgf_orb test gov_report #51 tok=15570->15570 score=9.4787 wall=54.993s
+[09:38:08] LB sgf_orb test gov_report #52 tok=8807->8807 score=12.7186 wall=47.035s
+[09:38:50] LB sgf_orb test gov_report #53 tok=5893->5893 score=11.1392 wall=42.231s
+[09:39:35] LB sgf_orb test gov_report #54 tok=8211->8211 score=9.8408 wall=44.678s
+[09:40:18] LB sgf_orb test gov_report #55 tok=6742->6742 score=20.4947 wall=42.42s
+[09:41:03] LB sgf_orb test gov_report #56 tok=8279->8279 score=13.0841 wall=45.106s
+[09:41:43] LB sgf_orb test gov_report #57 tok=5763->5763 score=17.004 wall=40.509s
+[09:42:29] LB sgf_orb test gov_report #58 tok=8857->8857 score=12.1475 wall=45.55s
+[09:43:19] LB sgf_orb test gov_report #59 tok=11777->11777 score=15.1862 wall=49.283s
+[09:43:19] summary -> /content/work/out/ho_g2048_recsub_lb.jsonl.summary.json

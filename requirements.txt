@@ -1,0 +1,10 @@
+# Core (torch is preinstalled on Colab and Kaggle GPU images)
+torch>=2.4
+transformers>=4.50
+huggingface_hub>=0.25
+safetensors>=0.4
+numpy
+# RULER data generation
+wonderwords
+# Tests
+pytest

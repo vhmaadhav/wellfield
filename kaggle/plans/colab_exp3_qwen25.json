@@ -1,0 +1,20 @@
+{
+  "stages": ["ruler"],
+  "model_repo": "Qwen/Qwen2.5-3B-Instruct",
+  "ruler_jobs": [
+    {
+      "bench": "mechanisms",
+      "exp": "exp3",
+      "name": "exp3_qwen25_32k",
+      "arm": "mechanisms",
+      "backend": "hf",
+      "n": 10,
+      "extra": ["--tasks", "vt,vt_essay,cwe,fwe,qa_1,qa_2"]
+    }
+  ],
+  "budget_h": 2.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

@@ -1,0 +1,5 @@
+[04:19:22 +    4.6s] env: {"python": "3.13.18", "torch": "2.14.1+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB"]}
+[04:19:22 +    4.6s] installing ['wonderwords']
+[04:20:27 +   68.7s] downloaded Qwen/Qwen2.5-3B-Instruct in 62.2s
+[04:20:27 +   68.8s] launch exp3_qwen25_32k: --exp exp3 --model /tmp/nb43 --backend hf --device cuda:0 --data-dir /tmp/ruler_data --out /content/work/out/exp3_qwen25_32k.jsonl --budget-s 8931 --n 10 --tasks vt,vt_essay,cwe,fwe,qa_1,qa_2
+[04:45:57 + 1599.4s] done exp3_qwen25_32k: rc=0 in 1530.7s

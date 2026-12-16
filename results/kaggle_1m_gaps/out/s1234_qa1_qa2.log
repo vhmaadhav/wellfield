@@ -1,0 +1,7 @@
+[03:27:17] SGF CUDA kernels=[True] setup=0.52s
+[03:27:17] arm=sgf_orb devices=('cuda:0',) tp2=False quant=none fast=True ward_fp16=True merge_cuda=True graph=True recall_v2=True recall_cap=4.0 well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[03:44:33] sgf_orb L=1048576 qa_1 #0 score=100.0 prefill=1012.07 tok/s decode=8.34 tok/s
+[04:01:59] sgf_orb L=1048576 qa_1 #1 score=100.0 prefill=1005.34 tok/s decode=12.59 tok/s
+[04:19:21] sgf_orb L=1048576 qa_2 #0 score=100.0 prefill=1006.07 tok/s decode=12.36 tok/s
+[04:36:45] sgf_orb L=1048576 qa_2 #1 score=0.0 prefill=1006.29 tok/s decode=12.94 tok/s
+[04:36:45] summary -> /kaggle/working/out/s1234_qa1_qa2.jsonl.summary.json

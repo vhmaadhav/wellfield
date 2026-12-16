@@ -1,0 +1,32 @@
+{
+  "stages": ["ruler"],
+  "ruler_jobs": [
+    {
+      "lane": "0",
+      "bench": "mechanisms",
+      "exp": "exp2",
+      "name": "exp2_vt_lane0",
+      "arm": "mechanisms",
+      "backend": "nb",
+      "devices": "cuda:0",
+      "n": 10,
+      "extra": ["--lengths", "32768,131072", "--lane", "0", "--n-lanes", "2"]
+    },
+    {
+      "lane": "1",
+      "bench": "mechanisms",
+      "exp": "exp2",
+      "name": "exp2_vt_lane1",
+      "arm": "mechanisms",
+      "backend": "nb",
+      "devices": "cuda:1",
+      "n": 10,
+      "extra": ["--lengths", "32768,131072", "--lane", "1", "--n-lanes", "2"]
+    }
+  ],
+  "budget_h": 2.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

@@ -1,0 +1,30 @@
+[03:17:22 +    0.0s] sgf_nb start: budget=3.0 h, out=/kaggle/working/out, stages=['test', 'ruler']
+[03:17:22 +    0.3s] env: {"python": "3.13.16", "torch": "2.11.0+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB", "Tesla T4 14.6 GiB"], "disk_free_gb": {"/tmp": 2698.4, "/kaggle/working": 20.9}, "transformers": "5.20.2", "accelerate": "1.15.0", "tokenizers": "0.23.3", "huggingface_hub": "1.33.0"}
+[03:17:22 +    0.4s] src: ['sgf/__init__.py', 'sgf/answer.py', 'sgf/caches.py', 'sgf/cuda_ops.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/profile_inference.py', 'sgf/quant.py', 'sgf/report.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py', 'sgf/tp2.py', 'tests/test_fast.py', 'tests/test_sgf.py']
+[03:17:42 +   20.0s] ....................................                                     [100%]
+36 passed in 12.83s
+
+[03:18:15 +   53.5s] downloaded Nanbeige/Nanbeige4.3-3B -> /tmp/nb43: 8.36 GB
+[03:23:53 +  391.2s] data L=1048576 n=1 seed=42 (3 tasks): 338 s
+[03:26:56 +  574.1s] data L=1048576 n=2 seed=1234 (2 tasks): 183 s
+[03:26:56 +  574.1s] launch dev42_fwe_wcap16: budget 2.51 h, devices cuda:1
+[03:26:56 +  574.1s] launch s1234_qa1_qa2: budget 2.51 h, devices cuda:0
+[03:44:11 + 1609.3s] done dev42_fwe_wcap16: rc=0 in 1035.2 s
+[03:44:11 + 1609.3s] launch dev42_vt_anc600: budget 2.22 h, devices cuda:1
+[04:04:49 + 2847.1s] done dev42_vt_anc600: rc=0 in 1237.8 s
+[04:04:49 + 2847.1s] launch dev42_s2_chunk1024: budget 1.88 h, devices cuda:1
+[04:24:28 + 4026.0s] done dev42_s2_chunk1024: rc=0 in 1179.0 s
+[04:36:46 + 4764.5s] done s1234_qa1_qa2: rc=0 in 4190.4 s
+[04:36:46 + 4764.5s] launch dev42_s2_tp2: budget 1.34 h, devices cuda:0,cuda:1
+[04:49:22 + 5520.4s] done dev42_s2_tp2: rc=0 in 755.9 s
+[04:49:22 + 5520.4s] == dev42_fwe_wcap16.jsonl.summary.json
+[04:49:22 + 5520.4s]   sgf_orb@1048576: n=1 errors=0 overall=0.0 prefill_tok_s=936.84 decode_tok_s=11.96 resident_bytes=419561472
+[04:49:22 + 5520.4s] == dev42_s2_chunk1024.jsonl.summary.json
+[04:49:22 + 5520.4s]   sgf_orb@1048576: n=1 errors=0 overall=100.0 prefill_tok_s=909.93 decode_tok_s=11.7 resident_bytes=419561472
+[04:49:22 + 5520.4s] == dev42_s2_tp2.jsonl.summary.json
+[04:49:22 + 5520.4s]   sgf_orb@1048576: n=1 errors=0 overall=100.0 prefill_tok_s=1440.37 decode_tok_s=11.26 resident_bytes=419561472
+[04:49:22 + 5520.4s] == dev42_vt_anc600.jsonl.summary.json
+[04:49:22 + 5520.4s]   sgf_orb@1048576: n=1 errors=0 overall=100.0 prefill_tok_s=863.89 decode_tok_s=11.13 resident_bytes=523370496
+[04:49:22 + 5520.4s] == s1234_qa1_qa2.jsonl.summary.json
+[04:49:22 + 5520.4s]   sgf_orb@1048576: n=4 errors=0 overall=75.0 prefill_tok_s=1006.18 decode_tok_s=12.475 resident_bytes=419561472
+[04:49:22 + 5520.4s] out files: {"dev42_fwe_wcap16.jsonl": 4725, "dev42_fwe_wcap16.jsonl.summary.json": 250, "dev42_fwe_wcap16.log": 456, "dev42_s2_chunk1024.jsonl": 4764, "dev42_s2_chunk1024.jsonl.summary.json": 263, "dev42_s2_chunk1024.log": 469, "dev42_s2_tp2.jsonl": 5077, "dev42_s2_tp2.jsonl.summary.json": 265, "dev42_s2_tp2.log": 480, "dev42_vt_anc600.jsonl": 4632, "dev42_vt_anc600.jsonl.summary.json": 253, "dev42_vt_anc600.log": 457, "pytest.log": 100, "s1234_qa1_qa2.jsonl": 18581, "s1234_qa1_qa2.jsonl.summary.json": 273, "s1234_qa1_qa2.log": 724, "sgf_nb.log": 2660}

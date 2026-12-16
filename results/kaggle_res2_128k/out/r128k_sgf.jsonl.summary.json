@@ -1,0 +1,20 @@
+{
+ "sgf@131072": {
+  "arm": "sgf",
+  "length": 131072,
+  "n": 30,
+  "errors": 0,
+  "per_task": {
+   "cwe": 4.0,
+   "fwe": 80.0,
+   "niah_multivalue": 0.0,
+   "niah_single_2": 0.0,
+   "qa_2": 40.0,
+   "vt": 60.0
+  },
+  "overall": 30.6667,
+  "median_prefill_tok_s": 895.94,
+  "median_decode_tok_s": 12.475,
+  "median_resident_bytes": 396492800
+ }
+}

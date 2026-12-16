@@ -1,0 +1,52 @@
+{
+ "stream@4096": {
+  "arm": "stream",
+  "length": 4096,
+  "n": 13,
+  "errors": 0,
+  "per_task": {
+   "cwe": 90.0,
+   "fwe": 66.6667,
+   "niah_multikey_1": 100.0,
+   "niah_multikey_2": 0.0,
+   "niah_multikey_3": 100.0,
+   "niah_multiquery": 75.0,
+   "niah_multivalue": 75.0,
+   "niah_single_1": 0.0,
+   "niah_single_2": 0.0,
+   "niah_single_3": 0.0,
+   "qa_1": 100.0,
+   "qa_2": 100.0,
+   "vt": 40.0
+  },
+  "overall": 57.4359,
+  "median_prefill_tok_s": 974.46,
+  "median_decode_tok_s": 8.66,
+  "median_resident_bytes": 327286784
+ },
+ "stream@16384": {
+  "arm": "stream",
+  "length": 16384,
+  "n": 13,
+  "errors": 0,
+  "per_task": {
+   "cwe": 60.0,
+   "fwe": 100.0,
+   "niah_multikey_1": 0.0,
+   "niah_multikey_2": 0.0,
+   "niah_multikey_3": 0.0,
+   "niah_multiquery": 0.0,
+   "niah_multivalue": 25.0,
+   "niah_single_1": 0.0,
+   "niah_single_2": 0.0,
+   "niah_single_3": 0.0,
+   "qa_1": 100.0,
+   "qa_2": 100.0,
+   "vt": 0.0
+  },
+  "overall": 29.6154,
+  "median_prefill_tok_s": 921.16,
+  "median_decode_tok_s": 8.66,
+  "median_resident_bytes": 327286784
+ }
+}

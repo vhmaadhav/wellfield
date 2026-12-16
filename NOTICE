@@ -1,0 +1,17 @@
+Wellfield
+Copyright 2026 Maadhav V H and Sachin
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+An independent implementation, written from the public description of Semantic Gravity Fields
+(arXiv 2612.17084, Curtis Siemens). It is not the official implementation, and the authors' unpublished
+design choices (merge cost, write gates, recall scoring, configuration) are our own. The paper discloses a
+pending patent. No patent clearance is implied by this repository, and the Apache-2.0 licence grants rights
+only in the contributors' own contributions, not under any third-party patent. Check before commercial use.
+
+Third-party material:
+- RULER synthetic task generator, ported from NVIDIA/RULER at commit db43f92 (Apache-2.0).
+- LongBench (THUDM/LongBench), used as an evaluation dataset (MIT).
+- Nanbeige4.3-3B and Qwen2.5-3B-Instruct model weights are downloaded from their own repositories and keep their
+  own licences. No weights are stored here.
+- Other datasets used for tasks (for example PG-19 essays, HotpotQA, SQuAD) keep their own licences.

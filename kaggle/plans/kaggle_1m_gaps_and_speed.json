@@ -1,0 +1,66 @@
+{
+  "stages": ["test", "ruler"],
+  "ruler_jobs": [
+    {
+      "lane": "0",
+      "name": "s1234_qa1_qa2",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "lengths": "1048576",
+      "tasks": "qa_1,qa_2",
+      "n": 2,
+      "seed": 1234,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "name": "dev42_fwe_wcap16",
+      "arm": "sgf_orb",
+      "devices": "cuda:1",
+      "lengths": "1048576",
+      "tasks": "fwe",
+      "n": 1,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--well-mass-cap", "16", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "name": "dev42_vt_anc600",
+      "arm": "sgf_orb",
+      "devices": "cuda:1",
+      "lengths": "1048576",
+      "tasks": "vt",
+      "n": 1,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--anchor-len", "600", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "name": "dev42_s2_chunk1024",
+      "arm": "sgf_orb",
+      "devices": "cuda:1",
+      "lengths": "1048576",
+      "tasks": "niah_single_2",
+      "n": 1,
+      "seed": 42,
+      "chunk": 1024,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "after": "parallel",
+      "name": "dev42_s2_tp2",
+      "arm": "sgf_orb",
+      "devices": "cuda:0,cuda:1",
+      "lengths": "1048576",
+      "tasks": "niah_single_2",
+      "n": 1,
+      "seed": 42,
+      "extra": ["--tp2", "--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda"]
+    }
+  ],
+  "budget_h": 3.0,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

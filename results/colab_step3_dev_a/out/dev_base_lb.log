@@ -1,0 +1,24 @@
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[04:11:29] LongBench CUDA kernels=[True]
+[04:11:49] LB sgf_orb dev passage_count #0 tok=16499->16499 score=0.0 wall=20.337s
+[04:12:07] LB sgf_orb dev passage_count #1 tok=13524->13524 score=0.0 wall=17.344s
+[04:12:18] LB sgf_orb dev passage_count #2 tok=9230->9230 score=0.0 wall=11.202s
+[04:12:44] LB sgf_orb dev passage_count #3 tok=22603->22603 score=0.0 wall=26.157s
+[04:12:58] LB sgf_orb dev passage_count #4 tok=12240->12240 score=0.0 wall=13.736s
+[04:13:10] LB sgf_orb dev passage_count #5 tok=7537->7537 score=0.0 wall=11.602s
+[04:13:33] LB sgf_orb dev passage_count #6 tok=18979->18979 score=0.0 wall=23.177s
+[04:13:55] LB sgf_orb dev passage_count #7 tok=19073->19073 score=0.0 wall=22.127s
+[04:14:15] LB sgf_orb dev passage_count #8 tok=16695->16695 score=0.0 wall=19.418s
+[04:14:40] LB sgf_orb dev passage_count #9 tok=22083->22083 score=0.0 wall=25.549s
+[04:15:16] LB sgf_orb dev gov_report #0 tok=11065->11065 score=22.5071 wall=35.338s
+[04:15:59] LB sgf_orb dev gov_report #1 tok=16969->16969 score=12.3944 wall=42.64s
+[04:16:33] LB sgf_orb dev gov_report #2 tok=9800->9800 score=15.6962 wall=34.404s
+[04:17:08] LB sgf_orb dev gov_report #3 tok=8870->8870 score=14.1509 wall=34.452s
+[04:17:46] LB sgf_orb dev gov_report #4 tok=12826->12826 score=12.9534 wall=37.871s
+[04:18:18] LB sgf_orb dev gov_report #5 tok=8132->8132 score=11.1869 wall=32.532s
+[04:18:46] LB sgf_orb dev gov_report #6 tok=4241->4241 score=13.6364 wall=27.642s
+[04:19:27] LB sgf_orb dev gov_report #7 tok=15801->15801 score=10.7081 wall=41.176s
+[04:19:55] LB sgf_orb dev gov_report #8 tok=4121->4121 score=17.9866 wall=27.941s
+[04:20:37] LB sgf_orb dev gov_report #9 tok=15456->15456 score=12.8872 wall=41.321s
+[04:20:37] summary -> /content/work/out/dev_base_lb.jsonl.summary.json

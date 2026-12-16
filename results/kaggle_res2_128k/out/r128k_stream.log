@@ -1,0 +1,33 @@
+[08:13:32] SGF CUDA kernels=[True] setup=0.49s
+[08:13:32] arm=stream devices=('cuda:1',) tp2=False quant=none fast=True ward_fp16=False merge_cuda=False graph=False recall_v2=False recall_cap=None well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=0 stops=[166101, 166102] overhead=35
+[08:16:10] stream L=131072 niah_single_2 #0 score=0.0 prefill=897.07 tok/s decode=10.48 tok/s
+[08:18:47] stream L=131072 niah_single_2 #1 score=0.0 prefill=904.6 tok/s decode=10.49 tok/s
+[08:21:24] stream L=131072 niah_single_2 #2 score=0.0 prefill=904.75 tok/s decode=10.46 tok/s
+[08:24:01] stream L=131072 niah_single_2 #3 score=0.0 prefill=904.19 tok/s decode=10.49 tok/s
+[08:26:37] stream L=131072 niah_single_2 #4 score=0.0 prefill=905.28 tok/s decode=10.49 tok/s
+[08:29:15] stream L=131072 niah_multivalue #0 score=0.0 prefill=904.26 tok/s decode=10.47 tok/s
+[08:31:52] stream L=131072 niah_multivalue #1 score=0.0 prefill=902.23 tok/s decode=10.48 tok/s
+[08:34:29] stream L=131072 niah_multivalue #2 score=0.0 prefill=904.34 tok/s decode=10.48 tok/s
+[08:37:07] stream L=131072 niah_multivalue #3 score=0.0 prefill=902.11 tok/s decode=10.48 tok/s
+[08:39:44] stream L=131072 niah_multivalue #4 score=0.0 prefill=902.39 tok/s decode=10.47 tok/s
+[08:42:12] stream L=131072 vt #0 score=0.0 prefill=905.88 tok/s decode=10.75 tok/s
+[08:44:40] stream L=131072 vt #1 score=0.0 prefill=902.86 tok/s decode=10.72 tok/s
+[08:47:09] stream L=131072 vt #2 score=0.0 prefill=900.16 tok/s decode=10.71 tok/s
+[08:49:37] stream L=131072 vt #3 score=0.0 prefill=900.41 tok/s decode=10.68 tok/s
+[08:52:05] stream L=131072 vt #4 score=0.0 prefill=901.5 tok/s decode=10.73 tok/s
+[08:54:41] stream L=131072 cwe #0 score=20.0 prefill=908.13 tok/s decode=10.5 tok/s
+[08:57:17] stream L=131072 cwe #1 score=20.0 prefill=905.94 tok/s decode=10.46 tok/s
+[08:59:53] stream L=131072 cwe #2 score=10.0 prefill=904.22 tok/s decode=10.51 tok/s
+[09:02:29] stream L=131072 cwe #3 score=20.0 prefill=905.38 tok/s decode=10.5 tok/s
+[09:05:06] stream L=131072 cwe #4 score=20.0 prefill=903.06 tok/s decode=10.49 tok/s
+[09:07:32] stream L=131072 fwe #0 score=66.66666666666667 prefill=905.67 tok/s decode=10.4 tok/s
+[09:09:54] stream L=131072 fwe #1 score=66.66666666666667 prefill=906.89 tok/s decode=10.37 tok/s
+[09:12:20] stream L=131072 fwe #2 score=100.0 prefill=904.2 tok/s decode=10.37 tok/s
+[09:14:48] stream L=131072 fwe #3 score=100.0 prefill=903.99 tok/s decode=10.35 tok/s
+[09:17:09] stream L=131072 fwe #4 score=66.66666666666667 prefill=904.85 tok/s decode=10.36 tok/s
+[09:19:35] stream L=131072 qa_2 #0 score=100.0 prefill=907.28 tok/s decode=10.38 tok/s
+[09:21:59] stream L=131072 qa_2 #1 score=0.0 prefill=904.12 tok/s decode=10.74 tok/s
+[09:24:26] stream L=131072 qa_2 #2 score=0.0 prefill=902.44 tok/s decode=10.69 tok/s
+[09:26:54] stream L=131072 qa_2 #3 score=100.0 prefill=901.72 tok/s decode=10.72 tok/s
+[09:29:19] stream L=131072 qa_2 #4 score=0.0 prefill=900.64 tok/s decode=10.29 tok/s
+[09:29:19] summary -> /kaggle/working/out/r128k_stream.jsonl.summary.json

@@ -1,0 +1,18 @@
+{
+ "sgf_orb@32768": {
+  "arm": "sgf_orb",
+  "length": 32768,
+  "n": 20,
+  "errors": 0,
+  "per_task": {
+   "cwe": 40.0,
+   "fwe": 86.6667,
+   "niah_multivalue": 100.0,
+   "vt": 96.0
+  },
+  "overall": 80.6667,
+  "median_prefill_tok_s": 867.975,
+  "median_decode_tok_s": 11.46,
+  "median_resident_bytes": 419561472
+ }
+}

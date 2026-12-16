@@ -1,0 +1,24 @@
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[07:15:20] LongBench CUDA kernels=[True]
+[07:15:38] LB stream test passage_count #50 tok=14892->14892 score=0.0 wall=18.675s
+[07:15:58] LB stream test passage_count #51 tok=16834->16834 score=0.0 wall=19.683s
+[07:16:14] LB stream test passage_count #52 tok=13157->13157 score=0.0 wall=16.11s
+[07:16:28] LB stream test passage_count #53 tok=11249->11249 score=0.0 wall=14.067s
+[07:16:41] LB stream test passage_count #54 tok=9603->9603 score=0.0 wall=12.357s
+[07:17:03] LB stream test passage_count #55 tok=19480->19480 score=0.0 wall=22.041s
+[07:17:31] LB stream test passage_count #56 tok=24771->24771 score=0.0 wall=27.533s
+[07:17:54] LB stream test passage_count #57 tok=20748->20748 score=0.0 wall=23.441s
+[07:18:14] LB stream test passage_count #58 tok=16951->16951 score=0.0 wall=19.667s
+[07:18:35] LB stream test passage_count #59 tok=18201->18201 score=0.0 wall=20.854s
+[07:19:13] LB stream test gov_report #50 tok=13135->13135 score=14.0485 wall=37.216s
+[07:19:52] LB stream test gov_report #51 tok=15570->15570 score=11.0458 wall=39.76s
+[07:20:25] LB stream test gov_report #52 tok=8807->8807 score=13.9683 wall=32.961s
+[07:20:56] LB stream test gov_report #53 tok=5893->5893 score=11.9403 wall=30.187s
+[07:21:28] LB stream test gov_report #54 tok=8211->8211 score=12.61 wall=32.457s
+[07:21:59] LB stream test gov_report #55 tok=6742->6742 score=15.9851 wall=30.883s
+[07:22:32] LB stream test gov_report #56 tok=8279->8279 score=14.7343 wall=32.571s
+[07:23:02] LB stream test gov_report #57 tok=5763->5763 score=20.5405 wall=29.931s
+[07:23:35] LB stream test gov_report #58 tok=8857->8857 score=12.2807 wall=33.035s
+[07:24:11] LB stream test gov_report #59 tok=11777->11777 score=19.8864 wall=35.987s
+[07:24:11] summary -> /content/work/out/lb_stream.jsonl.summary.json

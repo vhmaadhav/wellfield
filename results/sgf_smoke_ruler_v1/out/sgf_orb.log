@@ -1,0 +1,28 @@
+[17:19:56] arm=sgf_orb devices=('cuda:0',) dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[17:20:15] sgf_orb L=4096 niah_single_1 #0 score=100.0 prefill=374.85 tok/s decode=8.38 tok/s
+[17:20:42] sgf_orb L=4096 niah_single_2 #0 score=100.0 prefill=302.11 tok/s decode=8.03 tok/s
+[17:21:12] sgf_orb L=4096 niah_single_3 #0 score=100.0 prefill=293.78 tok/s decode=7.85 tok/s
+[17:21:42] sgf_orb L=4096 niah_multikey_1 #0 score=0.0 prefill=291.39 tok/s decode=7.58 tok/s
+[17:22:03] sgf_orb L=4096 niah_multikey_2 #0 score=100.0 prefill=385.83 tok/s decode=8.06 tok/s
+[17:22:25] sgf_orb L=4096 niah_multikey_3 #0 score=100.0 prefill=389.26 tok/s decode=8.17 tok/s
+[17:22:52] sgf_orb L=4096 niah_multivalue #0 score=75.0 prefill=313.5 tok/s decode=7.74 tok/s
+[17:23:22] sgf_orb L=4096 niah_multiquery #0 score=50.0 prefill=290.4 tok/s decode=7.66 tok/s
+[17:23:37] sgf_orb L=4096 vt #0 score=0.0 prefill=374.71 tok/s decode=8.24 tok/s
+[17:24:03] sgf_orb L=4096 cwe #0 score=100.0 prefill=368.61 tok/s decode=8.08 tok/s
+[17:24:16] sgf_orb L=4096 fwe #0 score=100.0 prefill=462.02 tok/s decode=8.19 tok/s
+[17:24:22] sgf_orb L=4096 qa_1 #0 score=100.0 prefill=427.49 tok/s decode=7.75 tok/s
+[17:24:35] sgf_orb L=4096 qa_2 #0 score=100.0 prefill=335.33 tok/s decode=7.53 tok/s
+[17:25:52] sgf_orb L=16384 niah_single_1 #0 score=100.0 prefill=253.35 tok/s decode=6.9 tok/s
+[17:28:09] sgf_orb L=16384 niah_single_2 #0 score=100.0 prefill=132.3 tok/s decode=6.89 tok/s
+[17:30:18] sgf_orb L=16384 niah_single_3 #0 score=100.0 prefill=133.46 tok/s decode=7.04 tok/s
+[17:32:27] sgf_orb L=16384 niah_multikey_1 #0 score=100.0 prefill=132.3 tok/s decode=6.98 tok/s
+[17:34:03] sgf_orb L=16384 niah_multikey_2 #0 score=100.0 prefill=189.07 tok/s decode=6.88 tok/s
+[17:35:45] sgf_orb L=16384 niah_multikey_3 #0 score=100.0 prefill=192.31 tok/s decode=6.98 tok/s
+[17:38:03] sgf_orb L=16384 niah_multivalue #0 score=25.0 prefill=132.18 tok/s decode=6.9 tok/s
+[17:40:24] sgf_orb L=16384 niah_multiquery #0 score=75.0 prefill=132.55 tok/s decode=6.96 tok/s
+[17:41:37] sgf_orb L=16384 vt #0 score=0.0 prefill=236.75 tok/s decode=7.14 tok/s
+[17:43:43] sgf_orb L=16384 cwe #0 score=100.0 prefill=149.06 tok/s decode=6.94 tok/s
+[17:44:49] sgf_orb L=16384 fwe #0 score=100.0 prefill=258.37 tok/s decode=6.9 tok/s
+[17:46:50] sgf_orb L=16384 qa_1 #0 score=100.0 prefill=132.95 tok/s decode=7.11 tok/s
+[17:48:45] sgf_orb L=16384 qa_2 #0 score=100.0 prefill=148.22 tok/s decode=7.04 tok/s
+[17:48:45] summary -> /kaggle/working/out/sgf_orb.jsonl.summary.json

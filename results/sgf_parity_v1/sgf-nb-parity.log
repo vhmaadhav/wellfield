@@ -1,0 +1,19 @@
+[{"stream_name":"stdout","time":6.848233657,"data":"[01:35:40 +    0.0s] sgf_nb start: budget=1.0 h, out=/kaggle/working/out, stages=['parity']\n"}
+,{"stream_name":"stdout","time":7.127033741,"data":"[01:35:40 +    0.3s] env: {\"python\": \"3.13.16\", \"torch\": \"2.11.0+cu130\", \"cuda\": \"13.0\", \"gpus\": [\"Tesla T4 14.6 GiB\", \"Tesla T4 14.6 GiB\"], \"disk_free_gb\": {\"/tmp\": 2698.4, \"/kaggle/working\": 20.9}, \"transformers\": \"5.20.2\", \"accelerate\": \"1.15.0\", \"tokenizers\": \"0.23.3\", \"huggingface_hub\": \"1.33.0\"}\n"}
+,{"stream_name":"stdout","time":7.156282095,"data":"[01:35:40 +    0.3s] src: ['sgf/__init__.py', 'sgf/caches.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/report.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py']\n"}
+,{"stream_name":"stderr","time":11.915847289,"data":"\rFetching 12 files:   0%|          | 0/12 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":43.626550388,"data":"\rFetching 12 files:   8%|▊         | 1/12 [00:00\u003c00:02,  4.23it/s]\rFetching 12 files:  58%|█████▊    | 7/12 [00:00\u003c00:00, 17.75it/s]\rFetching 12 files:  75%|███████▌  | 9/12 [00:01\u003c00:00,  4.63it/s]\rFetching 12 files:  83%|████████▎ | 10/12 [00:20\u003c00:00,  4.63it/s]\rFetching 12 files:  92%|█████████▏| 11/12 [00:30\u003c00:04,  4.52s/it]\rFetching 12 files: 100%|██████████| 12/12 [00:31\u003c00:00,  3.92s/it]\rFetching 12 files: 100%|██████████| 12/12 [00:31\u003c00:00,  2.66s/it]\n"}
+,{"stream_name":"stdout","time":43.62723777,"data":"[01:36:17 +   36.8s] downloaded Nanbeige/Nanbeige4.3-3B -\u003e /tmp/nb43: 8.36 GB\n"}
+,{"stream_name":"stderr","time":315.690387142,"data":"download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json (download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json: \u003curlopen error [Errno -2] Name or service not known\u003e)\n"}
+,{"stream_name":"stdout","time":347.771684739,"data":"[01:41:21 +  340.9s] data L=4096 n=1: 291 s\n"}
+,{"stream_name":"stdout","time":405.964073709,"data":"[01:42:19 +  399.1s] parity fp32 vs ref (mean): {\"max_abs_logit_diff\": 0.0, \"kl_mean\": 0.0, \"kl_max\": 0.0, \"top1_agree\": 1.0}\n"}
+,{"stream_name":"stdout","time":428.444918449,"data":"[01:42:41 +  421.6s] parity fp16 vs ref (mean): {\"max_abs_logit_diff\": 1.00993013381958, \"kl_mean\": 5.1561323743953835e-05, \"kl_max\": 0.0041261103469878435, \"top1_agree\": 0.99560546875}\n"}
+,{"stream_name":"stdout","time":429.068228657,"data":"[01:42:42 +  422.2s] parity fp16 vs ref: top1=0.9956 KL=0.00005 -\u003e fallback_fp32=False\n"}
+,{"stream_name":"stdout","time":429.297893761,"data":"[01:42:42 +  422.5s] out files: {\"parity.json\": 2767, \"parity_ref_try0.log\": 2478, \"sgf_nb.log\": 1073}\n"}
+,{"stream_name":"stderr","time":431.643277415,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":431.643303735,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":431.837756146,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":431.837784077,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":432.580399974,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":433.557450083,"data":"[NbConvertApp] Writing 425036 bytes to __results__.html\n"}
+]

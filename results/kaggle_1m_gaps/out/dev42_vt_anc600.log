@@ -1,0 +1,4 @@
+[03:44:31] SGF CUDA kernels=[True] setup=0.53s
+[03:44:31] arm=sgf_orb devices=('cuda:1',) tp2=False quant=none fast=True ward_fp16=True merge_cuda=True graph=True recall_v2=True recall_cap=4.0 well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=600 sinks=2955 stops=[166101, 166102] overhead=35
+[04:04:48] sgf_orb L=1048576 vt #0 score=100.0 prefill=863.89 tok/s decode=11.13 tok/s
+[04:04:48] summary -> /kaggle/working/out/dev42_vt_anc600.jsonl.summary.json

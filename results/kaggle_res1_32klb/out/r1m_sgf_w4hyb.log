@@ -1,0 +1,6 @@
+[05:08:57] quantize=w4a16_hybrid_lm8 setup=1.62s
+[05:08:58] SGF CUDA kernels=[True] setup=0.60s
+[05:08:58] arm=sgf_orb devices=('cuda:0',) tp2=False quant=w4a16_hybrid_lm8 fast=True ward_fp16=True merge_cuda=True graph=True recall_v2=True recall_cap=4.0 well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[05:29:26] sgf_orb L=1048576 niah_single_2 #0 score=100.0 prefill=857.84 tok/s decode=21.87 tok/s
+[05:50:00] sgf_orb L=1048576 niah_multivalue #0 score=100.0 prefill=853.54 tok/s decode=20.39 tok/s
+[05:50:00] summary -> /kaggle/working/out/r1m_sgf_w4hyb.jsonl.summary.json

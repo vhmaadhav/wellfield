@@ -1,0 +1,24 @@
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[07:03:37] LongBench CUDA kernels=[True]
+[07:03:38] LB rag test passage_count #50 tok=14892->152 score=0.0 wall=1.253s
+[07:03:39] LB rag test passage_count #51 tok=16834->165 score=0.0 wall=0.365s
+[07:03:39] LB rag test passage_count #52 tok=13157->277 score=0.0 wall=0.452s
+[07:03:40] LB rag test passage_count #53 tok=11249->226 score=0.0 wall=0.369s
+[07:03:40] LB rag test passage_count #54 tok=9603->164 score=0.0 wall=0.318s
+[07:03:41] LB rag test passage_count #55 tok=19480->249 score=0.0 wall=0.398s
+[07:03:41] LB rag test passage_count #56 tok=24771->371 score=0.0 wall=0.498s
+[07:03:42] LB rag test passage_count #57 tok=20748->191 score=0.0 wall=0.377s
+[07:03:45] LB rag test passage_count #58 tok=16951->599 score=0.0 wall=2.69s
+[07:03:45] LB rag test passage_count #59 tok=18201->143 score=0.0 wall=0.354s
+[07:04:01] LB rag test gov_report #50 tok=13135->116 score=12.0577 wall=15.853s
+[07:04:17] LB rag test gov_report #51 tok=15570->150 score=9.1898 wall=16.074s
+[07:04:33] LB rag test gov_report #52 tok=8807->118 score=12.943 wall=15.874s
+[07:04:49] LB rag test gov_report #53 tok=5893->128 score=9.3671 wall=15.832s
+[07:05:05] LB rag test gov_report #54 tok=8211->167 score=10.2339 wall=15.949s
+[07:05:21] LB rag test gov_report #55 tok=6742->158 score=22.2973 wall=15.979s
+[07:05:37] LB rag test gov_report #56 tok=8279->159 score=11.5702 wall=15.957s
+[07:05:54] LB rag test gov_report #57 tok=5763->158 score=13.8852 wall=15.969s
+[07:06:10] LB rag test gov_report #58 tok=8857->187 score=12.6776 wall=16.027s
+[07:06:26] LB rag test gov_report #59 tok=11777->154 score=14.9506 wall=16.014s
+[07:06:26] summary -> /content/work/out/lb_rag.jsonl.summary.json

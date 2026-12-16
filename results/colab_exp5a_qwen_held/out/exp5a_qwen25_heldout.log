@@ -1,0 +1,74 @@
+download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json (download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json: <urlopen error [Errno -2] Name or service not known>)
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/434 [00:00<?, ?it/s]Loading weights:   0%|          | 1/434 [00:04<30:57,  4.29s/it]Loading weights:  28%|██▊       | 123/434 [00:04<00:08, 36.70it/s]Loading weights:  33%|███▎      | 145/434 [00:05<00:08, 33.90it/s]Loading weights:  36%|███▋      | 158/434 [00:06<00:09, 30.58it/s]Loading weights:  38%|███▊      | 167/434 [00:06<00:09, 28.09it/s]Loading weights:  40%|████      | 174/434 [00:07<00:11, 22.73it/s]Loading weights:  42%|████▏     | 183/434 [00:07<00:09, 25.66it/s]Loading weights:  43%|████▎     | 188/434 [00:07<00:10, 22.99it/s]Loading weights:  45%|████▍     | 195/434 [00:08<00:10, 22.13it/s]Loading weights:  46%|████▌     | 199/434 [00:08<00:12, 19.32it/s]Loading weights:  48%|████▊     | 207/434 [00:08<00:09, 23.60it/s]Loading weights:  49%|████▊     | 211/434 [00:09<00:11, 18.84it/s]Loading weights:  50%|█████     | 219/434 [00:09<00:11, 18.33it/s]Loading weights:  51%|█████     | 222/434 [00:10<00:14, 14.72it/s]Loading weights:  53%|█████▎    | 231/434 [00:10<00:10, 20.17it/s]Loading weights:  54%|█████▍    | 234/434 [00:10<00:12, 15.61it/s]Loading weights:  56%|█████▌    | 243/434 [00:11<00:11, 17.19it/s]Loading weights:  57%|█████▋    | 246/434 [00:11<00:12, 14.50it/s]Loading weights:  59%|█████▉    | 255/434 [00:11<00:08, 20.93it/s]Loading weights:  59%|█████▉    | 258/434 [00:11<00:10, 17.43it/s]Loading weights:  62%|██████▏   | 267/434 [00:12<00:08, 20.25it/s]Loading weights:  62%|██████▏   | 270/434 [00:12<00:10, 16.35it/s]Loading weights:  64%|██████▍   | 279/434 [00:12<00:06, 23.00it/s]Loading weights:  65%|██████▌   | 283/434 [00:13<00:08, 18.74it/s]Loading weights:  67%|██████▋   | 291/434 [00:13<00:07, 20.07it/s]Loading weights:  68%|██████▊   | 294/434 [00:13<00:08, 16.22it/s]Loading weights:  70%|██████▉   | 303/434 [00:14<00:05, 22.80it/s]Loading weights:  71%|███████   | 306/434 [00:14<00:07, 17.68it/s]Loading weights:  73%|███████▎  | 315/434 [00:14<00:05, 20.35it/s]Loading weights:  73%|███████▎  | 318/434 [00:15<00:07, 16.40it/s]Loading weights:  75%|███████▌  | 327/434 [00:15<00:04, 22.91it/s]Loading weights:  76%|███████▌  | 330/434 [00:15<00:05, 17.72it/s]Loading weights:  78%|███████▊  | 339/434 [00:16<00:04, 20.17it/s]Loading weights:  79%|███████▉  | 342/434 [00:16<00:05, 16.23it/s]Loading weights:  81%|████████  | 351/434 [00:16<00:03, 22.96it/s]Loading weights:  82%|████████▏ | 354/434 [00:16<00:04, 17.73it/s]Loading weights:  84%|████████▎ | 363/434 [00:17<00:03, 20.28it/s]Loading weights:  84%|████████▍ | 366/434 [00:17<00:04, 16.41it/s]Loading weights:  86%|████████▋ | 375/434 [00:17<00:02, 23.27it/s]Loading weights:  87%|████████▋ | 379/434 [00:18<00:02, 18.88it/s]Loading weights:  89%|████████▉ | 387/434 [00:18<00:02, 20.07it/s]Loading weights:  90%|████████▉ | 390/434 [00:18<00:02, 16.26it/s]Loading weights:  92%|█████████▏| 399/434 [00:19<00:01, 23.18it/s]Loading weights:  93%|█████████▎| 403/434 [00:19<00:01, 18.77it/s]Loading weights:  95%|█████████▍| 411/434 [00:19<00:01, 19.97it/s]Loading weights:  95%|█████████▌| 414/434 [00:20<00:01, 16.13it/s]Loading weights:  97%|█████████▋| 423/434 [00:20<00:00, 22.95it/s]Loading weights:  98%|█████████▊| 427/434 [00:20<00:00, 18.77it/s]Loading weights: 100%|██████████| 434/434 [00:20<00:00, 20.98it/s]
+[06:23:51] Exp5 start: model=/tmp/nb43 backend=hf lane=0/1 metric=cosine_inv bias=(default, wcap=4.0, rcap=4.0, mbias=1.0) G=1024 L=[32768] seed=1234 idx=10..19 tasks=['vt_essay', 'niah_single_2', 'niah_multivalue', 'vt', 'cwe', 'qa_1', 'qa_2']
+[06:24:30] Exp5 L=32768 vt_essay        #10 (37.13s): rag= 80.0 mask=100.0 | ward(sgf=  0.0,orb= 60.0) | cosine_inv(sgf=100.0,orb= 20.0)
+[06:25:09] Exp5 L=32768 vt_essay        #11 (38.62s): rag= 80.0 mask= 80.0 | ward(sgf=  0.0,orb= 60.0) | cosine_inv(sgf= 20.0,orb= 60.0)
+[06:25:49] Exp5 L=32768 vt_essay        #12 (39.72s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb= 60.0) | cosine_inv(sgf= 60.0,orb= 40.0)
+[06:26:30] Exp5 L=32768 vt_essay        #13 (41.5s): rag= 80.0 mask= 40.0 | ward(sgf= 40.0,orb= 40.0) | cosine_inv(sgf= 80.0,orb= 40.0)
+[06:27:09] Exp5 L=32768 vt_essay        #14 (38.78s): rag= 80.0 mask=100.0 | ward(sgf=  0.0,orb= 60.0) | cosine_inv(sgf= 20.0,orb= 40.0)
+[06:27:50] Exp5 L=32768 vt_essay        #15 (40.55s): rag=100.0 mask= 80.0 | ward(sgf= 40.0,orb= 60.0) | cosine_inv(sgf= 40.0,orb= 60.0)
+[06:28:30] Exp5 L=32768 vt_essay        #16 (40.47s): rag= 80.0 mask= 60.0 | ward(sgf=  0.0,orb= 60.0) | cosine_inv(sgf= 60.0,orb= 60.0)
+[06:29:10] Exp5 L=32768 vt_essay        #17 (40.03s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb= 60.0) | cosine_inv(sgf= 40.0,orb= 60.0)
+[06:29:49] Exp5 L=32768 vt_essay        #18 (39.36s): rag=100.0 mask= 20.0 | ward(sgf=  0.0,orb= 60.0) | cosine_inv(sgf= 60.0,orb=100.0)
+[06:30:29] Exp5 L=32768 vt_essay        #19 (39.64s): rag= 40.0 mask=100.0 | ward(sgf=  0.0,orb= 60.0) | cosine_inv(sgf= 80.0,orb= 40.0)
+[06:31:30] Exp5 L=32768 niah_single_2   #10 (48.22s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:32:10] Exp5 L=32768 niah_single_2   #11 (40.06s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:32:47] Exp5 L=32768 niah_single_2   #12 (37.04s): rag=100.0 mask=100.0 | ward(sgf=100.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:33:29] Exp5 L=32768 niah_single_2   #13 (41.59s): rag=100.0 mask=100.0 | ward(sgf=100.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:34:06] Exp5 L=32768 niah_single_2   #14 (36.76s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:34:44] Exp5 L=32768 niah_single_2   #15 (37.97s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:35:18] Exp5 L=32768 niah_single_2   #16 (34.87s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:35:54] Exp5 L=32768 niah_single_2   #17 (35.38s): rag=100.0 mask=100.0 | ward(sgf=100.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:36:27] Exp5 L=32768 niah_single_2   #18 (33.57s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:37:15] Exp5 L=32768 niah_single_2   #19 (47.48s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:38:14] Exp5 L=32768 niah_multivalue #10 (55.78s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf= 50.0,orb=100.0)
+[06:39:06] Exp5 L=32768 niah_multivalue #11 (51.5s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf= 75.0,orb=100.0)
+[06:40:02] Exp5 L=32768 niah_multivalue #12 (56.07s): rag=100.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf= 25.0,orb=100.0)
+[06:41:09] Exp5 L=32768 niah_multivalue #13 (67.02s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf= 25.0,orb=100.0)
+[06:42:14] Exp5 L=32768 niah_multivalue #14 (65.29s): rag=100.0 mask= 75.0 | ward(sgf=  0.0,orb= 75.0) | cosine_inv(sgf= 75.0,orb=100.0)
+[06:43:22] Exp5 L=32768 niah_multivalue #15 (67.49s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf= 25.0,orb=100.0)
+[06:44:27] Exp5 L=32768 niah_multivalue #16 (65.02s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf= 75.0,orb=100.0)
+[06:45:26] Exp5 L=32768 niah_multivalue #17 (58.71s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf= 50.0,orb=100.0)
+[06:46:20] Exp5 L=32768 niah_multivalue #18 (54.77s): rag=100.0 mask=100.0 | ward(sgf= 25.0,orb=100.0) | cosine_inv(sgf= 75.0,orb=100.0)
+[06:47:07] Exp5 L=32768 niah_multivalue #19 (46.91s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf= 25.0,orb=100.0)
+[06:47:53] Exp5 L=32768 vt              #10 (41.69s): rag= 80.0 mask= 60.0 | ward(sgf= 80.0,orb=100.0) | cosine_inv(sgf= 40.0,orb=100.0)
+[06:48:34] Exp5 L=32768 vt              #11 (41.01s): rag= 80.0 mask=100.0 | ward(sgf= 60.0,orb= 80.0) | cosine_inv(sgf= 20.0,orb=100.0)
+[06:49:13] Exp5 L=32768 vt              #12 (39.89s): rag=100.0 mask=100.0 | ward(sgf= 60.0,orb=100.0) | cosine_inv(sgf= 60.0,orb=100.0)
+[06:49:55] Exp5 L=32768 vt              #13 (41.5s): rag= 80.0 mask=100.0 | ward(sgf= 60.0,orb=100.0) | cosine_inv(sgf= 60.0,orb= 20.0)
+[06:50:37] Exp5 L=32768 vt              #14 (41.9s): rag= 80.0 mask= 80.0 | ward(sgf= 60.0,orb= 40.0) | cosine_inv(sgf= 20.0,orb=100.0)
+[06:51:18] Exp5 L=32768 vt              #15 (41.18s): rag=100.0 mask= 80.0 | ward(sgf= 80.0,orb= 60.0) | cosine_inv(sgf= 60.0,orb= 60.0)
+[06:52:00] Exp5 L=32768 vt              #16 (41.6s): rag= 80.0 mask= 60.0 | ward(sgf= 60.0,orb= 60.0) | cosine_inv(sgf= 80.0,orb=100.0)
+[06:52:41] Exp5 L=32768 vt              #17 (41.71s): rag= 80.0 mask= 80.0 | ward(sgf= 80.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:53:23] Exp5 L=32768 vt              #18 (41.66s): rag=100.0 mask=100.0 | ward(sgf=100.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:54:04] Exp5 L=32768 vt              #19 (41.18s): rag= 80.0 mask=100.0 | ward(sgf= 80.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[06:55:09] Exp5 L=32768 cwe             #10 (61.81s): rag=  0.0 mask=  0.0 | ward(sgf= 40.0,orb= 40.0) | cosine_inv(sgf= 30.0,orb= 30.0)
+[06:56:12] Exp5 L=32768 cwe             #11 (63.08s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf= 30.0,orb= 30.0)
+[06:57:23] Exp5 L=32768 cwe             #12 (70.52s): rag=  0.0 mask=  0.0 | ward(sgf= 20.0,orb= 20.0) | cosine_inv(sgf= 10.0,orb= 10.0)
+[06:58:32] Exp5 L=32768 cwe             #13 (68.81s): rag=  0.0 mask=  0.0 | ward(sgf= 10.0,orb= 10.0) | cosine_inv(sgf= 20.0,orb= 20.0)
+[06:59:36] Exp5 L=32768 cwe             #14 (64.49s): rag=  0.0 mask=  0.0 | ward(sgf= 40.0,orb= 40.0) | cosine_inv(sgf= 20.0,orb= 20.0)
+[07:00:35] Exp5 L=32768 cwe             #15 (58.91s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:01:46] Exp5 L=32768 cwe             #16 (70.75s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf= 20.0,orb= 20.0)
+[07:02:51] Exp5 L=32768 cwe             #17 (64.73s): rag=  0.0 mask= 30.0 | ward(sgf= 10.0,orb= 10.0) | cosine_inv(sgf= 30.0,orb= 30.0)
+[07:03:59] Exp5 L=32768 cwe             #18 (68.25s): rag=  0.0 mask=  0.0 | ward(sgf= 30.0,orb= 30.0) | cosine_inv(sgf= 40.0,orb= 40.0)
+[07:05:10] Exp5 L=32768 cwe             #19 (71.44s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf= 10.0,orb= 10.0)
+[07:05:56] Exp5 L=32768 qa_1            #10 (40.48s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:06:29] Exp5 L=32768 qa_1            #11 (32.68s): rag=100.0 mask=100.0 | ward(sgf=100.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[07:07:01] Exp5 L=32768 qa_1            #12 (32.34s): rag=100.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:07:36] Exp5 L=32768 qa_1            #13 (35.06s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:08:17] Exp5 L=32768 qa_1            #14 (40.23s): rag=100.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:08:50] Exp5 L=32768 qa_1            #15 (32.94s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:09:25] Exp5 L=32768 qa_1            #16 (35.61s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:10:02] Exp5 L=32768 qa_1            #17 (37.03s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=  0.0,orb=100.0)
+[07:10:35] Exp5 L=32768 qa_1            #18 (32.39s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=  0.0,orb=100.0)
+[07:11:11] Exp5 L=32768 qa_1            #19 (36.72s): rag=  0.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=  0.0,orb=100.0)
+[07:11:51] Exp5 L=32768 qa_2            #10 (33.26s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=  0.0,orb=100.0)
+[07:12:24] Exp5 L=32768 qa_2            #11 (32.8s): rag=100.0 mask=100.0 | ward(sgf=  0.0,orb=100.0) | cosine_inv(sgf=  0.0,orb=100.0)
+[07:12:57] Exp5 L=32768 qa_2            #12 (33.63s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:13:28] Exp5 L=32768 qa_2            #13 (31.1s): rag=100.0 mask=100.0 | ward(sgf=100.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[07:14:04] Exp5 L=32768 qa_2            #14 (35.45s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:14:37] Exp5 L=32768 qa_2            #15 (33.69s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:15:09] Exp5 L=32768 qa_2            #16 (31.31s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:15:39] Exp5 L=32768 qa_2            #17 (29.94s): rag=100.0 mask=100.0 | ward(sgf=100.0,orb=100.0) | cosine_inv(sgf=100.0,orb=100.0)
+[07:16:11] Exp5 L=32768 qa_2            #18 (32.69s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)
+[07:16:44] Exp5 L=32768 qa_2            #19 (32.71s): rag=  0.0 mask=  0.0 | ward(sgf=  0.0,orb=  0.0) | cosine_inv(sgf=  0.0,orb=  0.0)

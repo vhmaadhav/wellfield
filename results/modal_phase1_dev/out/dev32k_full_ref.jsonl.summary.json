@@ -1,0 +1,27 @@
+{
+ "full@32768": {
+  "arm": "full",
+  "length": 32768,
+  "n": 13,
+  "errors": 0,
+  "per_task": {
+   "cwe": 100.0,
+   "fwe": 100.0,
+   "niah_multikey_1": 100.0,
+   "niah_multikey_2": 100.0,
+   "niah_multikey_3": 100.0,
+   "niah_multiquery": 100.0,
+   "niah_multivalue": 75.0,
+   "niah_single_1": 100.0,
+   "niah_single_2": 100.0,
+   "niah_single_3": 100.0,
+   "qa_1": 100.0,
+   "qa_2": 100.0,
+   "vt": 100.0
+  },
+  "overall": 98.0769,
+  "median_prefill_tok_s": 613.22,
+  "median_decode_tok_s": 7.56,
+  "median_resident_bytes": 5886296064
+ }
+}

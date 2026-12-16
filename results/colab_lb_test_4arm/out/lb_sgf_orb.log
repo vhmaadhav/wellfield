@@ -1,0 +1,24 @@
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[06:55:29] LongBench CUDA kernels=[True]
+[06:55:44] LB sgf_orb test passage_count #50 tok=14892->14892 score=0.0 wall=15.012s
+[06:55:59] LB sgf_orb test passage_count #51 tok=16834->16834 score=0.0 wall=15.47s
+[06:56:12] LB sgf_orb test passage_count #52 tok=13157->13157 score=0.0 wall=12.489s
+[06:56:23] LB sgf_orb test passage_count #53 tok=11249->11249 score=0.0 wall=10.63s
+[06:56:32] LB sgf_orb test passage_count #54 tok=9603->9603 score=0.0 wall=9.284s
+[06:56:51] LB sgf_orb test passage_count #55 tok=19480->19480 score=0.0 wall=18.863s
+[06:57:16] LB sgf_orb test passage_count #56 tok=24771->24771 score=0.0 wall=24.583s
+[06:57:36] LB sgf_orb test passage_count #57 tok=20748->20748 score=0.0 wall=20.827s
+[06:57:56] LB sgf_orb test passage_count #58 tok=16951->16951 score=0.0 wall=19.808s
+[06:58:14] LB sgf_orb test passage_count #59 tok=18201->18201 score=100.0 wall=17.98s
+[06:58:47] LB sgf_orb test gov_report #50 tok=13135->13135 score=13.7384 wall=31.849s
+[06:59:21] LB sgf_orb test gov_report #51 tok=15570->15570 score=11.071 wall=34.413s
+[06:59:49] LB sgf_orb test gov_report #52 tok=8807->8807 score=12.2257 wall=27.529s
+[07:00:14] LB sgf_orb test gov_report #53 tok=5893->5893 score=10.3535 wall=24.711s
+[07:00:41] LB sgf_orb test gov_report #54 tok=8211->8211 score=9.4675 wall=27.137s
+[07:01:07] LB sgf_orb test gov_report #55 tok=6742->6742 score=20.0345 wall=25.674s
+[07:01:34] LB sgf_orb test gov_report #56 tok=8279->8279 score=12.0853 wall=27.22s
+[07:01:59] LB sgf_orb test gov_report #57 tok=5763->5763 score=17.3913 wall=24.73s
+[07:02:27] LB sgf_orb test gov_report #58 tok=8857->8857 score=13.6364 wall=27.785s
+[07:02:57] LB sgf_orb test gov_report #59 tok=11777->11777 score=14.3058 wall=30.646s
+[07:02:58] summary -> /content/work/out/lb_sgf_orb.jsonl.summary.json

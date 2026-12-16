@@ -1,0 +1,102 @@
+{
+  "stages": ["ruler"],
+  "ruler_jobs": [
+    {
+      "lane": "0",
+      "bench": "mechanisms",
+      "exp": "exp5",
+      "name": "exp5b_nb_32k_lane0",
+      "arm": "mechanisms",
+      "backend": "nb",
+      "devices": "cuda:0",
+      "n": 10,
+      "extra": [
+        "--seed", "1234",
+        "--start-idx", "10",
+        "--lengths", "32768",
+        "--tasks", "vt_essay,niah_single_2,niah_multivalue,vt,cwe,qa_1",
+        "--metrics", "cosine_inv",
+        "--bias-mode", "default",
+        "--well-mass-cap", "4.0",
+        "--recall-mass-cap", "4.0",
+        "--mass-bias", "1.0",
+        "--lane", "0",
+        "--n-lanes", "2"
+      ]
+    },
+    {
+      "lane": "1",
+      "bench": "mechanisms",
+      "exp": "exp5",
+      "name": "exp5b_nb_32k_lane1",
+      "arm": "mechanisms",
+      "backend": "nb",
+      "devices": "cuda:1",
+      "n": 10,
+      "extra": [
+        "--seed", "1234",
+        "--start-idx", "10",
+        "--lengths", "32768",
+        "--tasks", "vt_essay,niah_single_2,niah_multivalue,vt,cwe,qa_1",
+        "--metrics", "cosine_inv",
+        "--bias-mode", "default",
+        "--well-mass-cap", "4.0",
+        "--recall-mass-cap", "4.0",
+        "--mass-bias", "1.0",
+        "--lane", "1",
+        "--n-lanes", "2"
+      ]
+    },
+    {
+      "lane": "0",
+      "bench": "mechanisms",
+      "exp": "exp5",
+      "name": "exp5b_nb_128k_lane0",
+      "arm": "mechanisms",
+      "backend": "nb",
+      "devices": "cuda:0",
+      "n": 10,
+      "extra": [
+        "--seed", "1234",
+        "--start-idx", "10",
+        "--lengths", "131072",
+        "--tasks", "vt_essay,niah_single_2",
+        "--metrics", "cosine_inv",
+        "--bias-mode", "default",
+        "--well-mass-cap", "4.0",
+        "--recall-mass-cap", "4.0",
+        "--mass-bias", "1.0",
+        "--lane", "0",
+        "--n-lanes", "2"
+      ]
+    },
+    {
+      "lane": "1",
+      "bench": "mechanisms",
+      "exp": "exp5",
+      "name": "exp5b_nb_128k_lane1",
+      "arm": "mechanisms",
+      "backend": "nb",
+      "devices": "cuda:1",
+      "n": 10,
+      "extra": [
+        "--seed", "1234",
+        "--start-idx", "10",
+        "--lengths", "131072",
+        "--tasks", "vt_essay,niah_single_2",
+        "--metrics", "cosine_inv",
+        "--bias-mode", "default",
+        "--well-mass-cap", "4.0",
+        "--recall-mass-cap", "4.0",
+        "--mass-bias", "1.0",
+        "--lane", "1",
+        "--n-lanes", "2"
+      ]
+    }
+  ],
+  "budget_h": 2.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

@@ -1,0 +1,109 @@
+{
+  "stages": ["test", "ruler"],
+  "ruler_jobs": [
+    {
+      "lane": "0",
+      "name": "r1m_sgf_w4hyb",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "lengths": "1048576",
+      "tasks": "niah_single_2,niah_multivalue",
+      "n": 1,
+      "seed": 1234,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph", "--quant", "w4a16_hybrid_lm8"]
+    },
+    {
+      "lane": "0",
+      "name": "r32k_sgf_orb",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "lengths": "32768",
+      "tasks": "all",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "0",
+      "name": "r32k_rag",
+      "arm": "rag",
+      "devices": "cuda:0",
+      "lengths": "32768",
+      "tasks": "all",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--recall-v2", "--R", "512", "--fast-kernels", "--cuda-graph"]
+    },
+    {
+      "lane": "0",
+      "bench": "longbench",
+      "name": "lb_sgf_orb",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "tasks": "passage_count,gov_report",
+      "split": "test",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "0",
+      "bench": "longbench",
+      "name": "lb_rag",
+      "arm": "rag",
+      "devices": "cuda:0",
+      "tasks": "passage_count,gov_report",
+      "split": "test",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--fast-kernels", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "name": "r32k_sgf",
+      "arm": "sgf",
+      "devices": "cuda:1",
+      "lengths": "32768",
+      "tasks": "all",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "name": "r32k_stream",
+      "arm": "stream",
+      "devices": "cuda:1",
+      "lengths": "32768",
+      "tasks": "all",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--fast-kernels"]
+    },
+    {
+      "lane": "1",
+      "bench": "longbench",
+      "name": "lb_sgf",
+      "arm": "sgf",
+      "devices": "cuda:1",
+      "tasks": "passage_count,gov_report",
+      "split": "test",
+      "n": 10,
+      "extra": ["--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "bench": "longbench",
+      "name": "lb_stream",
+      "arm": "stream",
+      "devices": "cuda:1",
+      "tasks": "passage_count,gov_report",
+      "split": "test",
+      "n": 10,
+      "extra": ["--fast-kernels"]
+    }
+  ],
+  "budget_h": 2.2,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

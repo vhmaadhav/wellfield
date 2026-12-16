@@ -1,0 +1,22 @@
+Tesla T4 2.11.0+cu130
+25 passed in 6.24s
+niah_single_1 0 False 100.0 15.29
+niah_single_1 0 True 100.0 15.47
+niah_single_1 1 True 100.0 15.38
+niah_single_1 1 False 100.0 15.28
+niah_multikey_2 0 True 100.0 15.43
+niah_multikey_2 0 False 100.0 15.42
+niah_multikey_2 1 False 100.0 15.46
+niah_multikey_2 1 True 100.0 15.55
+niah_multikey_3 0 False 100.0 15.28
+niah_multikey_3 0 True 100.0 15.18
+niah_multikey_3 1 True 100.0 15.4
+niah_multikey_3 1 False 100.0 15.13
+vt 0 True 100.0 15.64
+vt 0 False 100.0 14.17
+vt 1 False 100.0 15.78
+vt 1 True 100.0 15.77
+cwe 0 False 100.0 15.28
+cwe 0 True 100.0 15.67
+cwe 1 True 100.0 15.4
+cwe 1 False 100.0 15.42

@@ -1,0 +1,46 @@
+{
+  "stages": ["ruler"],
+  "ruler_jobs": [
+    {
+      "name": "r32k_sgf_orb",
+      "arm": "sgf_orb",
+      "lengths": "32768",
+      "tasks": "all",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "r32k_rag",
+      "arm": "rag",
+      "lengths": "32768",
+      "tasks": "all",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--recall-v2", "--R", "512", "--fast-kernels", "--cuda-graph"]
+    },
+    {
+      "bench": "longbench",
+      "name": "lb_sgf_orb",
+      "arm": "sgf_orb",
+      "tasks": "passage_count,gov_report",
+      "split": "test",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "bench": "longbench",
+      "name": "lb_rag",
+      "arm": "rag",
+      "tasks": "passage_count,gov_report",
+      "split": "test",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--fast-kernels", "--cuda-graph"]
+    }
+  ],
+  "budget_h": 2.0,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

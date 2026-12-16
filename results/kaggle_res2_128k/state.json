@@ -1,0 +1,314 @@
+{
+ "started_utc": "2026-12-15 06:52:50",
+ "stages": {
+  "env": {
+   "result": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "gpus": [
+     "Tesla T4 14.6 GiB",
+     "Tesla T4 14.6 GiB"
+    ],
+    "disk_free_gb": {
+     "/tmp": 2698.4,
+     "/kaggle/working": 20.9
+    },
+    "transformers": "5.20.2",
+    "accelerate": "1.15.0",
+    "tokenizers": "0.23.3",
+    "huggingface_hub": "1.33.0"
+   },
+   "status": "ok",
+   "seconds": 0.3
+  },
+  "src": {
+   "result": {
+    "files": [
+     "sgf/__init__.py",
+     "sgf/answer.py",
+     "sgf/caches.py",
+     "sgf/cuda_ops.py",
+     "sgf/longbench.py",
+     "sgf/nb_model.py",
+     "sgf/orbital.py",
+     "sgf/profile_inference.py",
+     "sgf/quant.py",
+     "sgf/report.py",
+     "sgf/ruler_gen.py",
+     "sgf/run_ruler.py",
+     "sgf/tp2.py",
+     "tests/test_fast.py",
+     "tests/test_research.py",
+     "tests/test_sgf.py"
+    ]
+   },
+   "status": "ok",
+   "seconds": 0.1
+  },
+  "deps": {
+   "result": {
+    "installed": [
+     "wonderwords"
+    ]
+   },
+   "status": "ok",
+   "seconds": 4.1
+  },
+  "download": {
+   "result": {
+    "path": "/tmp/nb43",
+    "gb": 8.36
+   },
+   "status": "ok",
+   "seconds": 38.7
+  },
+  "data": {
+   "result": {
+    "pairs": [
+     [
+      131072,
+      5,
+      1234
+     ]
+    ],
+    "samples": {
+     "L=131072,n=5,s=1234": {
+      "niah_single_2@131072": 5,
+      "niah_multivalue@131072": 5,
+      "vt@131072": 5,
+      "cwe@131072": 5,
+      "fwe@131072": 5,
+      "qa_2@131072": 5
+     }
+    },
+    "longbench": []
+   },
+   "status": "ok",
+   "seconds": 224.2
+  },
+  "ruler": {
+   "result": [
+    {
+     "name": "r128k_sgf_orb",
+     "arm": "sgf_orb",
+     "budget_s": 9332,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 131072 --tasks niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2 --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/r128k_sgf_orb.jsonl --budget-s 9332 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 1234 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph",
+     "returncode": 0,
+     "seconds": 4054.2
+    },
+    {
+     "name": "r128k_rag",
+     "arm": "rag",
+     "budget_s": 5278,
+     "args": "--model /tmp/nb43 --arm rag --lengths 131072 --tasks niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2 --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/r128k_rag.jsonl --budget-s 5278 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 1234 --sink-filter 1 --recall-v2 --R 512 --fast-kernels --cuda-graph",
+     "returncode": 0,
+     "seconds": 182.8
+    },
+    {
+     "name": "r128k_sgf",
+     "arm": "sgf",
+     "budget_s": 9332,
+     "args": "--model /tmp/nb43 --arm sgf --lengths 131072 --tasks niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2 --n 5 --devices cuda:1 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/r128k_sgf.jsonl --budget-s 9332 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 1234 --sink-filter 1 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph",
+     "returncode": 0,
+     "seconds": 4559.1
+    },
+    {
+     "name": "r128k_stream",
+     "arm": "stream",
+     "budget_s": 4773,
+     "args": "--model /tmp/nb43 --arm stream --lengths 131072 --tasks niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2 --n 5 --devices cuda:1 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/r128k_stream.jsonl --budget-s 4773 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 1234 --sink-filter 1 --fast-kernels",
+     "returncode": 0,
+     "seconds": 4563.6
+    }
+   ],
+   "status": "ok",
+   "seconds": 9122.7
+  },
+  "summary": {
+   "result": {
+    "summaries": {
+     "r128k_rag.jsonl.summary.json": {
+      "rag@131072": {
+       "arm": "rag",
+       "length": 131072,
+       "n": 30,
+       "errors": 0,
+       "per_task": {
+        "cwe": 0.0,
+        "fwe": 53.3333,
+        "niah_multivalue": 100.0,
+        "niah_single_2": 100.0,
+        "qa_2": 80.0,
+        "vt": 52.0
+       },
+       "overall": 64.2222,
+       "median_prefill_tok_s": 335.98,
+       "median_decode_tok_s": 16.47,
+       "median_resident_bytes": 46497792
+      }
+     },
+     "r128k_sgf.jsonl.summary.json": {
+      "sgf@131072": {
+       "arm": "sgf",
+       "length": 131072,
+       "n": 30,
+       "errors": 0,
+       "per_task": {
+        "cwe": 4.0,
+        "fwe": 80.0,
+        "niah_multivalue": 0.0,
+        "niah_single_2": 0.0,
+        "qa_2": 40.0,
+        "vt": 60.0
+       },
+       "overall": 30.6667,
+       "median_prefill_tok_s": 895.94,
+       "median_decode_tok_s": 12.475,
+       "median_resident_bytes": 396492800
+      }
+     },
+     "r128k_sgf_orb.jsonl.summary.json": {
+      "sgf_orb@131072": {
+       "arm": "sgf_orb",
+       "length": 131072,
+       "n": 30,
+       "errors": 0,
+       "per_task": {
+        "cwe": 0.0,
+        "fwe": 86.6667,
+        "niah_multivalue": 100.0,
+        "niah_single_2": 100.0,
+        "qa_2": 60.0,
+        "vt": 100.0
+       },
+       "overall": 74.4445,
+       "median_prefill_tok_s": 1008.455,
+       "median_decode_tok_s": 13.705,
+       "median_resident_bytes": 419561472
+      }
+     },
+     "r128k_stream.jsonl.summary.json": {
+      "stream@131072": {
+       "arm": "stream",
+       "length": 131072,
+       "n": 30,
+       "errors": 0,
+       "per_task": {
+        "cwe": 18.0,
+        "fwe": 80.0,
+        "niah_multivalue": 0.0,
+        "niah_single_2": 0.0,
+        "qa_2": 40.0,
+        "vt": 0.0
+       },
+       "overall": 23.0,
+       "median_prefill_tok_s": 904.195,
+       "median_decode_tok_s": 10.485,
+       "median_resident_bytes": 327286784
+      }
+     }
+    },
+    "files": {
+     "r128k_rag.jsonl": 29126,
+     "r128k_rag.jsonl.summary.json": 351,
+     "r128k_rag.log": 2999,
+     "r128k_sgf.jsonl": 136910,
+     "r128k_sgf.jsonl.summary.json": 346,
+     "r128k_sgf.log": 2940,
+     "r128k_sgf_orb.jsonl": 140147,
+     "r128k_sgf_orb.jsonl.summary.json": 364,
+     "r128k_sgf_orb.log": 3123,
+     "r128k_stream.jsonl": 26261,
+     "r128k_stream.jsonl.summary.json": 350,
+     "r128k_stream.log": 3046,
+     "sgf_nb.log": 2131
+    }
+   },
+   "status": "ok",
+   "seconds": 0.0
+  }
+ },
+ "flags": {},
+ "plan": {
+  "stages": [
+   "ruler"
+  ],
+  "ruler_jobs": [
+   {
+    "lane": "0",
+    "name": "r128k_sgf_orb",
+    "arm": "sgf_orb",
+    "devices": "cuda:0",
+    "lengths": "131072",
+    "tasks": "niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2",
+    "n": 5,
+    "seed": 1234,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--recall-mass-cap",
+     "4",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "lane": "0",
+    "name": "r128k_rag",
+    "arm": "rag",
+    "devices": "cuda:0",
+    "lengths": "131072",
+    "tasks": "niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2",
+    "n": 5,
+    "seed": 1234,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--fast-kernels",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "lane": "1",
+    "name": "r128k_sgf",
+    "arm": "sgf",
+    "devices": "cuda:1",
+    "lengths": "131072",
+    "tasks": "niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2",
+    "n": 5,
+    "seed": 1234,
+    "extra": [
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "lane": "1",
+    "name": "r128k_stream",
+    "arm": "stream",
+    "devices": "cuda:1",
+    "lengths": "131072",
+    "tasks": "niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2",
+    "n": 5,
+    "seed": 1234,
+    "extra": [
+     "--fast-kernels"
+    ]
+   }
+  ],
+  "budget_h": 3.0,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+ },
+ "updated_s": 9390.2,
+ "finished_s": 9390.2
+}

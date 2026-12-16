@@ -1,0 +1,5 @@
+[19:15:24] arm=orb_compact devices=('cuda:1',) dtype=fp16 anchor_len=24 sinks=0 stops=[166101, 166102] overhead=35
+[19:15:31] orb_compact L=131072 niah_single_2 #0 score=100.0 prefill=390.68 tok/s decode=14.44 tok/s
+[19:15:36] orb_compact L=131072 vt #0 score=100.0 prefill=468.92 tok/s decode=11.13 tok/s
+[19:15:45] orb_compact L=131072 niah_multivalue #0 score=100.0 prefill=533.68 tok/s decode=14.57 tok/s
+[19:15:45] summary -> /kaggle/working/out/orb_compact_4.jsonl.summary.json

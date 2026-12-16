@@ -1,0 +1,28 @@
+download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json (download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json: <urlopen error [Errno -2] Name or service not known>)
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[03:57:58] Exp1 start: model=/tmp/nb43 anchor=88 n=10
+[03:58:23] Exp1 cwe #10: cov(anc=0.00, win=0.60) no_doc=0.0 anc=0.0 win=20.0
+[03:58:45] Exp1 cwe #11: cov(anc=0.00, win=0.60) no_doc=0.0 anc=0.0 win=20.0
+[03:59:07] Exp1 cwe #12: cov(anc=0.00, win=0.60) no_doc=0.0 anc=0.0 win=20.0
+[03:59:34] Exp1 cwe #13: cov(anc=0.00, win=0.60) no_doc=0.0 anc=0.0 win=20.0
+[04:00:17] Exp1 cwe #14: cov(anc=0.10, win=0.70) no_doc=10.0 anc=0.0 win=20.0
+[04:01:14] Exp1 cwe #15: cov(anc=0.00, win=0.60) no_doc=0.0 anc=0.0 win=20.0
+[04:02:18] Exp1 cwe #16: cov(anc=0.00, win=0.60) no_doc=0.0 anc=0.0 win=20.0
+[04:03:27] Exp1 cwe #17: cov(anc=0.00, win=0.60) no_doc=0.0 anc=0.0 win=20.0
+[04:04:39] Exp1 cwe #18: cov(anc=0.00, win=0.60) no_doc=0.0 anc=0.0 win=20.0
+[04:05:51] Exp1 cwe #19: cov(anc=0.00, win=0.60) no_doc=0.0 anc=0.0 win=20.0
+[04:06:21] Exp1 fwe #10: cov(anc=1.00, win=1.00) no_doc=0.0 anc=33.3 win=100.0
+[04:06:48] Exp1 fwe #11: cov(anc=1.00, win=1.00) no_doc=0.0 anc=100.0 win=66.7
+[04:07:16] Exp1 fwe #12: cov(anc=1.00, win=1.00) no_doc=0.0 anc=66.7 win=100.0
+[04:07:44] Exp1 fwe #13: cov(anc=1.00, win=1.00) no_doc=0.0 anc=66.7 win=100.0
+[04:08:11] Exp1 fwe #14: cov(anc=1.00, win=1.00) no_doc=0.0 anc=100.0 win=100.0
+[04:08:39] Exp1 fwe #15: cov(anc=1.00, win=1.00) no_doc=0.0 anc=100.0 win=100.0
+[04:09:06] Exp1 fwe #16: cov(anc=1.00, win=1.00) no_doc=0.0 anc=100.0 win=100.0
+[04:09:34] Exp1 fwe #17: cov(anc=1.00, win=1.00) no_doc=0.0 anc=100.0 win=100.0
+[04:10:02] Exp1 fwe #18: cov(anc=1.00, win=1.00) no_doc=0.0 anc=66.7 win=66.7
+[04:10:29] Exp1 fwe #19: cov(anc=1.00, win=1.00) no_doc=0.0 anc=66.7 win=100.0
+[04:10:40] Exp1 coverage done: cwe@131072 (n=10)
+[04:11:01] Exp1 coverage done: fwe@131072 (n=10)
+[04:11:05] Exp1 coverage done: vt@32768 (n=10)
+[04:11:21] Exp1 coverage done: vt@131072 (n=10)

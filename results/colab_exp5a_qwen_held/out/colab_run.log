@@ -1,0 +1,5 @@
+[06:19:35 +    4.0s] env: {"python": "3.13.18", "torch": "2.14.1+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB"]}
+[06:19:35 +    4.0s] installing ['wonderwords']
+[06:20:48 +   77.2s] downloaded Qwen/Qwen2.5-3B-Instruct in 71.3s
+[06:20:48 +   77.3s] launch exp5a_qwen25_heldout: --exp exp5 --model /tmp/nb43 --backend hf --device cuda:0 --data-dir /tmp/ruler_data --out /content/work/out/exp5a_qwen25_heldout.jsonl --budget-s 5322 --n 10 --seed 1234 --start-idx 10 --lengths 32768 --tasks vt_essay,niah_single_2,niah_multivalue,vt,cwe,qa_1,qa_2 --metrics cosine_inv --bias-mode default --well-mass-cap 4.0 --recall-mass-cap 4.0 --mass-bias 1.0
+[07:16:47 + 3436.4s] done exp5a_qwen25_heldout: rc=0 in 3359.1s

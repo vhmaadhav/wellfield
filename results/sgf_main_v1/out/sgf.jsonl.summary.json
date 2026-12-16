@@ -1,0 +1,52 @@
+{
+ "sgf@4096": {
+  "arm": "sgf",
+  "length": 4096,
+  "n": 26,
+  "errors": 0,
+  "per_task": {
+   "cwe": 100.0,
+   "fwe": 100.0,
+   "niah_multikey_1": 100.0,
+   "niah_multikey_2": 100.0,
+   "niah_multikey_3": 0.0,
+   "niah_multiquery": 25.0,
+   "niah_multivalue": 0.0,
+   "niah_single_1": 100.0,
+   "niah_single_2": 0.0,
+   "niah_single_3": 0.0,
+   "qa_1": 100.0,
+   "qa_2": 50.0,
+   "vt": 100.0
+  },
+  "overall": 59.6154,
+  "median_prefill_tok_s": 165.43,
+  "median_decode_tok_s": 8.975,
+  "median_resident_bytes": 396492800
+ },
+ "sgf@16384": {
+  "arm": "sgf",
+  "length": 16384,
+  "n": 26,
+  "errors": 0,
+  "per_task": {
+   "cwe": 55.0,
+   "fwe": 66.6667,
+   "niah_multikey_1": 0.0,
+   "niah_multikey_2": 0.0,
+   "niah_multikey_3": 0.0,
+   "niah_multiquery": 0.0,
+   "niah_multivalue": 0.0,
+   "niah_single_1": 100.0,
+   "niah_single_2": 0.0,
+   "niah_single_3": 0.0,
+   "qa_1": 50.0,
+   "qa_2": 50.0,
+   "vt": 100.0
+  },
+  "overall": 32.4359,
+  "median_prefill_tok_s": 111.335,
+  "median_decode_tok_s": 7.46,
+  "median_resident_bytes": 396492800
+ }
+}

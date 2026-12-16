@@ -1,0 +1,53 @@
+{
+ "started_utc": "2026-12-16 03:54:20",
+ "env": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4 14.6 GiB"
+  ]
+ },
+ "plan": {
+  "stages": [
+   "test",
+   "ruler"
+  ],
+  "ruler_jobs": [
+   {
+    "bench": "mechanisms",
+    "exp": "exp1",
+    "name": "exp1_nodoc_cov",
+    "arm": "mechanisms",
+    "backend": "nb",
+    "n": 10
+   }
+  ],
+  "budget_h": 1.0,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+ },
+ "stages": {
+  "test": {
+   "status": "ok",
+   "rc": 0,
+   "seconds": 29.0
+  },
+  "ruler": {
+   "status": "ok",
+   "seconds": 1031.1,
+   "result": [
+    {
+     "name": "exp1_nodoc_cov",
+     "arm": "mechanisms",
+     "returncode": 0,
+     "seconds": 905.9,
+     "args": "--exp exp1 --model /tmp/nb43 --backend nb --device cuda:0 --data-dir /tmp/ruler_data --out /content/work/out/exp1_nodoc_cov.jsonl --budget-s 3474 --n 10"
+    }
+   ]
+  }
+ },
+ "finished_s": 1031.1
+}

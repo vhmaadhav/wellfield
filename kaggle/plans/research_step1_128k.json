@@ -1,0 +1,54 @@
+{
+  "stages": ["ruler"],
+  "ruler_jobs": [
+    {
+      "lane": "0",
+      "name": "r128k_sgf_orb",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "lengths": "131072",
+      "tasks": "niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "0",
+      "name": "r128k_rag",
+      "arm": "rag",
+      "devices": "cuda:0",
+      "lengths": "131072",
+      "tasks": "niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--recall-v2", "--R", "512", "--fast-kernels", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "name": "r128k_sgf",
+      "arm": "sgf",
+      "devices": "cuda:1",
+      "lengths": "131072",
+      "tasks": "niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "lane": "1",
+      "name": "r128k_stream",
+      "arm": "stream",
+      "devices": "cuda:1",
+      "lengths": "131072",
+      "tasks": "niah_single_2,niah_multivalue,vt,cwe,fwe,qa_2",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--fast-kernels"]
+    }
+  ],
+  "budget_h": 3.0,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

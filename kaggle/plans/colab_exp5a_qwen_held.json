@@ -1,0 +1,30 @@
+{
+  "stages": ["ruler"],
+  "model_repo": "Qwen/Qwen2.5-3B-Instruct",
+  "ruler_jobs": [
+    {
+      "bench": "mechanisms",
+      "exp": "exp5",
+      "name": "exp5a_qwen25_heldout",
+      "arm": "mechanisms",
+      "backend": "hf",
+      "n": 10,
+      "extra": [
+        "--seed", "1234",
+        "--start-idx", "10",
+        "--lengths", "32768",
+        "--tasks", "vt_essay,niah_single_2,niah_multivalue,vt,cwe,qa_1,qa_2",
+        "--metrics", "cosine_inv",
+        "--bias-mode", "default",
+        "--well-mass-cap", "4.0",
+        "--recall-mass-cap", "4.0",
+        "--mass-bias", "1.0"
+      ]
+    }
+  ],
+  "budget_h": 1.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

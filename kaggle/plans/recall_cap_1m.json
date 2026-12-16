@@ -1,0 +1,39 @@
+{
+  "stages": [
+    "test",
+    "ruler"
+  ],
+  "ruler_jobs": [
+    {
+      "lane": "0",
+      "arm": "sgf_orb",
+      "devices": "cuda:0",
+      "lengths": "1048576",
+      "tasks": "niah_single_2,niah_multiquery",
+      "n": 1,
+      "extra": [
+        "--recall-mass-cap",
+        "4",
+        "--compare-recall-cap"
+      ]
+    },
+    {
+      "lane": "1",
+      "arm": "sgf_orb",
+      "devices": "cuda:1",
+      "lengths": "1048576",
+      "tasks": "niah_multivalue,niah_multikey_1",
+      "n": 1,
+      "extra": [
+        "--recall-mass-cap",
+        "4",
+        "--compare-recall-cap"
+      ]
+    }
+  ],
+  "budget_h": 2.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

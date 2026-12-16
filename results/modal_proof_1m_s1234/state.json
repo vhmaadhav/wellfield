@@ -1,0 +1,27 @@
+{
+ "started_utc": "2026-12-14 22:49:21",
+ "note": "Held-out seed=1234 1M proof (14 parallel single-T4 jobs). Both orb_compact jobs (n=2, 24 docs each) and 7 full sgf_orb tasks (n=2) + 3 partial sgf_orb tasks (n=1: niah_multivalue, vt, fwe) completed cleanly before the <modal-workspace> Modal workspace hit its $10.00 spend cap at ~23:28 UTC (04:58 IST), interrupting the remaining 2 tasks (qa_1, qa_2) and 3 second samples.",
+ "plan_file": "tools/plans/modal_proof_1m_s1234.json",
+ "stages": {
+  "ruler": {
+   "status": "partial_spend_cap",
+   "seconds": 2340.0,
+   "result": [
+    {"name": "proof1m_compact_v2_fp16", "arm": "orb_compact", "returncode": 0, "samples_done": 24, "samples_planned": 24},
+    {"name": "proof1m_compact_v2_w4hyb", "arm": "orb_compact", "returncode": 0, "samples_done": 24, "samples_planned": 24},
+    {"name": "proof1m_sgf_niah_single_1", "arm": "sgf_orb", "returncode": 0, "samples_done": 2, "samples_planned": 2},
+    {"name": "proof1m_sgf_niah_single_2", "arm": "sgf_orb", "returncode": 0, "samples_done": 2, "samples_planned": 2},
+    {"name": "proof1m_sgf_niah_single_3", "arm": "sgf_orb", "returncode": 0, "samples_done": 2, "samples_planned": 2},
+    {"name": "proof1m_sgf_niah_multikey_1", "arm": "sgf_orb", "returncode": 0, "samples_done": 2, "samples_planned": 2},
+    {"name": "proof1m_sgf_niah_multikey_2", "arm": "sgf_orb", "returncode": 0, "samples_done": 2, "samples_planned": 2},
+    {"name": "proof1m_sgf_niah_multikey_3", "arm": "sgf_orb", "returncode": 0, "samples_done": 2, "samples_planned": 2},
+    {"name": "proof1m_sgf_niah_multiquery", "arm": "sgf_orb", "returncode": 0, "samples_done": 2, "samples_planned": 2},
+    {"name": "proof1m_sgf_niah_multivalue", "arm": "sgf_orb", "returncode": -2, "samples_done": 1, "samples_planned": 2, "note": "interrupted by Modal $10 spend cap during sample #1"},
+    {"name": "proof1m_sgf_vt", "arm": "sgf_orb", "returncode": -2, "samples_done": 1, "samples_planned": 2, "note": "interrupted by Modal $10 spend cap during sample #1"},
+    {"name": "proof1m_sgf_fwe", "arm": "sgf_orb", "returncode": -2, "samples_done": 1, "samples_planned": 2, "note": "interrupted by Modal $10 spend cap during sample #1"},
+    {"name": "proof1m_sgf_qa_1", "arm": "sgf_orb", "returncode": -2, "samples_done": 0, "samples_planned": 2, "note": "interrupted by Modal $10 spend cap during sample #0"},
+    {"name": "proof1m_sgf_qa_2", "arm": "sgf_orb", "returncode": -2, "samples_done": 0, "samples_planned": 2, "note": "interrupted by Modal $10 spend cap during sample #0"}
+   ]
+  }
+ }
+}

@@ -1,0 +1,27 @@
+{
+ "orb_compact@4096": {
+  "arm": "orb_compact",
+  "length": 4096,
+  "n": 13,
+  "errors": 0,
+  "per_task": {
+   "cwe": 90.0,
+   "fwe": 100.0,
+   "niah_multikey_1": 100.0,
+   "niah_multikey_2": 100.0,
+   "niah_multikey_3": 100.0,
+   "niah_multiquery": 50.0,
+   "niah_multivalue": 100.0,
+   "niah_single_1": 100.0,
+   "niah_single_2": 100.0,
+   "niah_single_3": 100.0,
+   "qa_1": 100.0,
+   "qa_2": 100.0,
+   "vt": 20.0
+  },
+  "overall": 89.2308,
+  "median_prefill_tok_s": 1077.17,
+  "median_decode_tok_s": 15.23,
+  "median_resident_bytes": 140574720
+ }
+}

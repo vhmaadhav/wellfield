@@ -1,0 +1,94 @@
+{
+ "started_utc": "2026-12-15 08:21:20",
+ "env": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4 14.6 GiB"
+  ]
+ },
+ "plan": {
+  "stages": [
+   "test",
+   "ruler"
+  ],
+  "ruler_jobs": [
+   {
+    "name": "ho_g2048_recsub_r32k",
+    "arm": "sgf_orb",
+    "lengths": "32768",
+    "tasks": "all",
+    "n": 5,
+    "seed": 1234,
+    "extra": [
+     "--G",
+     "2048",
+     "--recall-v2",
+     "--R",
+     "512",
+     "--bias-mode",
+     "recall_sublinear",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "bench": "longbench",
+    "name": "ho_g2048_recsub_lb",
+    "arm": "sgf_orb",
+    "tasks": "passage_count,gov_report",
+    "split": "test",
+    "n": 10,
+    "extra": [
+     "--G",
+     "2048",
+     "--recall-v2",
+     "--R",
+     "512",
+     "--bias-mode",
+     "recall_sublinear",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   }
+  ],
+  "budget_h": 2.0,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+ },
+ "stages": {
+  "test": {
+   "status": "ok",
+   "rc": 0,
+   "seconds": 16.2
+  },
+  "ruler": {
+   "status": "ok",
+   "seconds": 4925.7,
+   "result": [
+    {
+     "name": "ho_g2048_recsub_r32k",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 3892.1,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks all --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/ho_g2048_recsub_r32k.jsonl --budget-s 6929 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 1234 --sink-filter 1 --G 2048 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "ho_g2048_recsub_lb",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 762.4,
+     "args": "--model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split test --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/ho_g2048_recsub_lb.jsonl --budget-s 3036 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --G 2048 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    }
+   ]
+  }
+ },
+ "finished_s": 4925.7
+}

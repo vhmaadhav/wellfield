@@ -1,0 +1,17 @@
+[05:13:40 +    4.0s] env: {"python": "3.13.18", "torch": "2.14.1+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB"]}
+[05:13:40 +    4.0s] installing ['wonderwords']
+[05:15:11 +   94.8s] downloaded Nanbeige/Nanbeige4.3-3B in 89.1s
+[05:17:15 +  219.5s] data L=32768 n=5 seed=42 (4 tasks) in 124.7s
+[05:17:17 +  220.8s] data longbench (['gov_report', 'passage_count']) in 1.3s
+[05:17:17 +  220.8s] launch dev_coherence_r32k: --model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks cwe,fwe,niah_multivalue,vt --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_coherence_r32k.jsonl --budget-s 8779 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --coherence-alpha 1.5 --fast-kernels --ward-fp16 --cuda-graph
+[05:34:17 + 1241.7s] done dev_coherence_r32k: rc=0 in 1020.8s
+[05:34:18 + 1241.9s] launch dev_coherence_lb: --model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split dev --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_coherence_lb.jsonl --budget-s 7758 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --coherence-alpha 1.5 --fast-kernels --ward-fp16 --cuda-graph
+[05:46:03 + 1946.8s] done dev_coherence_lb: rc=0 in 704.9s
+[05:46:03 + 1947.0s] launch dev_freqmerge_r32k: --model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks cwe,fwe,niah_multivalue,vt --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_freqmerge_r32k.jsonl --budget-s 7052 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --freq-merge-power 1.5 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[06:03:13 + 2976.8s] done dev_freqmerge_r32k: rc=0 in 1029.7s
+[06:03:13 + 2977.1s] launch dev_freqmerge_lb: --model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split dev --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_freqmerge_lb.jsonl --budget-s 6022 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --freq-merge-power 1.5 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[06:14:48 + 3671.8s] done dev_freqmerge_lb: rc=0 in 694.7s
+[06:14:48 + 3672.1s] launch dev_g2048_r32k: --model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks cwe,fwe,niah_multivalue,vt --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_g2048_r32k.jsonl --budget-s 5327 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --G 2048 --recall-v2 --R 512 --recall-mass-cap 4 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[06:34:24 + 4847.7s] done dev_g2048_r32k: rc=0 in 1175.7s
+[06:34:24 + 4848.0s] launch dev_g2048_lb: --model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split dev --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_g2048_lb.jsonl --budget-s 4151 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --G 2048 --recall-v2 --R 512 --recall-mass-cap 4 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[06:46:44 + 5587.9s] done dev_g2048_lb: rc=0 in 739.9s

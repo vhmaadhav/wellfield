@@ -1,0 +1,329 @@
+{
+ "started_utc": "2026-12-14 21:49:45",
+ "finished_s": 2070.7,
+ "est_total_usd": 1.4893,
+ "plan": {
+  "run_name": "modal_phase1_dev",
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096,
+  "chunk": 512,
+  "seed": 42,
+  "sink_filter": 1,
+  "jobs": [
+   {
+    "name": "diag1m_single2",
+    "arm": "sgf_orb",
+    "lengths": "1048576",
+    "tasks": "niah_single_2",
+    "n": 1,
+    "budget_s": 5400,
+    "extra": [
+     "--recall-mass-cap",
+     "4",
+     "--compare-recall-cap",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "diag1m_multivalue",
+    "arm": "sgf_orb",
+    "lengths": "1048576",
+    "tasks": "niah_multivalue",
+    "n": 1,
+    "budget_s": 5400,
+    "extra": [
+     "--recall-mass-cap",
+     "4",
+     "--compare-recall-cap",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "diag1m_multiquery",
+    "arm": "sgf_orb",
+    "lengths": "1048576",
+    "tasks": "niah_multiquery",
+    "n": 1,
+    "budget_s": 5400,
+    "extra": [
+     "--recall-mass-cap",
+     "4",
+     "--compare-recall-cap",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "diag1m_multikey1",
+    "arm": "sgf_orb",
+    "lengths": "1048576",
+    "tasks": "niah_multikey_1",
+    "n": 1,
+    "budget_s": 5400,
+    "extra": [
+     "--recall-mass-cap",
+     "4",
+     "--compare-recall-cap",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "compact1m_base_c96",
+    "arm": "orb_compact",
+    "lengths": "1048576",
+    "tasks": "niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multikey_3,niah_multivalue,niah_multiquery,vt,fwe,qa_1,qa_2",
+    "n": 1,
+    "budget_s": 3600,
+    "extra": [
+     "--compact-context",
+     "96"
+    ]
+   },
+   {
+    "name": "compact1m_v2_fp16",
+    "arm": "orb_compact",
+    "lengths": "1048576",
+    "tasks": "niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multikey_3,niah_multivalue,niah_multiquery,vt,fwe,qa_1,qa_2",
+    "n": 1,
+    "budget_s": 3600,
+    "extra": [
+     "--recall-v2",
+     "--compact-prefix",
+     "256",
+     "--compact-context",
+     "96",
+     "--R",
+     "512",
+     "--fast-kernels",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "compact1m_v2_w4hyb",
+    "arm": "orb_compact",
+    "lengths": "1048576",
+    "tasks": "niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multikey_3,niah_multivalue,niah_multiquery,vt,fwe,qa_1,qa_2",
+    "n": 1,
+    "budget_s": 3600,
+    "extra": [
+     "--recall-v2",
+     "--compact-prefix",
+     "256",
+     "--compact-context",
+     "96",
+     "--R",
+     "512",
+     "--fast-kernels",
+     "--cuda-graph",
+     "--quant",
+     "w4a16_hybrid_lm8"
+    ]
+   },
+   {
+    "name": "dev32k_sgf_base",
+    "arm": "sgf_orb",
+    "lengths": "32768",
+    "tasks": "all",
+    "n": 1,
+    "budget_s": 3600,
+    "extra": [
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "dev32k_sgf_v2_cap4",
+    "arm": "sgf_orb",
+    "lengths": "32768",
+    "tasks": "all",
+    "n": 1,
+    "budget_s": 3600,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--recall-mass-cap",
+     "4",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "dev32k_sgf_v2_cap2_b2",
+    "arm": "sgf_orb",
+    "lengths": "32768",
+    "tasks": "all",
+    "n": 1,
+    "budget_s": 3600,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--recall-mass-cap",
+     "2",
+     "--recall-boost",
+     "2.0",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "dev32k_sgf_v2_cap4_w4hyb",
+    "arm": "sgf_orb",
+    "lengths": "32768",
+    "tasks": "all",
+    "n": 1,
+    "budget_s": 3600,
+    "extra": [
+     "--recall-v2",
+     "--R",
+     "512",
+     "--recall-mass-cap",
+     "4",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph",
+     "--quant",
+     "w4a16_hybrid_lm8"
+    ]
+   },
+   {
+    "name": "dev32k_full_ref",
+    "arm": "full",
+    "gpus": 2,
+    "devices": "cuda:0,cuda:1",
+    "lengths": "32768",
+    "tasks": "all",
+    "n": 1,
+    "budget_s": 3600,
+    "extra": [
+     "--fast-kernels"
+    ]
+   }
+  ]
+ },
+ "stages": {
+  "ruler": {
+   "status": "ok",
+   "seconds": 2070.7,
+   "result": [
+    {
+     "name": "diag1m_single2",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 1045.1,
+     "est_usd": 0.1916,
+     "args": "--model /vol/nb43 --arm sgf_orb --lengths 1048576 --tasks niah_single_2 --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/diag1m_single2.jsonl --budget-s 5400 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-mass-cap 4 --compare-recall-cap --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "diag1m_multivalue",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 1053.4,
+     "est_usd": 0.1931,
+     "args": "--model /vol/nb43 --arm sgf_orb --lengths 1048576 --tasks niah_multivalue --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/diag1m_multivalue.jsonl --budget-s 5400 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-mass-cap 4 --compare-recall-cap --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "diag1m_multiquery",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 1067.3,
+     "est_usd": 0.1957,
+     "args": "--model /vol/nb43 --arm sgf_orb --lengths 1048576 --tasks niah_multiquery --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/diag1m_multiquery.jsonl --budget-s 5400 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-mass-cap 4 --compare-recall-cap --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "diag1m_multikey1",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 1013.3,
+     "est_usd": 0.1858,
+     "args": "--model /vol/nb43 --arm sgf_orb --lengths 1048576 --tasks niah_multikey_1 --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/diag1m_multikey1.jsonl --budget-s 5400 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-mass-cap 4 --compare-recall-cap --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "compact1m_base_c96",
+     "arm": "orb_compact",
+     "returncode": 0,
+     "seconds": 174.6,
+     "est_usd": 0.032,
+     "args": "--model /vol/nb43 --arm orb_compact --lengths 1048576 --tasks niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multikey_3,niah_multivalue,niah_multiquery,vt,fwe,qa_1,qa_2 --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/compact1m_base_c96.jsonl --budget-s 3600 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --compact-context 96"
+    },
+    {
+     "name": "compact1m_v2_fp16",
+     "arm": "orb_compact",
+     "returncode": 0,
+     "seconds": 220.2,
+     "est_usd": 0.0404,
+     "args": "--model /vol/nb43 --arm orb_compact --lengths 1048576 --tasks niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multikey_3,niah_multivalue,niah_multiquery,vt,fwe,qa_1,qa_2 --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/compact1m_v2_fp16.jsonl --budget-s 3600 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-v2 --compact-prefix 256 --compact-context 96 --R 512 --fast-kernels --cuda-graph"
+    },
+    {
+     "name": "compact1m_v2_w4hyb",
+     "arm": "orb_compact",
+     "returncode": 0,
+     "seconds": 189.5,
+     "est_usd": 0.0347,
+     "args": "--model /vol/nb43 --arm orb_compact --lengths 1048576 --tasks niah_single_1,niah_single_2,niah_single_3,niah_multikey_1,niah_multikey_2,niah_multikey_3,niah_multivalue,niah_multiquery,vt,fwe,qa_1,qa_2 --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/compact1m_v2_w4hyb.jsonl --budget-s 3600 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-v2 --compact-prefix 256 --compact-context 96 --R 512 --fast-kernels --cuda-graph --quant w4a16_hybrid_lm8"
+    },
+    {
+     "name": "dev32k_sgf_base",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 653.4,
+     "est_usd": 0.1198,
+     "args": "--model /vol/nb43 --arm sgf_orb --lengths 32768 --tasks all --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/dev32k_sgf_base.jsonl --budget-s 3600 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev32k_sgf_v2_cap4",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 498.8,
+     "est_usd": 0.0914,
+     "args": "--model /vol/nb43 --arm sgf_orb --lengths 32768 --tasks all --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/dev32k_sgf_v2_cap4.jsonl --budget-s 3600 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev32k_sgf_v2_cap2_b2",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 116.2,
+     "est_usd": 0.0213,
+     "args": "--model /vol/nb43 --arm sgf_orb --lengths 32768 --tasks all --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/dev32k_sgf_v2_cap2_b2.jsonl --budget-s 3600 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 2 --recall-boost 2.0 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev32k_sgf_v2_cap4_w4hyb",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 469.4,
+     "est_usd": 0.0861,
+     "args": "--model /vol/nb43 --arm sgf_orb --lengths 32768 --tasks all --n 1 --devices cuda:0 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/dev32k_sgf_v2_cap4_w4hyb.jsonl --budget-s 3600 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph --quant w4a16_hybrid_lm8"
+    },
+    {
+     "name": "dev32k_full_ref",
+     "arm": "full",
+     "returncode": 0,
+     "seconds": 856.6,
+     "est_usd": 0.2974,
+     "args": "--model /vol/nb43 --arm full --lengths 32768 --tasks all --n 1 --devices cuda:0,cuda:1 --dtype fp16 --data-dir /vol/ruler_data --out /vol/runs/modal_phase1_dev/out/dev32k_full_ref.jsonl --budget-s 3600 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --fast-kernels"
+    }
+   ]
+  }
+ }
+}

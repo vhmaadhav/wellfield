@@ -1,0 +1,15 @@
+[19:12:59] arm=orb_compact devices=('cuda:1',) dtype=fp16 anchor_len=24 sinks=0 stops=[166101, 166102] overhead=35
+[19:13:08] orb_compact L=4096 niah_single_1 #0 score=100.0 prefill=729.01 tok/s decode=15.57 tok/s
+[19:13:13] orb_compact L=4096 niah_single_2 #0 score=100.0 prefill=1207.07 tok/s decode=15.59 tok/s
+[19:13:21] orb_compact L=4096 niah_single_3 #0 score=100.0 prefill=1212.96 tok/s decode=15.43 tok/s
+[19:13:28] orb_compact L=4096 niah_multikey_1 #0 score=100.0 prefill=1157.14 tok/s decode=15.36 tok/s
+[19:13:34] orb_compact L=4096 niah_multikey_2 #0 score=100.0 prefill=1150.42 tok/s decode=15.39 tok/s
+[19:13:43] orb_compact L=4096 niah_multikey_3 #0 score=100.0 prefill=1077.17 tok/s decode=15.33 tok/s
+[19:13:52] orb_compact L=4096 niah_multivalue #0 score=100.0 prefill=1105.73 tok/s decode=15.2 tok/s
+[19:14:02] orb_compact L=4096 niah_multiquery #0 score=50.0 prefill=1104.99 tok/s decode=15.06 tok/s
+[19:14:05] orb_compact L=4096 vt #0 score=20.0 prefill=1037.68 tok/s decode=15.23 tok/s
+[19:14:13] orb_compact L=4096 cwe #0 score=90.0 prefill=1019.33 tok/s decode=14.97 tok/s
+[19:14:17] orb_compact L=4096 fwe #0 score=100.0 prefill=986.57 tok/s decode=14.64 tok/s
+[19:14:18] orb_compact L=4096 qa_1 #0 score=100.0 prefill=1024.39 tok/s decode=13.85 tok/s
+[19:14:20] orb_compact L=4096 qa_2 #0 score=100.0 prefill=1007.49 tok/s decode=14.57 tok/s
+[19:14:20] summary -> /kaggle/working/out/orb_compact.jsonl.summary.json

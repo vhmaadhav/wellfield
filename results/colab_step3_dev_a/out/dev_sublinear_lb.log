@@ -1,0 +1,24 @@
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[05:02:07] LongBench CUDA kernels=[True]
+[05:02:31] LB sgf_orb dev passage_count #0 tok=16499->16499 score=0.0 wall=23.83s
+[05:02:48] LB sgf_orb dev passage_count #1 tok=13524->13524 score=0.0 wall=17.151s
+[05:03:01] LB sgf_orb dev passage_count #2 tok=9230->9230 score=0.0 wall=13.164s
+[05:03:27] LB sgf_orb dev passage_count #3 tok=22603->22603 score=0.0 wall=25.884s
+[05:03:41] LB sgf_orb dev passage_count #4 tok=12240->12240 score=0.0 wall=14.005s
+[05:03:53] LB sgf_orb dev passage_count #5 tok=7537->7537 score=0.0 wall=11.772s
+[05:04:16] LB sgf_orb dev passage_count #6 tok=18979->18979 score=0.0 wall=23.026s
+[05:04:38] LB sgf_orb dev passage_count #7 tok=19073->19073 score=0.0 wall=22.17s
+[05:04:58] LB sgf_orb dev passage_count #8 tok=16695->16695 score=0.0 wall=19.533s
+[05:05:24] LB sgf_orb dev passage_count #9 tok=22083->22083 score=0.0 wall=25.624s
+[05:05:59] LB sgf_orb dev gov_report #0 tok=11065->11065 score=20.887 wall=35.299s
+[05:06:42] LB sgf_orb dev gov_report #1 tok=16969->16969 score=11.4286 wall=42.355s
+[05:07:16] LB sgf_orb dev gov_report #2 tok=9800->9800 score=14.7208 wall=34.196s
+[05:07:50] LB sgf_orb dev gov_report #3 tok=8870->8870 score=13.4454 wall=34.113s
+[05:08:28] LB sgf_orb dev gov_report #4 tok=12826->12826 score=13.5241 wall=37.725s
+[05:09:01] LB sgf_orb dev gov_report #5 tok=8132->8132 score=10.8033 wall=32.383s
+[05:09:29] LB sgf_orb dev gov_report #6 tok=4241->4241 score=13.3869 wall=27.908s
+[05:10:10] LB sgf_orb dev gov_report #7 tok=15801->15801 score=10.9871 wall=40.992s
+[05:10:38] LB sgf_orb dev gov_report #8 tok=4121->4121 score=16.2019 wall=27.682s
+[05:11:19] LB sgf_orb dev gov_report #9 tok=15456->15456 score=15.8809 wall=41.046s
+[05:11:19] summary -> /content/work/out/dev_sublinear_lb.jsonl.summary.json

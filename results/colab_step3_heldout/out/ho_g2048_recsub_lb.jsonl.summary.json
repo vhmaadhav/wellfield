@@ -1,0 +1,22 @@
+{
+ "dataset": "THUDM/LongBench",
+ "sha": "5e628be450b7e67fb7ae6e201bd6d8f7056f7672",
+ "license": "MIT (THU-KEG & Zhipu AI, https://github.com/THUDM/LongBench)",
+ "sgf_orb@test": {
+  "arm": "sgf_orb",
+  "split": "test",
+  "n": 20,
+  "errors": 0,
+  "per_task": {
+   "gov_report": 13.6478,
+   "passage_count": 20.0
+  },
+  "overall": 16.8239,
+  "median_prompt_tokens": 12456.0,
+  "median_prefill_tokens": 12456.0,
+  "median_wall_s": 39.443,
+  "median_prefill_tok_s": 672.325,
+  "median_decode_tok_s": 8.125,
+  "median_resident_bytes": 604110848
+ }
+}

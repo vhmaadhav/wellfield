@@ -1,0 +1,46 @@
+{
+  "stages": ["ruler"],
+  "ruler_jobs": [
+    {
+      "name": "r32k_sgf",
+      "arm": "sgf",
+      "lengths": "32768",
+      "tasks": "all",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "r32k_stream",
+      "arm": "stream",
+      "lengths": "32768",
+      "tasks": "all",
+      "n": 5,
+      "seed": 1234,
+      "extra": ["--fast-kernels"]
+    },
+    {
+      "bench": "longbench",
+      "name": "lb_sgf",
+      "arm": "sgf",
+      "tasks": "passage_count,gov_report",
+      "split": "test",
+      "n": 10,
+      "extra": ["--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "bench": "longbench",
+      "name": "lb_stream",
+      "arm": "stream",
+      "tasks": "passage_count,gov_report",
+      "split": "test",
+      "n": 10,
+      "extra": ["--fast-kernels"]
+    }
+  ],
+  "budget_h": 2.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

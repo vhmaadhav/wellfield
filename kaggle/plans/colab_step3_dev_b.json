@@ -1,0 +1,64 @@
+{
+  "stages": ["ruler"],
+  "ruler_jobs": [
+    {
+      "name": "dev_coherence_r32k",
+      "arm": "sgf_orb",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--coherence-alpha", "1.5", "--fast-kernels", "--ward-fp16", "--cuda-graph"]
+    },
+    {
+      "bench": "longbench",
+      "name": "dev_coherence_lb",
+      "arm": "sgf_orb",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--coherence-alpha", "1.5", "--fast-kernels", "--ward-fp16", "--cuda-graph"]
+    },
+    {
+      "name": "dev_freqmerge_r32k",
+      "arm": "sgf_orb",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--freq-merge-power", "1.5", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "bench": "longbench",
+      "name": "dev_freqmerge_lb",
+      "arm": "sgf_orb",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--freq-merge-power", "1.5", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "name": "dev_g2048_r32k",
+      "arm": "sgf_orb",
+      "lengths": "32768",
+      "tasks": "cwe,fwe,niah_multivalue,vt",
+      "n": 5,
+      "seed": 42,
+      "extra": ["--G", "2048", "--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    },
+    {
+      "bench": "longbench",
+      "name": "dev_g2048_lb",
+      "arm": "sgf_orb",
+      "tasks": "passage_count,gov_report",
+      "split": "dev",
+      "n": 10,
+      "extra": ["--G", "2048", "--recall-v2", "--R", "512", "--recall-mass-cap", "4", "--fast-kernels", "--ward-fp16", "--merge-cuda", "--cuda-graph"]
+    }
+  ],
+  "budget_h": 2.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

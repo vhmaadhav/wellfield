@@ -1,0 +1,9 @@
+[01:35:40 +    0.0s] sgf_nb start: budget=1.0 h, out=/kaggle/working/out, stages=['parity']
+[01:35:40 +    0.3s] env: {"python": "3.13.16", "torch": "2.11.0+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB", "Tesla T4 14.6 GiB"], "disk_free_gb": {"/tmp": 2698.4, "/kaggle/working": 20.9}, "transformers": "5.20.2", "accelerate": "1.15.0", "tokenizers": "0.23.3", "huggingface_hub": "1.33.0"}
+[01:35:40 +    0.3s] src: ['sgf/__init__.py', 'sgf/caches.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/report.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py']
+[01:36:17 +   36.8s] downloaded Nanbeige/Nanbeige4.3-3B -> /tmp/nb43: 8.36 GB
+[01:41:21 +  340.9s] data L=4096 n=1: 291 s
+[01:42:19 +  399.1s] parity fp32 vs ref (mean): {"max_abs_logit_diff": 0.0, "kl_mean": 0.0, "kl_max": 0.0, "top1_agree": 1.0}
+[01:42:41 +  421.6s] parity fp16 vs ref (mean): {"max_abs_logit_diff": 1.00993013381958, "kl_mean": 5.1561323743953835e-05, "kl_max": 0.0041261103469878435, "top1_agree": 0.99560546875}
+[01:42:42 +  422.2s] parity fp16 vs ref: top1=0.9956 KL=0.00005 -> fallback_fp32=False
+[01:42:42 +  422.5s] out files: {"parity.json": 2767, "parity_ref_try0.log": 2478, "sgf_nb.log": 1073}

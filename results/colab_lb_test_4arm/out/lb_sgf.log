@@ -1,0 +1,24 @@
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[07:07:05] LongBench CUDA kernels=[True]
+[07:07:21] LB sgf test passage_count #50 tok=14892->14892 score=0.0 wall=15.948s
+[07:07:38] LB sgf test passage_count #51 tok=16834->16834 score=0.0 wall=16.783s
+[07:07:54] LB sgf test passage_count #52 tok=13157->13157 score=0.0 wall=15.388s
+[07:08:05] LB sgf test passage_count #53 tok=11249->11249 score=0.0 wall=11.088s
+[07:08:15] LB sgf test passage_count #54 tok=9603->9603 score=0.0 wall=9.504s
+[07:08:34] LB sgf test passage_count #55 tok=19480->19480 score=0.0 wall=19.246s
+[07:09:01] LB sgf test passage_count #56 tok=24771->24771 score=0.0 wall=26.717s
+[07:09:24] LB sgf test passage_count #57 tok=20748->20748 score=0.0 wall=22.84s
+[07:09:43] LB sgf test passage_count #58 tok=16951->16951 score=0.0 wall=18.963s
+[07:10:03] LB sgf test passage_count #59 tok=18201->18201 score=0.0 wall=20.23s
+[07:10:35] LB sgf test gov_report #50 tok=13135->13135 score=13.2484 wall=31.555s
+[07:11:09] LB sgf test gov_report #51 tok=15570->15570 score=13.1944 wall=34.039s
+[07:11:37] LB sgf test gov_report #52 tok=8807->8807 score=14.7335 wall=27.35s
+[07:12:01] LB sgf test gov_report #53 tok=5893->5893 score=11.9701 wall=24.456s
+[07:12:28] LB sgf test gov_report #54 tok=8211->8211 score=10.7715 wall=26.836s
+[07:12:54] LB sgf test gov_report #55 tok=6742->6742 score=19.8606 wall=25.293s
+[07:13:20] LB sgf test gov_report #56 tok=8279->8279 score=14.0309 wall=26.846s
+[07:13:45] LB sgf test gov_report #57 tok=5763->5763 score=18.4246 wall=24.319s
+[07:14:12] LB sgf test gov_report #58 tok=8857->8857 score=11.4286 wall=27.389s
+[07:14:43] LB sgf test gov_report #59 tok=11777->11777 score=14.6974 wall=30.414s
+[07:14:43] summary -> /content/work/out/lb_sgf.jsonl.summary.json

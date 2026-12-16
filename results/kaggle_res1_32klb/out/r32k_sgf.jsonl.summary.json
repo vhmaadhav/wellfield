@@ -1,0 +1,27 @@
+{
+ "sgf@32768": {
+  "arm": "sgf",
+  "length": 32768,
+  "n": 65,
+  "errors": 0,
+  "per_task": {
+   "cwe": 38.0,
+   "fwe": 86.6667,
+   "niah_multikey_1": 0.0,
+   "niah_multikey_2": 0.0,
+   "niah_multikey_3": 0.0,
+   "niah_multiquery": 5.0,
+   "niah_multivalue": 0.0,
+   "niah_single_1": 100.0,
+   "niah_single_2": 0.0,
+   "niah_single_3": 0.0,
+   "qa_1": 20.0,
+   "qa_2": 40.0,
+   "vt": 88.0
+  },
+  "overall": 29.0513,
+  "median_prefill_tok_s": 869.57,
+  "median_decode_tok_s": 10.56,
+  "median_resident_bytes": 396492800
+ }
+}

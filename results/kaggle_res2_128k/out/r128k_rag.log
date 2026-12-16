@@ -1,0 +1,33 @@
+[08:05:09] SGF CUDA kernels=[True] setup=0.52s
+[08:05:09] arm=rag devices=('cuda:0',) tp2=False quant=none fast=True ward_fp16=False merge_cuda=False graph=True recall_v2=True recall_cap=None well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=0 stops=[166101, 166102] overhead=35
+[08:05:15] rag L=131072 niah_single_2 #0 score=100.0 prefill=198.48 tok/s decode=16.15 tok/s
+[08:05:24] rag L=131072 niah_single_2 #1 score=100.0 prefill=544.66 tok/s decode=15.56 tok/s
+[08:05:31] rag L=131072 niah_single_2 #2 score=100.0 prefill=253.0 tok/s decode=16.38 tok/s
+[08:05:37] rag L=131072 niah_single_2 #3 score=100.0 prefill=248.75 tok/s decode=16.36 tok/s
+[08:05:44] rag L=131072 niah_single_2 #4 score=100.0 prefill=255.79 tok/s decode=16.2 tok/s
+[08:05:53] rag L=131072 niah_multivalue #0 score=100.0 prefill=524.48 tok/s decode=15.65 tok/s
+[08:06:02] rag L=131072 niah_multivalue #1 score=100.0 prefill=504.31 tok/s decode=15.88 tok/s
+[08:06:11] rag L=131072 niah_multivalue #2 score=100.0 prefill=432.96 tok/s decode=15.97 tok/s
+[08:06:19] rag L=131072 niah_multivalue #3 score=100.0 prefill=530.83 tok/s decode=15.74 tok/s
+[08:06:28] rag L=131072 niah_multivalue #4 score=100.0 prefill=508.97 tok/s decode=15.85 tok/s
+[08:06:31] rag L=131072 vt #0 score=40.0 prefill=337.23 tok/s decode=16.77 tok/s
+[08:06:33] rag L=131072 vt #1 score=40.0 prefill=334.73 tok/s decode=16.81 tok/s
+[08:06:36] rag L=131072 vt #2 score=100.0 prefill=341.11 tok/s decode=16.79 tok/s
+[08:06:38] rag L=131072 vt #3 score=40.0 prefill=342.43 tok/s decode=16.78 tok/s
+[08:06:41] rag L=131072 vt #4 score=40.0 prefill=338.37 tok/s decode=16.78 tok/s
+[08:06:49] rag L=131072 cwe #0 score=0.0 prefill=306.0 tok/s decode=16.63 tok/s
+[08:06:57] rag L=131072 cwe #1 score=0.0 prefill=301.9 tok/s decode=16.61 tok/s
+[08:07:05] rag L=131072 cwe #2 score=0.0 prefill=294.98 tok/s decode=16.56 tok/s
+[08:07:12] rag L=131072 cwe #3 score=0.0 prefill=290.52 tok/s decode=16.56 tok/s
+[08:07:20] rag L=131072 cwe #4 score=0.0 prefill=285.28 tok/s decode=16.59 tok/s
+[08:07:24] rag L=131072 fwe #0 score=33.333333333333336 prefill=308.41 tok/s decode=16.76 tok/s
+[08:07:28] rag L=131072 fwe #1 score=66.66666666666667 prefill=323.75 tok/s decode=16.78 tok/s
+[08:07:31] rag L=131072 fwe #2 score=33.333333333333336 prefill=302.01 tok/s decode=16.78 tok/s
+[08:07:35] rag L=131072 fwe #3 score=66.66666666666667 prefill=313.88 tok/s decode=16.76 tok/s
+[08:07:39] rag L=131072 fwe #4 score=66.66666666666667 prefill=291.6 tok/s decode=16.77 tok/s
+[08:07:42] rag L=131072 qa_2 #0 score=100.0 prefill=644.17 tok/s decode=15.96 tok/s
+[08:07:45] rag L=131072 qa_2 #1 score=0.0 prefill=658.16 tok/s decode=15.99 tok/s
+[08:07:48] rag L=131072 qa_2 #2 score=100.0 prefill=622.53 tok/s decode=16.0 tok/s
+[08:07:51] rag L=131072 qa_2 #3 score=100.0 prefill=654.67 tok/s decode=15.98 tok/s
+[08:07:53] rag L=131072 qa_2 #4 score=100.0 prefill=660.78 tok/s decode=14.73 tok/s
+[08:07:53] summary -> /kaggle/working/out/r128k_rag.jsonl.summary.json

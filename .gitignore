@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+kaggle/build/
+# weights and secrets never go in git
+*.safetensors
+*.gguf
+*.pt
+*.bin
+*.npz
+kaggle.json
+.env
+scripts/.private_patterns

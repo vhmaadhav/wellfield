@@ -1,0 +1,20 @@
+{
+ "rag@131072": {
+  "arm": "rag",
+  "length": 131072,
+  "n": 30,
+  "errors": 0,
+  "per_task": {
+   "cwe": 0.0,
+   "fwe": 53.3333,
+   "niah_multivalue": 100.0,
+   "niah_single_2": 100.0,
+   "qa_2": 80.0,
+   "vt": 52.0
+  },
+  "overall": 64.2222,
+  "median_prefill_tok_s": 335.98,
+  "median_decode_tok_s": 16.47,
+  "median_resident_bytes": 46497792
+ }
+}

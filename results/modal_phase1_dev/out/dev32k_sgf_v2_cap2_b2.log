@@ -1,0 +1,6 @@
+[21:24:19] SGF CUDA kernels=[True] setup=0.51s
+[21:24:19] arm=sgf_orb devices=('cuda:0',) tp2=False quant=none fast=True ward_fp16=True merge_cuda=True graph=True recall_v2=True recall_cap=2.0 well_cap=None rec_boost=2.0 dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[21:24:50] sgf_orb L=32768 fwe #0 score=100.0 prefill=1133.9 tok/s decode=14.22 tok/s
+[21:25:22] sgf_orb L=32768 qa_1 #0 score=100.0 prefill=1058.05 tok/s decode=7.63 tok/s
+[21:25:54] sgf_orb L=32768 qa_2 #0 score=100.0 prefill=1044.17 tok/s decode=13.63 tok/s
+[21:25:54] summary -> /vol/runs/modal_phase1_dev/out/dev32k_sgf_v2_cap2_b2.jsonl.summary.json

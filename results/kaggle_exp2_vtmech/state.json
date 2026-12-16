@@ -1,0 +1,181 @@
+{
+ "started_utc": "2026-12-16 04:30:53",
+ "stages": {
+  "env": {
+   "result": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "gpus": [
+     "Tesla T4 14.6 GiB",
+     "Tesla T4 14.6 GiB"
+    ],
+    "disk_free_gb": {
+     "/tmp": 2698.4,
+     "/kaggle/working": 20.9
+    },
+    "transformers": "5.20.2",
+    "accelerate": "1.15.0",
+    "tokenizers": "0.23.3",
+    "huggingface_hub": "1.33.0"
+   },
+   "status": "ok",
+   "seconds": 0.3
+  },
+  "src": {
+   "result": {
+    "files": [
+     "kernels/skinny_gemm.cu",
+     "sgf/__init__.py",
+     "sgf/answer.py",
+     "sgf/caches.py",
+     "sgf/cuda_ops.py",
+     "sgf/decode/__init__.py",
+     "sgf/decode/bench.py",
+     "sgf/decode/dflash.py",
+     "sgf/decode/engine.py",
+     "sgf/decode/kernels.py",
+     "sgf/decode/spec.py",
+     "sgf/decode/state.py",
+     "sgf/hf_adapter.py",
+     "sgf/longbench.py",
+     "sgf/mechanisms.py",
+     "sgf/nb_model.py",
+     "sgf/orbital.py",
+     "sgf/profile_inference.py",
+     "sgf/quant.py",
+     "sgf/report.py",
+     "sgf/ruler_gen.py",
+     "sgf/run_ruler.py",
+     "sgf/serve.py",
+     "sgf/tp2.py",
+     "tests/test_decode.py",
+     "tests/test_dflash.py",
+     "tests/test_engine.py",
+     "tests/test_fast.py",
+     "tests/test_fast_spec.py",
+     "tests/test_fp8.py",
+     "tests/test_hf_adapter.py",
+     "tests/test_mechanisms.py",
+     "tests/test_research.py",
+     "tests/test_sgf.py"
+    ]
+   },
+   "status": "ok",
+   "seconds": 0.1
+  },
+  "deps": {
+   "result": {
+    "installed": [
+     "wonderwords"
+    ]
+   },
+   "status": "ok",
+   "seconds": 3.5
+  },
+  "download": {
+   "result": {
+    "path": "/tmp/nb43",
+    "gb": 8.36
+   },
+   "status": "ok",
+   "seconds": 35.4
+  },
+  "data": {
+   "result": {
+    "pairs": [],
+    "samples": {},
+    "longbench": []
+   },
+   "status": "ok",
+   "seconds": 106.9
+  },
+  "ruler": {
+   "result": [
+    {
+     "name": "exp2_vt_lane0",
+     "arm": "mechanisms",
+     "budget_s": 7653,
+     "args": "--exp exp2 --model /tmp/nb43 --backend nb --device cuda:0 --data-dir /tmp/ruler_data --out /kaggle/working/out/exp2_vt_lane0.jsonl --budget-s 7653 --n 10 --lengths 32768,131072 --lane 0 --n-lanes 2",
+     "returncode": 0,
+     "seconds": 5031.9
+    },
+    {
+     "name": "exp2_vt_lane1",
+     "arm": "mechanisms",
+     "budget_s": 7653,
+     "args": "--exp exp2 --model /tmp/nb43 --backend nb --device cuda:1 --data-dir /tmp/ruler_data --out /kaggle/working/out/exp2_vt_lane1.jsonl --budget-s 7653 --n 10 --lengths 32768,131072 --lane 1 --n-lanes 2",
+     "returncode": 0,
+     "seconds": 5850.4
+    }
+   ],
+   "status": "ok",
+   "seconds": 5850.4
+  },
+  "summary": {
+   "result": {
+    "summaries": {},
+    "files": {
+     "exp2_vt_lane0.jsonl": 65525,
+     "exp2_vt_lane0.log": 1541,
+     "exp2_vt_lane1.jsonl": 65590,
+     "exp2_vt_lane1.log": 1545,
+     "sgf_nb.log": 1556
+    }
+   },
+   "status": "ok",
+   "seconds": 0.0
+  }
+ },
+ "flags": {},
+ "plan": {
+  "stages": [
+   "ruler"
+  ],
+  "ruler_jobs": [
+   {
+    "lane": "0",
+    "bench": "mechanisms",
+    "exp": "exp2",
+    "name": "exp2_vt_lane0",
+    "arm": "mechanisms",
+    "backend": "nb",
+    "devices": "cuda:0",
+    "n": 10,
+    "extra": [
+     "--lengths",
+     "32768,131072",
+     "--lane",
+     "0",
+     "--n-lanes",
+     "2"
+    ]
+   },
+   {
+    "lane": "1",
+    "bench": "mechanisms",
+    "exp": "exp2",
+    "name": "exp2_vt_lane1",
+    "arm": "mechanisms",
+    "backend": "nb",
+    "devices": "cuda:1",
+    "n": 10,
+    "extra": [
+     "--lengths",
+     "32768,131072",
+     "--lane",
+     "1",
+     "--n-lanes",
+     "2"
+    ]
+   }
+  ],
+  "budget_h": 2.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+ },
+ "updated_s": 5996.6,
+ "finished_s": 5996.6
+}

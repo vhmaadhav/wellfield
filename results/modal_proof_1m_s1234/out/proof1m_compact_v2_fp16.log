@@ -1,0 +1,27 @@
+[22:49:44] SGF CUDA kernels=[True] setup=2.32s
+[22:49:44] arm=orb_compact devices=('cuda:0',) tp2=False quant=none fast=True ward_fp16=False merge_cuda=False graph=True recall_v2=True recall_cap=None well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=0 stops=[166101, 166102] overhead=35
+[22:50:00] orb_compact L=1048576 niah_single_1 #0 score=100.0 prefill=180.42 tok/s decode=15.15 tok/s
+[22:50:15] orb_compact L=1048576 niah_single_1 #1 score=100.0 prefill=189.26 tok/s decode=15.24 tok/s
+[22:50:29] orb_compact L=1048576 niah_single_2 #0 score=100.0 prefill=178.74 tok/s decode=15.02 tok/s
+[22:50:43] orb_compact L=1048576 niah_single_2 #1 score=100.0 prefill=173.58 tok/s decode=15.02 tok/s
+[22:50:59] orb_compact L=1048576 niah_single_3 #0 score=100.0 prefill=197.71 tok/s decode=15.02 tok/s
+[22:51:15] orb_compact L=1048576 niah_single_3 #1 score=100.0 prefill=231.51 tok/s decode=14.76 tok/s
+[22:51:30] orb_compact L=1048576 niah_multikey_1 #0 score=100.0 prefill=221.46 tok/s decode=14.53 tok/s
+[22:51:44] orb_compact L=1048576 niah_multikey_1 #1 score=100.0 prefill=220.35 tok/s decode=14.55 tok/s
+[22:51:58] orb_compact L=1048576 niah_multikey_2 #0 score=100.0 prefill=331.04 tok/s decode=14.63 tok/s
+[22:52:11] orb_compact L=1048576 niah_multikey_2 #1 score=100.0 prefill=345.89 tok/s decode=14.52 tok/s
+[22:52:24] orb_compact L=1048576 niah_multikey_3 #0 score=100.0 prefill=526.65 tok/s decode=14.63 tok/s
+[22:52:36] orb_compact L=1048576 niah_multikey_3 #1 score=100.0 prefill=544.87 tok/s decode=14.61 tok/s
+[22:52:52] orb_compact L=1048576 niah_multivalue #0 score=100.0 prefill=226.0 tok/s decode=14.48 tok/s
+[22:53:08] orb_compact L=1048576 niah_multivalue #1 score=100.0 prefill=225.66 tok/s decode=14.64 tok/s
+[22:53:25] orb_compact L=1048576 niah_multiquery #0 score=100.0 prefill=227.95 tok/s decode=14.6 tok/s
+[22:53:41] orb_compact L=1048576 niah_multiquery #1 score=100.0 prefill=225.99 tok/s decode=14.6 tok/s
+[22:53:50] orb_compact L=1048576 vt #0 score=100.0 prefill=191.48 tok/s decode=15.44 tok/s
+[22:53:59] orb_compact L=1048576 vt #1 score=100.0 prefill=193.48 tok/s decode=15.23 tok/s
+[22:54:07] orb_compact L=1048576 fwe #0 score=100.0 prefill=273.94 tok/s decode=14.8 tok/s
+[22:54:14] orb_compact L=1048576 fwe #1 score=100.0 prefill=275.04 tok/s decode=15.12 tok/s
+[22:54:22] orb_compact L=1048576 qa_1 #0 score=100.0 prefill=220.35 tok/s decode=9.4 tok/s
+[22:54:31] orb_compact L=1048576 qa_1 #1 score=100.0 prefill=225.66 tok/s decode=14.45 tok/s
+[22:54:40] orb_compact L=1048576 qa_2 #0 score=100.0 prefill=255.2 tok/s decode=15.03 tok/s
+[22:54:49] orb_compact L=1048576 qa_2 #1 score=0.0 prefill=250.63 tok/s decode=15.01 tok/s
+[22:54:49] summary -> /vol/runs/modal_proof_1m_s1234/out/proof1m_compact_v2_fp16.jsonl.summary.json

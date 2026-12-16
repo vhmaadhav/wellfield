@@ -1,0 +1,24 @@
+[{"stream_name":"stdout","time":6.426840739,"data":"[06:19:22 +    0.0s] sgf_nb start: budget=2.5 h, out=/kaggle/working/out, stages=['ruler']\n"}
+,{"stream_name":"stdout","time":6.700700532,"data":"[06:19:22 +    0.3s] env: {\"python\": \"3.13.16\", \"torch\": \"2.11.0+cu130\", \"cuda\": \"13.0\", \"gpus\": [\"Tesla T4 14.6 GiB\", \"Tesla T4 14.6 GiB\"], \"disk_free_gb\": {\"/tmp\": 2698.4, \"/kaggle/working\": 20.9}, \"transformers\": \"5.20.2\", \"accelerate\": \"1.15.0\", \"tokenizers\": \"0.23.3\", \"huggingface_hub\": \"1.33.0\"}\n"}
+,{"stream_name":"stdout","time":6.829687445,"data":"[06:19:22 +    0.4s] src: ['kernels/skinny_gemm.cu', 'sgf/__init__.py', 'sgf/answer.py', 'sgf/caches.py', 'sgf/cuda_ops.py', 'sgf/decode/__init__.py', 'sgf/decode/bench.py', 'sgf/decode/dflash.py', 'sgf/decode/engine.py', 'sgf/decode/kernels.py', 'sgf/decode/spec.py', 'sgf/decode/state.py', 'sgf/hf_adapter.py', 'sgf/longbench.py', 'sgf/mechanisms.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/profile_inference.py', 'sgf/quant.py', 'sgf/report.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py', 'sgf/serve.py', 'sgf/tp2.py', 'tests/test_decode.py', 'tests/test_dflash.py', 'tests/test_engine.py', 'tests/test_fast.py', 'tests/test_fast_spec.py', 'tests/test_fp8.py', 'tests/test_hf_adapter.py', 'tests/test_mechanisms.py', 'tests/test_research.py', 'tests/test_sgf.py']\n"}
+,{"stream_name":"stderr","time":10.780351847,"data":"\rFetching 12 files:   0%|          | 0/12 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":41.467598388,"data":"\rFetching 12 files:   8%|▊         | 1/12 [00:00\u003c00:01,  5.93it/s]\rFetching 12 files:  67%|██████▋   | 8/12 [00:00\u003c00:00, 29.62it/s]\rFetching 12 files:  83%|████████▎ | 10/12 [00:20\u003c00:00, 29.62it/s]\rFetching 12 files:  92%|█████████▏| 11/12 [00:30\u003c00:03,  3.63s/it]\rFetching 12 files: 100%|██████████| 12/12 [00:30\u003c00:00,  3.13s/it]\rFetching 12 files: 100%|██████████| 12/12 [00:30\u003c00:00,  2.57s/it]\n"}
+,{"stream_name":"stdout","time":41.468356388,"data":"[06:19:57 +   35.0s] downloaded Nanbeige/Nanbeige4.3-3B -\u003e /tmp/nb43: 8.36 GB\n"}
+,{"stream_name":"stderr","time":107.475354237,"data":"download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json (download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json: \u003curlopen error [Errno -2] Name or service not known\u003e)\n"}
+,{"stream_name":"stdout","time":108.75238165,"data":"[06:21:04 +  102.3s] data mechanisms prepared in 66 s\n"}
+,{"stream_name":"stdout","time":108.753621837,"data":"[06:21:04 +  102.3s] launch exp5b_nb_32k_lane0: budget 2.14 h, devices cuda:0\n"}
+,{"stream_name":"stdout","time":108.753738694,"data":"[06:21:04 +  102.3s] launch exp5b_nb_32k_lane1: budget 2.14 h, devices cuda:1\n"}
+,{"stream_name":"stdout","time":3745.188086773,"data":"[07:21:41 + 3738.8s] done exp5b_nb_32k_lane1: rc=0 in 3636.4 s\n"}
+,{"stream_name":"stdout","time":3745.189237162,"data":"[07:21:41 + 3738.8s] launch exp5b_nb_128k_lane1: budget 1.13 h, devices cuda:1\n"}
+,{"stream_name":"stdout","time":4032.540986779,"data":"[07:26:28 + 4026.1s] done exp5b_nb_32k_lane0: rc=0 in 3923.8 s\n"}
+,{"stream_name":"stdout","time":4032.541878163,"data":"[07:26:28 + 4026.1s] launch exp5b_nb_128k_lane0: budget 1.05 h, devices cuda:0\n"}
+,{"stream_name":"stdout","time":7119.505546147,"data":"[08:17:55 + 7113.1s] done exp5b_nb_128k_lane1: rc=0 in 3374.3 s\n"}
+,{"stream_name":"stdout","time":7583.84894704,"data":"[08:25:40 + 7577.4s] done exp5b_nb_128k_lane0: rc=0 in 3551.3 s\n"}
+,{"stream_name":"stdout","time":7583.850573661,"data":"[08:25:40 + 7577.4s] out files: {\"exp5b_nb_128k_lane0.jsonl\": 43518, \"exp5b_nb_128k_lane0.log\": 1587, \"exp5b_nb_128k_lane1.jsonl\": 43964, \"exp5b_nb_128k_lane1.log\": 1588, \"exp5b_nb_32k_lane0.jsonl\": 131548, \"exp5b_nb_32k_lane0.log\": 4360, \"exp5b_nb_32k_lane1.jsonl\": 128433, \"exp5b_nb_32k_lane1.log\": 4359, \"sgf_nb.log\": 1861}\n"}
+,{"stream_name":"stderr","time":7585.985011105,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":7585.985066791,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":7586.168619062,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":7586.168644458,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":7586.897262085,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":7587.881199145,"data":"[NbConvertApp] Writing 624394 bytes to __results__.html\n"}
+]

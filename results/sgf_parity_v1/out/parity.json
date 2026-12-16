@@ -1,0 +1,107 @@
+{
+ "fp16_fallback_fp32": false,
+ "tokens": {
+  "texts": 4,
+  "per_text": 512,
+  "long": 2048
+ },
+ "tokenizer_fast_eq_slow": true,
+ "reference": {
+  "ok": true,
+  "attempts": [
+   {
+    "rc": 0,
+    "err_tail": "201 [00:06<00:00, 37.47it/s]\nLoading weights:  96%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u258c| 193/201 [00:06<00:00, 35.15it/s]\nLoading weights: 100%|\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588\u2588| 201/201 [00:06<00:00, 29.38it/s]\n[transformers] `use_return_dict` is deprecated! Use `return_dict` instead!\n/usr/local/lib/python3.13/dist-packages/transformers/modeling_attn_mask_utils.py:281: FutureWarning: The attention mask API under `transformers.modeling_attn_mask_utils` (`AttentionMaskConverter`) is deprecated and will be removed in Transformers v5.10. Please use the new API in `transformers.masking_utils`.\n  warnings.warn(DEPRECATION_MESSAGE, FutureWarning)\n"
+   }
+  ]
+ },
+ "fp32": {
+  "vs_ref": {
+   "per_text": [
+    {
+     "positions": 512,
+     "max_abs_logit_diff": 0.0,
+     "kl_mean": 0.0,
+     "kl_max": 0.0,
+     "top1_agree": 1.0
+    },
+    {
+     "positions": 512,
+     "max_abs_logit_diff": 0.0,
+     "kl_mean": 0.0,
+     "kl_max": 0.0,
+     "top1_agree": 1.0
+    },
+    {
+     "positions": 512,
+     "max_abs_logit_diff": 0.0,
+     "kl_mean": 0.0,
+     "kl_max": 0.0,
+     "top1_agree": 1.0
+    },
+    {
+     "positions": 512,
+     "max_abs_logit_diff": 0.0,
+     "kl_mean": 0.0,
+     "kl_max": 0.0,
+     "top1_agree": 1.0
+    }
+   ],
+   "mean": {
+    "max_abs_logit_diff": 0.0,
+    "kl_mean": 0.0,
+    "kl_max": 0.0,
+    "top1_agree": 1.0
+   }
+  }
+ },
+ "fp16": {
+  "vs_ref": {
+   "per_text": [
+    {
+     "positions": 512,
+     "max_abs_logit_diff": 0.3393392562866211,
+     "kl_mean": 2.0364146621432155e-05,
+     "kl_max": 0.004117466509342194,
+     "top1_agree": 1.0
+    },
+    {
+     "positions": 512,
+     "max_abs_logit_diff": 0.6131763458251953,
+     "kl_mean": 0.00014443579129874706,
+     "kl_max": 0.007202060893177986,
+     "top1_agree": 0.98828125
+    },
+    {
+     "positions": 512,
+     "max_abs_logit_diff": 2.747865676879883,
+     "kl_mean": 2.1081210434203967e-05,
+     "kl_max": 0.0010674474760890007,
+     "top1_agree": 0.994140625
+    },
+    {
+     "positions": 512,
+     "max_abs_logit_diff": 0.3393392562866211,
+     "kl_mean": 2.0364146621432155e-05,
+     "kl_max": 0.004117466509342194,
+     "top1_agree": 1.0
+    }
+   ],
+   "mean": {
+    "max_abs_logit_diff": 1.00993013381958,
+    "kl_mean": 5.1561323743953835e-05,
+    "kl_max": 0.0041261103469878435,
+    "top1_agree": 0.99560546875
+   }
+  },
+  "chunking": {
+   "positions": 512,
+   "max_abs_logit_diff": 0.0,
+   "kl_mean": 0.0,
+   "kl_max": 0.0,
+   "top1_agree": 1.0,
+   "chunks": 4
+  }
+ },
+ "fp16_verified": true
+}

@@ -1,0 +1,37 @@
+[22:54:34] SGF CUDA kernels=[True] setup=0.50s
+[22:54:34] arm=sgf_orb devices=('cuda:0',) tp2=False quant=none fast=True ward_fp16=True merge_cuda=True graph=True recall_v2=True recall_cap=4.0 well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[23:11:45] sgf_orb L=1048576 niah_multivalue #0 score=100.0 prefill=1026.59 tok/s decode=13.53 tok/s
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "/root/sgf/run_ruler.py", line 605, in <module>
+    main(sys.argv[1:])
+  File "/root/sgf/run_ruler.py", line 601, in main
+    return run(args)
+           ^^^^^^^^^
+  File "/root/sgf/run_ruler.py", line 517, in run
+    rec = run_sample(model, cfg, tok, args, devices, sample, length, task, anc, sinks, stops)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sgf/run_ruler.py", line 365, in run_sample
+    row, selected = generate(model, tok, args, devices, sample["input"], sample["answer_prefix"],
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sgf/run_ruler.py", line 332, in generate
+    logits, orb, sel, control = _orb_prefill(model, args, split_prompt, ids, cache, anc, devices)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sgf/run_ruler.py", line 224, in _orb_prefill
+    logits = prefill(model, cache, ids[:t_tail], args.chunk, need_logits=t_tail == len(ids))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sgf/run_ruler.py", line 199, in prefill
+    logits = model.forward(ids[i:i + chunk], cache, logits=mode)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.12/dist-packages/torch/utils/_contextlib.py", line 124, in decorate_context
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "/root/sgf/nb_model.py", line 310, in forward
+    cache.end()
+  File "/root/sgf/caches.py", line 713, in end
+    self._absorb(bridge)
+  File "/root/sgf/caches.py", line 721, in _absorb
+    uploads = {d: (keep_idx.to(d), pos_new.to(d)) for d in set(self.devs)}
+                   ^^^^^^^^^^^^^^
+KeyboardInterrupt

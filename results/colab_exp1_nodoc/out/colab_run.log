@@ -1,0 +1,9 @@
+[03:54:18 +    4.9s] env: {"python": "3.13.18", "torch": "2.14.1+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB"]}
+[03:54:18 +    4.9s] installing ['wonderwords']
+[03:54:49 +   35.9s] pytest rc=0 (29.0s):
+..................s...............................                       [100%]
+49 passed, 1 skipped in 25.71s
+
+[03:56:18 +  125.0s] downloaded Nanbeige/Nanbeige4.3-3B in 89.1s
+[03:56:18 +  125.1s] launch exp1_nodoc_cov: --exp exp1 --model /tmp/nb43 --backend nb --device cuda:0 --data-dir /tmp/ruler_data --out /content/work/out/exp1_nodoc_cov.jsonl --budget-s 3474 --n 10
+[04:11:24 + 1031.0s] done exp1_nodoc_cov: rc=0 in 905.9s

@@ -1,0 +1,25 @@
+/usr/local/lib/python3.13/dist-packages/transformers/configuration_utils.py:726: FutureWarning: `rope_scaling` is deprecated and will be removed in a future version. Set `rope_parameters` instead, with `rope_type` and `rope_theta` included.
+  warnings.warn(
+[04:21:17] SGF CUDA kernels=[True] setup=0.52s
+[04:21:17] arm=sgf_orb devices=('cuda:0',) tp2=False quant=none fast=True ward_fp16=True merge_cuda=True graph=True recall_v2=True recall_cap=None well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[04:22:08] sgf_orb L=32768 cwe #0 score=20.0 prefill=815.98 tok/s decode=11.0 tok/s
+[04:22:54] sgf_orb L=32768 cwe #1 score=10.0 prefill=897.78 tok/s decode=11.57 tok/s
+[04:23:42] sgf_orb L=32768 cwe #2 score=30.0 prefill=858.3 tok/s decode=11.81 tok/s
+[04:24:30] sgf_orb L=32768 cwe #3 score=30.0 prefill=881.92 tok/s decode=11.23 tok/s
+[04:25:18] sgf_orb L=32768 cwe #4 score=20.0 prefill=868.4 tok/s decode=11.42 tok/s
+[04:25:56] sgf_orb L=32768 fwe #0 score=100.0 prefill=884.77 tok/s decode=11.65 tok/s
+[04:26:34] sgf_orb L=32768 fwe #1 score=66.66666666666667 prefill=883.31 tok/s decode=11.15 tok/s
+[04:27:14] sgf_orb L=32768 fwe #2 score=66.66666666666667 prefill=881.77 tok/s decode=11.53 tok/s
+[04:27:54] sgf_orb L=32768 fwe #3 score=100.0 prefill=884.69 tok/s decode=11.75 tok/s
+[04:28:35] sgf_orb L=32768 fwe #4 score=66.66666666666667 prefill=879.51 tok/s decode=11.53 tok/s
+[04:29:24] sgf_orb L=32768 niah_multivalue #0 score=100.0 prefill=860.77 tok/s decode=11.77 tok/s
+[04:30:13] sgf_orb L=32768 niah_multivalue #1 score=100.0 prefill=852.7 tok/s decode=11.77 tok/s
+[04:31:03] sgf_orb L=32768 niah_multivalue #2 score=100.0 prefill=857.4 tok/s decode=11.06 tok/s
+[04:31:52] sgf_orb L=32768 niah_multivalue #3 score=100.0 prefill=851.99 tok/s decode=11.5 tok/s
+[04:32:41] sgf_orb L=32768 niah_multivalue #4 score=100.0 prefill=854.14 tok/s decode=11.36 tok/s
+[04:33:21] sgf_orb L=32768 vt #0 score=60.0 prefill=862.32 tok/s decode=11.27 tok/s
+[04:34:02] sgf_orb L=32768 vt #1 score=60.0 prefill=863.82 tok/s decode=11.95 tok/s
+[04:34:42] sgf_orb L=32768 vt #2 score=60.0 prefill=865.23 tok/s decode=11.79 tok/s
+[04:35:23] sgf_orb L=32768 vt #3 score=100.0 prefill=862.08 tok/s decode=11.57 tok/s
+[04:36:04] sgf_orb L=32768 vt #4 score=100.0 prefill=862.19 tok/s decode=11.88 tok/s
+[04:36:04] summary -> /content/work/out/dev_centered_r32k.jsonl.summary.json

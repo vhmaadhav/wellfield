@@ -1,0 +1,154 @@
+{
+ "started_utc": "2026-12-15 07:25:15",
+ "env": {
+  "python": "3.13.18",
+  "torch": "2.14.1+cu130",
+  "cuda": "13.0",
+  "gpus": [
+   "Tesla T4 14.6 GiB"
+  ]
+ },
+ "plan": {
+  "stages": [
+   "test",
+   "ruler"
+  ],
+  "ruler_jobs": [
+   {
+    "name": "dev_anc1024_r32k",
+    "arm": "sgf_orb",
+    "lengths": "32768",
+    "tasks": "cwe,fwe,niah_multivalue,vt",
+    "n": 5,
+    "seed": 42,
+    "extra": [
+     "--anchor-len",
+     "1024",
+     "--recall-v2",
+     "--R",
+     "512",
+     "--bias-mode",
+     "recall_sublinear",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "bench": "longbench",
+    "name": "dev_anc1024_lb",
+    "arm": "sgf_orb",
+    "tasks": "passage_count,gov_report",
+    "split": "dev",
+    "n": 10,
+    "extra": [
+     "--anchor-len",
+     "1024",
+     "--recall-v2",
+     "--R",
+     "512",
+     "--bias-mode",
+     "recall_sublinear",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "name": "dev_anc1024_g2048_r32k",
+    "arm": "sgf_orb",
+    "lengths": "32768",
+    "tasks": "cwe,fwe,niah_multivalue,vt",
+    "n": 5,
+    "seed": 42,
+    "extra": [
+     "--anchor-len",
+     "1024",
+     "--G",
+     "2048",
+     "--recall-v2",
+     "--R",
+     "512",
+     "--bias-mode",
+     "recall_sublinear",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   },
+   {
+    "bench": "longbench",
+    "name": "dev_anc1024_g2048_lb",
+    "arm": "sgf_orb",
+    "tasks": "passage_count,gov_report",
+    "split": "dev",
+    "n": 10,
+    "extra": [
+     "--anchor-len",
+     "1024",
+     "--G",
+     "2048",
+     "--recall-v2",
+     "--R",
+     "512",
+     "--bias-mode",
+     "recall_sublinear",
+     "--fast-kernels",
+     "--ward-fp16",
+     "--merge-cuda",
+     "--cuda-graph"
+    ]
+   }
+  ],
+  "budget_h": 2.0,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+ },
+ "stages": {
+  "test": {
+   "status": "ok",
+   "rc": 0,
+   "seconds": 17.8
+  },
+  "ruler": {
+   "status": "ok",
+   "seconds": 3215.4,
+   "result": [
+    {
+     "name": "dev_anc1024_r32k",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 917.7,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks cwe,fwe,niah_multivalue,vt --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_anc1024_r32k.jsonl --budget-s 6801 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --anchor-len 1024 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev_anc1024_lb",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 395.4,
+     "args": "--model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split dev --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_anc1024_lb.jsonl --budget-s 5883 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --anchor-len 1024 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev_anc1024_g2048_r32k",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 1062.0,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 32768 --tasks cwe,fwe,niah_multivalue,vt --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_anc1024_g2048_r32k.jsonl --budget-s 5487 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1 --anchor-len 1024 --G 2048 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    },
+    {
+     "name": "dev_anc1024_g2048_lb",
+     "arm": "sgf_orb",
+     "returncode": 0,
+     "seconds": 440.3,
+     "args": "--model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split dev --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/dev_anc1024_g2048_lb.jsonl --budget-s 4425 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --anchor-len 1024 --G 2048 --recall-v2 --R 512 --bias-mode recall_sublinear --fast-kernels --ward-fp16 --merge-cuda --cuda-graph"
+    }
+   ]
+  }
+ },
+ "finished_s": 3215.4
+}

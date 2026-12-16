@@ -1,0 +1,5 @@
+[22:50:12] SGF CUDA kernels=[True] setup=2.24s
+[22:50:12] arm=sgf_orb devices=('cuda:0',) tp2=False quant=none fast=True ward_fp16=True merge_cuda=True graph=True recall_v2=True recall_cap=4.0 well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[23:07:16] sgf_orb L=1048576 niah_multikey_3 #0 score=100.0 prefill=1032.65 tok/s decode=13.53 tok/s
+[23:24:21] sgf_orb L=1048576 niah_multikey_3 #1 score=100.0 prefill=1031.86 tok/s decode=13.55 tok/s
+[23:24:21] summary -> /vol/runs/modal_proof_1m_s1234/out/proof1m_sgf_niah_multikey_3.jsonl.summary.json

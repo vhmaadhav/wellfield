@@ -1,0 +1,12 @@
+[06:52:52 +    4.5s] env: {"python": "3.13.18", "torch": "2.14.1+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB"]}
+[06:52:52 +    4.5s] installing ['wonderwords']
+[06:54:41 +  113.7s] downloaded Nanbeige/Nanbeige4.3-3B in 107.3s
+[06:54:43 +  115.5s] data longbench (['gov_report', 'passage_count']) in 1.7s
+[06:54:43 +  115.5s] launch lb_sgf_orb: --model /tmp/nb43 --arm sgf_orb --tasks passage_count,gov_report --split test --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/lb_sgf_orb.jsonl --budget-s 5284 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --recall-v2 --R 512 --recall-mass-cap 4 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[07:03:00 +  612.1s] done lb_sgf_orb: rc=0 in 496.6s
+[07:03:00 +  612.3s] launch lb_rag: --model /tmp/nb43 --arm rag --tasks passage_count,gov_report --split test --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/lb_rag.jsonl --budget-s 4787 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --recall-v2 --R 512 --fast-kernels --cuda-graph
+[07:06:28 +  820.4s] done lb_rag: rc=0 in 208.1s
+[07:06:28 +  820.5s] launch lb_sgf: --model /tmp/nb43 --arm sgf --tasks passage_count,gov_report --split test --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/lb_sgf.jsonl --budget-s 4579 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --fast-kernels --ward-fp16 --merge-cuda --cuda-graph
+[07:14:46 + 1317.8s] done lb_sgf: rc=0 in 497.3s
+[07:14:46 + 1318.0s] launch lb_stream: --model /tmp/nb43 --arm stream --tasks passage_count,gov_report --split test --n 10 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /content/work/out/lb_stream.jsonl --budget-s 4081 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --sink-filter 1 --fast-kernels
+[07:24:14 + 1885.8s] done lb_stream: rc=0 in 567.8s

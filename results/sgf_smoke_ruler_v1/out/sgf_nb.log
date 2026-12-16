@@ -1,0 +1,25 @@
+[17:16:05 +    0.0s] sgf_nb start: budget=1.5 h, out=/kaggle/working/out, stages=['ruler']
+[17:16:05 +    0.3s] env: {"python": "3.13.16", "torch": "2.11.0+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB", "Tesla T4 14.6 GiB"], "disk_free_gb": {"/tmp": 2698.4, "/kaggle/working": 20.9}, "transformers": "5.20.2", "accelerate": "1.15.0", "tokenizers": "0.23.3", "huggingface_hub": "1.33.0"}
+[17:16:05 +    0.3s] src: ['sgf/__init__.py', 'sgf/caches.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py']
+[17:16:44 +   38.7s] downloaded Nanbeige/Nanbeige4.3-3B -> /tmp/nb43: 8.36 GB
+[17:19:37 +  211.8s] launch sgf_orb: budget 1.11 h, devices cuda:0
+[17:19:37 +  211.8s] launch sgf: budget 1.11 h, devices cuda:1
+[17:48:46 + 1961.2s] done sgf_orb: rc=0 in 1749.4 s
+[17:48:46 + 1961.2s] done sgf: rc=0 in 1749.4 s
+[17:48:46 + 1961.2s] launch stream: budget 0.62 h, devices cuda:0
+[17:58:35 + 2550.1s] done stream: rc=0 in 588.9 s
+[17:58:35 + 2550.1s] launch full: budget 0.46 h, devices cuda:0,cuda:1
+[18:12:18 + 3373.0s] done full: rc=0 in 822.9 s
+[18:12:18 + 3373.0s] == full.jsonl.summary.json
+[18:12:18 + 3373.0s]   full@4096: n=13 errors=0 overall=98.0769 prefill_tok_s=1349.23 decode_tok_s=9.91 resident_bytes=730628096
+[18:12:18 + 3373.0s]   full@16384: n=13 errors=0 overall=93.5897 prefill_tok_s=712.92 decode_tok_s=3.24 resident_bytes=2943418368
+[18:12:18 + 3373.0s] == sgf.jsonl.summary.json
+[18:12:18 + 3373.0s]   sgf@4096: n=13 errors=0 overall=40.3846 prefill_tok_s=403.59 decode_tok_s=8.54 resident_bytes=396492800
+[18:12:18 + 3373.0s]   sgf@16384: n=13 errors=0 overall=28.2051 prefill_tok_s=151.81 decode_tok_s=7.79 resident_bytes=396492800
+[18:12:18 + 3373.0s] == sgf_orb.jsonl.summary.json
+[18:12:18 + 3373.0s]   sgf_orb@4096: n=13 errors=0 overall=78.8462 prefill_tok_s=368.61 decode_tok_s=8.03 resident_bytes=396492800
+[18:12:18 + 3373.0s]   sgf_orb@16384: n=13 errors=0 overall=84.6154 prefill_tok_s=148.22 decode_tok_s=6.96 resident_bytes=396492800
+[18:12:18 + 3373.0s] == stream.jsonl.summary.json
+[18:12:18 + 3373.0s]   stream@4096: n=13 errors=0 overall=57.4359 prefill_tok_s=974.46 decode_tok_s=8.66 resident_bytes=327286784
+[18:12:18 + 3373.0s]   stream@16384: n=13 errors=0 overall=29.6154 prefill_tok_s=921.16 decode_tok_s=8.66 resident_bytes=327286784
+[18:12:18 + 3373.0s] out files: {"full.jsonl": 21637, "full.jsonl.summary.json": 1080, "full.log": 2507, "sgf.jsonl": 107129, "sgf.jsonl.summary.json": 1043, "sgf.log": 2426, "sgf_nb.log": 2311, "sgf_orb.jsonl": 107639, "sgf_orb.jsonl.summary.json": 1080, "sgf_orb.log": 2545, "stream.jsonl": 23631, "stream.jsonl.summary.json": 1058, "stream.log": 2512}

@@ -1,0 +1,20 @@
+{
+  "stages": ["ruler"],
+  "model_repo": "Qwen/Qwen2.5-3B-Instruct",
+  "ruler_jobs": [
+    {
+      "bench": "mechanisms",
+      "exp": "exp4",
+      "name": "exp4_qwen25_merge_dev",
+      "arm": "mechanisms",
+      "backend": "hf",
+      "n": 5,
+      "extra": ["--seed", "42", "--start-idx", "0", "--tasks", "vt_essay,niah_single_2,vt,cwe", "--metrics", "ward,l2,cosine,inv_ward,cosine_inv"]
+    }
+  ],
+  "budget_h": 1.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+}

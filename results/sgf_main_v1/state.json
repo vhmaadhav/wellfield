@@ -1,0 +1,690 @@
+{
+ "started_utc": "2026-12-13 18:19:02",
+ "stages": {
+  "env": {
+   "result": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "cuda": "13.0",
+    "gpus": [
+     "Tesla T4 14.6 GiB",
+     "Tesla T4 14.6 GiB"
+    ],
+    "disk_free_gb": {
+     "/tmp": 2698.4,
+     "/kaggle/working": 20.9
+    },
+    "transformers": "5.20.2",
+    "accelerate": "1.15.0",
+    "tokenizers": "0.23.3",
+    "huggingface_hub": "1.33.0"
+   },
+   "status": "ok",
+   "seconds": 0.3
+  },
+  "src": {
+   "result": {
+    "files": [
+     "sgf/__init__.py",
+     "sgf/caches.py",
+     "sgf/nb_model.py",
+     "sgf/orbital.py",
+     "sgf/report.py",
+     "sgf/ruler_gen.py",
+     "sgf/run_ruler.py"
+    ]
+   },
+   "status": "ok",
+   "seconds": 0.0
+  },
+  "deps": {
+   "result": {
+    "installed": [
+     "wonderwords"
+    ]
+   },
+   "status": "ok",
+   "seconds": 2.9
+  },
+  "download": {
+   "result": {
+    "path": "/tmp/nb43",
+    "gb": 8.36
+   },
+   "status": "ok",
+   "seconds": 57.5
+  },
+  "data": {
+   "result": {
+    "pairs": [
+     [
+      4096,
+      2
+     ],
+     [
+      4096,
+      5
+     ],
+     [
+      8192,
+      5
+     ],
+     [
+      16384,
+      2
+     ],
+     [
+      16384,
+      5
+     ],
+     [
+      32768,
+      5
+     ],
+     [
+      65536,
+      2
+     ],
+     [
+      131072,
+      2
+     ]
+    ],
+    "samples": {
+     "L=4096,n=2": {
+      "niah_single_1@4096": 2,
+      "niah_single_2@4096": 2,
+      "niah_single_3@4096": 2,
+      "niah_multikey_1@4096": 2,
+      "niah_multikey_2@4096": 2,
+      "niah_multikey_3@4096": 2,
+      "niah_multivalue@4096": 2,
+      "niah_multiquery@4096": 2,
+      "vt@4096": 2,
+      "cwe@4096": 2,
+      "fwe@4096": 2,
+      "qa_1@4096": 2,
+      "qa_2@4096": 2
+     },
+     "L=4096,n=5": {
+      "niah_single_1@4096": 5,
+      "niah_single_2@4096": 5,
+      "niah_single_3@4096": 5,
+      "niah_multikey_1@4096": 5,
+      "niah_multikey_2@4096": 5,
+      "niah_multikey_3@4096": 5,
+      "niah_multivalue@4096": 5,
+      "niah_multiquery@4096": 5,
+      "vt@4096": 5,
+      "cwe@4096": 5,
+      "fwe@4096": 5,
+      "qa_1@4096": 5,
+      "qa_2@4096": 5
+     },
+     "L=8192,n=5": {
+      "niah_single_1@8192": 5,
+      "niah_single_2@8192": 5,
+      "niah_single_3@8192": 5,
+      "niah_multikey_1@8192": 5,
+      "niah_multikey_2@8192": 5,
+      "niah_multikey_3@8192": 5,
+      "niah_multivalue@8192": 5,
+      "niah_multiquery@8192": 5,
+      "vt@8192": 5,
+      "cwe@8192": 5,
+      "fwe@8192": 5,
+      "qa_1@8192": 5,
+      "qa_2@8192": 5
+     },
+     "L=16384,n=2": {
+      "niah_single_1@16384": 2,
+      "niah_single_2@16384": 2,
+      "niah_single_3@16384": 2,
+      "niah_multikey_1@16384": 2,
+      "niah_multikey_2@16384": 2,
+      "niah_multikey_3@16384": 2,
+      "niah_multivalue@16384": 2,
+      "niah_multiquery@16384": 2,
+      "vt@16384": 2,
+      "cwe@16384": 2,
+      "fwe@16384": 2,
+      "qa_1@16384": 2,
+      "qa_2@16384": 2
+     },
+     "L=16384,n=5": {
+      "niah_single_1@16384": 5,
+      "niah_single_2@16384": 5,
+      "niah_single_3@16384": 5,
+      "niah_multikey_1@16384": 5,
+      "niah_multikey_2@16384": 5,
+      "niah_multikey_3@16384": 5,
+      "niah_multivalue@16384": 5,
+      "niah_multiquery@16384": 5,
+      "vt@16384": 5,
+      "cwe@16384": 5,
+      "fwe@16384": 5,
+      "qa_1@16384": 5,
+      "qa_2@16384": 5
+     },
+     "L=32768,n=5": {
+      "niah_single_1@32768": 5,
+      "niah_single_2@32768": 5,
+      "niah_single_3@32768": 5,
+      "niah_multikey_1@32768": 5,
+      "niah_multikey_2@32768": 5,
+      "niah_multikey_3@32768": 5,
+      "niah_multivalue@32768": 5,
+      "niah_multiquery@32768": 5,
+      "vt@32768": 5,
+      "cwe@32768": 5,
+      "fwe@32768": 5,
+      "qa_1@32768": 5,
+      "qa_2@32768": 5
+     },
+     "L=65536,n=2": {
+      "niah_single_1@65536": 2,
+      "niah_single_2@65536": 2,
+      "niah_single_3@65536": 2,
+      "niah_multikey_1@65536": 2,
+      "niah_multikey_2@65536": 2,
+      "niah_multikey_3@65536": 2,
+      "niah_multivalue@65536": 2,
+      "niah_multiquery@65536": 2,
+      "vt@65536": 2,
+      "cwe@65536": 2,
+      "fwe@65536": 2,
+      "qa_1@65536": 2,
+      "qa_2@65536": 2
+     },
+     "L=131072,n=2": {
+      "niah_single_1@131072": 2,
+      "niah_single_2@131072": 2,
+      "niah_single_3@131072": 2,
+      "niah_multikey_1@131072": 2,
+      "niah_multikey_2@131072": 2,
+      "niah_multikey_3@131072": 2,
+      "niah_multivalue@131072": 2,
+      "niah_multiquery@131072": 2,
+      "vt@131072": 2,
+      "cwe@131072": 2,
+      "fwe@131072": 2,
+      "qa_1@131072": 2,
+      "qa_2@131072": 2
+     }
+    }
+   },
+   "status": "ok",
+   "seconds": 222.6
+  },
+  "ruler": {
+   "result": [
+    {
+     "name": "full",
+     "arm": "full",
+     "budget_s": 32716,
+     "args": "--model /tmp/nb43 --arm full --lengths 4096,8192,16384,32768 --tasks all --n 5 --devices cuda:1 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/full.jsonl --budget-s 32716 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1",
+     "returncode": 0,
+     "seconds": 11793.9
+    },
+    {
+     "name": "stream",
+     "arm": "stream",
+     "budget_s": 20922,
+     "args": "--model /tmp/nb43 --arm stream --lengths 4096,8192,16384,32768 --tasks all --n 5 --devices cuda:1 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/stream.jsonl --budget-s 20922 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1",
+     "returncode": 0,
+     "seconds": 7301.4
+    },
+    {
+     "name": "sgf",
+     "arm": "sgf",
+     "budget_s": 13621,
+     "args": "--model /tmp/nb43 --arm sgf --lengths 4096,16384 --tasks all --n 2 --devices cuda:1 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/sgf.jsonl --budget-s 13621 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1",
+     "returncode": 0,
+     "seconds": 4910.1
+    },
+    {
+     "name": "sgf_orb",
+     "arm": "sgf_orb",
+     "budget_s": 32716,
+     "args": "--model /tmp/nb43 --arm sgf_orb --lengths 4096,8192,16384,32768 --tasks all --n 5 --devices cuda:0 --dtype fp16 --data-dir /tmp/ruler_data --out /kaggle/working/out/sgf_orb.jsonl --budget-s 32716 --chunk 512 --G 1024 --W 512 --B 256 --S 4096 --seed 42 --sink-filter 1",
+     "returncode": 0,
+     "seconds": 32848.1
+    },
+    {
+     "name": "sgf_orb_1",
+     "status": "skipped (budget)"
+    }
+   ],
+   "status": "ok",
+   "seconds": 32848.1
+  },
+  "summary": {
+   "result": {
+    "summaries": {
+     "full.jsonl.summary.json": {
+      "full@4096": {
+       "arm": "full",
+       "length": 4096,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 100.0,
+        "fwe": 93.3333,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 100.0,
+        "niah_multikey_3": 100.0,
+        "niah_multiquery": 95.0,
+        "niah_multivalue": 85.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 100.0,
+        "qa_1": 80.0,
+        "qa_2": 80.0,
+        "vt": 100.0
+       },
+       "overall": 94.8718,
+       "median_prefill_tok_s": 848.89,
+       "median_decode_tok_s": 12.93,
+       "median_resident_bytes": 728465408
+      },
+      "full@8192": {
+       "arm": "full",
+       "length": 8192,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 76.0,
+        "fwe": 86.6667,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 100.0,
+        "niah_multikey_3": 100.0,
+        "niah_multiquery": 95.0,
+        "niah_multivalue": 95.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 100.0,
+        "qa_1": 80.0,
+        "qa_2": 40.0,
+        "vt": 100.0
+       },
+       "overall": 90.2051,
+       "median_prefill_tok_s": 696.04,
+       "median_decode_tok_s": 11.26,
+       "median_resident_bytes": 1463959552
+      },
+      "full@16384": {
+       "arm": "full",
+       "length": 16384,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 98.0,
+        "fwe": 80.0,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 100.0,
+        "niah_multikey_3": 100.0,
+        "niah_multiquery": 100.0,
+        "niah_multivalue": 75.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 100.0,
+        "qa_1": 80.0,
+        "qa_2": 60.0,
+        "vt": 100.0
+       },
+       "overall": 91.7692,
+       "median_prefill_tok_s": 516.18,
+       "median_decode_tok_s": 9.1,
+       "median_resident_bytes": 2938732544
+      },
+      "full@32768": {
+       "arm": "full",
+       "length": 32768,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 98.0,
+        "fwe": 93.3333,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 100.0,
+        "niah_multikey_3": 100.0,
+        "niah_multiquery": 90.0,
+        "niah_multivalue": 75.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 100.0,
+        "qa_1": 60.0,
+        "qa_2": 40.0,
+        "vt": 100.0
+       },
+       "overall": 88.9487,
+       "median_prefill_tok_s": 332.99,
+       "median_decode_tok_s": 6.64,
+       "median_resident_bytes": 5887918080
+      }
+     },
+     "sgf.jsonl.summary.json": {
+      "sgf@4096": {
+       "arm": "sgf",
+       "length": 4096,
+       "n": 26,
+       "errors": 0,
+       "per_task": {
+        "cwe": 100.0,
+        "fwe": 100.0,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 100.0,
+        "niah_multikey_3": 0.0,
+        "niah_multiquery": 25.0,
+        "niah_multivalue": 0.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 0.0,
+        "niah_single_3": 0.0,
+        "qa_1": 100.0,
+        "qa_2": 50.0,
+        "vt": 100.0
+       },
+       "overall": 59.6154,
+       "median_prefill_tok_s": 165.43,
+       "median_decode_tok_s": 8.975,
+       "median_resident_bytes": 396492800
+      },
+      "sgf@16384": {
+       "arm": "sgf",
+       "length": 16384,
+       "n": 26,
+       "errors": 0,
+       "per_task": {
+        "cwe": 55.0,
+        "fwe": 66.6667,
+        "niah_multikey_1": 0.0,
+        "niah_multikey_2": 0.0,
+        "niah_multikey_3": 0.0,
+        "niah_multiquery": 0.0,
+        "niah_multivalue": 0.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 0.0,
+        "niah_single_3": 0.0,
+        "qa_1": 50.0,
+        "qa_2": 50.0,
+        "vt": 100.0
+       },
+       "overall": 32.4359,
+       "median_prefill_tok_s": 111.335,
+       "median_decode_tok_s": 7.46,
+       "median_resident_bytes": 396492800
+      }
+     },
+     "sgf_orb.jsonl.summary.json": {
+      "sgf_orb@4096": {
+       "arm": "sgf_orb",
+       "length": 4096,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 100.0,
+        "fwe": 93.3333,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 100.0,
+        "niah_multikey_3": 100.0,
+        "niah_multiquery": 80.0,
+        "niah_multivalue": 70.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 100.0,
+        "qa_1": 80.0,
+        "qa_2": 60.0,
+        "vt": 100.0
+       },
+       "overall": 91.0256,
+       "median_prefill_tok_s": 165.28,
+       "median_decode_tok_s": 8.05,
+       "median_resident_bytes": 396492800
+      },
+      "sgf_orb@8192": {
+       "arm": "sgf_orb",
+       "length": 8192,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 58.0,
+        "fwe": 80.0,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 100.0,
+        "niah_multikey_3": 100.0,
+        "niah_multiquery": 60.0,
+        "niah_multivalue": 40.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 100.0,
+        "qa_1": 80.0,
+        "qa_2": 60.0,
+        "vt": 92.0
+       },
+       "overall": 82.3077,
+       "median_prefill_tok_s": 126.49,
+       "median_decode_tok_s": 6.79,
+       "median_resident_bytes": 396492800
+      },
+      "sgf_orb@16384": {
+       "arm": "sgf_orb",
+       "length": 16384,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 76.0,
+        "fwe": 73.3333,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 100.0,
+        "niah_multikey_3": 100.0,
+        "niah_multiquery": 75.0,
+        "niah_multivalue": 35.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 100.0,
+        "qa_1": 80.0,
+        "qa_2": 60.0,
+        "vt": 96.0
+       },
+       "overall": 84.2564,
+       "median_prefill_tok_s": 111.5,
+       "median_decode_tok_s": 6.79,
+       "median_resident_bytes": 396492800
+      },
+      "sgf_orb@32768": {
+       "arm": "sgf_orb",
+       "length": 32768,
+       "n": 50,
+       "errors": 0,
+       "per_task": {
+        "cwe": 30.0,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 100.0,
+        "niah_multikey_3": 100.0,
+        "niah_multiquery": 65.0,
+        "niah_multivalue": 30.0,
+        "niah_single_1": 100.0,
+        "niah_single_2": 100.0,
+        "niah_single_3": 100.0,
+        "vt": 96.0
+       },
+       "overall": 82.1,
+       "median_prefill_tok_s": 103.405,
+       "median_decode_tok_s": 6.905,
+       "median_resident_bytes": 396492800
+      }
+     },
+     "stream.jsonl.summary.json": {
+      "stream@4096": {
+       "arm": "stream",
+       "length": 4096,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 80.0,
+        "fwe": 80.0,
+        "niah_multikey_1": 100.0,
+        "niah_multikey_2": 20.0,
+        "niah_multikey_3": 40.0,
+        "niah_multiquery": 25.0,
+        "niah_multivalue": 50.0,
+        "niah_single_1": 40.0,
+        "niah_single_2": 20.0,
+        "niah_single_3": 20.0,
+        "qa_1": 80.0,
+        "qa_2": 60.0,
+        "vt": 60.0
+       },
+       "overall": 51.9231,
+       "median_prefill_tok_s": 851.0,
+       "median_decode_tok_s": 10.19,
+       "median_resident_bytes": 327286784
+      },
+      "stream@8192": {
+       "arm": "stream",
+       "length": 8192,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 56.0,
+        "fwe": 73.3333,
+        "niah_multikey_1": 60.0,
+        "niah_multikey_2": 60.0,
+        "niah_multikey_3": 40.0,
+        "niah_multiquery": 5.0,
+        "niah_multivalue": 25.0,
+        "niah_single_1": 20.0,
+        "niah_single_2": 20.0,
+        "niah_single_3": 40.0,
+        "qa_1": 40.0,
+        "qa_2": 60.0,
+        "vt": 48.0
+       },
+       "overall": 42.1026,
+       "median_prefill_tok_s": 819.45,
+       "median_decode_tok_s": 10.18,
+       "median_resident_bytes": 327286784
+      },
+      "stream@16384": {
+       "arm": "stream",
+       "length": 16384,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 66.0,
+        "fwe": 80.0,
+        "niah_multikey_1": 0.0,
+        "niah_multikey_2": 0.0,
+        "niah_multikey_3": 20.0,
+        "niah_multiquery": 0.0,
+        "niah_multivalue": 5.0,
+        "niah_single_1": 20.0,
+        "niah_single_2": 0.0,
+        "niah_single_3": 0.0,
+        "qa_1": 60.0,
+        "qa_2": 40.0,
+        "vt": 32.0
+       },
+       "overall": 24.8462,
+       "median_prefill_tok_s": 804.47,
+       "median_decode_tok_s": 10.18,
+       "median_resident_bytes": 327286784
+      },
+      "stream@32768": {
+       "arm": "stream",
+       "length": 32768,
+       "n": 65,
+       "errors": 0,
+       "per_task": {
+        "cwe": 30.0,
+        "fwe": 66.6667,
+        "niah_multikey_1": 20.0,
+        "niah_multikey_2": 0.0,
+        "niah_multikey_3": 20.0,
+        "niah_multiquery": 0.0,
+        "niah_multivalue": 5.0,
+        "niah_single_1": 0.0,
+        "niah_single_2": 0.0,
+        "niah_single_3": 0.0,
+        "qa_1": 20.0,
+        "qa_2": 40.0,
+        "vt": 28.0
+       },
+       "overall": 17.6667,
+       "median_prefill_tok_s": 796.56,
+       "median_decode_tok_s": 10.18,
+       "median_resident_bytes": 327286784
+      }
+     }
+    },
+    "files": {
+     "full.jsonl": 213132,
+     "full.jsonl.summary.json": 2145,
+     "full.log": 23294,
+     "sgf.jsonl": 213774,
+     "sgf.jsonl.summary.json": 1051,
+     "sgf.log": 4684,
+     "sgf_nb.log": 3457,
+     "sgf_orb.jsonl": 1012493,
+     "sgf_orb.jsonl.summary.json": 2106,
+     "sgf_orb.log": 22698,
+     "stream.jsonl": 233458,
+     "stream.jsonl.summary.json": 2115,
+     "stream.log": 23700
+    }
+   },
+   "status": "ok",
+   "seconds": 0.0
+  }
+ },
+ "flags": {},
+ "plan": {
+  "stages": [
+   "ruler"
+  ],
+  "ruler_jobs": [
+   {
+    "lane": "a",
+    "arm": "sgf_orb",
+    "devices": "cuda:0",
+    "lengths": "4096,8192,16384,32768",
+    "n": 5
+   },
+   {
+    "lane": "a",
+    "arm": "sgf_orb",
+    "devices": "cuda:0",
+    "lengths": "65536,131072",
+    "n": 2
+   },
+   {
+    "lane": "b",
+    "arm": "full",
+    "devices": "cuda:1",
+    "lengths": "4096,8192,16384,32768",
+    "n": 5
+   },
+   {
+    "lane": "b",
+    "arm": "stream",
+    "devices": "cuda:1",
+    "lengths": "4096,8192,16384,32768",
+    "n": 5
+   },
+   {
+    "lane": "b",
+    "arm": "sgf",
+    "devices": "cuda:1",
+    "lengths": "4096,16384",
+    "n": 2
+   }
+  ],
+  "budget_h": 9.5,
+  "G": 1024,
+  "W": 512,
+  "B": 256,
+  "S": 4096
+ },
+ "updated_s": 33131.4,
+ "finished_s": 33131.4
+}

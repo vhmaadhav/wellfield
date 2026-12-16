@@ -1,0 +1,23 @@
+[19:06:41 +    0.0s] sgf_nb start: budget=1.0 h, out=/kaggle/working/out, stages=['ruler']
+[19:06:41 +    0.3s] env: {"python": "3.13.16", "torch": "2.11.0+cu130", "cuda": "13.0", "gpus": ["Tesla T4 14.6 GiB", "Tesla T4 14.6 GiB"], "disk_free_gb": {"/tmp": 2698.4, "/kaggle/working": 20.9}, "transformers": "5.20.2", "accelerate": "1.15.0", "tokenizers": "0.23.3", "huggingface_hub": "1.33.0"}
+[19:06:41 +    0.3s] src: ['sgf/__init__.py', 'sgf/caches.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/report.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py']
+[19:07:20 +   38.7s] downloaded Nanbeige/Nanbeige4.3-3B -> /tmp/nb43: 8.36 GB
+[19:08:45 +  124.2s] data L=4096 n=1 (13 tasks): 76 s
+[19:08:49 +  127.8s] data L=16384 n=1 (4 tasks): 4 s
+[19:08:49 +  127.8s] launch sgf_orb: budget 0.63 h, devices cuda:0
+[19:08:49 +  127.8s] launch sgf_orb_1: budget 0.63 h, devices cuda:1
+[19:10:49 +  247.4s] done sgf_orb_1: rc=0 in 119.6 s
+[19:10:49 +  247.4s] launch sgf_orb_3: budget 0.60 h, devices cuda:1
+[19:11:40 +  299.3s] done sgf_orb: rc=0 in 171.4 s
+[19:11:40 +  299.3s] launch sgf_orb_2: budget 0.58 h, devices cuda:0
+[19:12:50 +  368.8s] done sgf_orb_3: rc=0 in 121.3 s
+[19:13:26 +  404.8s] done sgf_orb_2: rc=0 in 105.6 s
+[19:13:26 +  404.8s] == sgf_orb.jsonl.summary.json
+[19:13:26 +  404.8s]   sgf_orb@4096: n=7 errors=0 overall=100.0 prefill_tok_s=523.03 decode_tok_s=7.28 resident_bytes=396492800
+[19:13:26 +  404.8s] == sgf_orb_1.jsonl.summary.json
+[19:13:26 +  404.8s]   sgf_orb@4096: n=6 errors=0 overall=91.6667 prefill_tok_s=517.515 decode_tok_s=7.26 resident_bytes=396492800
+[19:13:26 +  404.8s] == sgf_orb_2.jsonl.summary.json
+[19:13:26 +  404.8s]   sgf_orb@16384: n=2 errors=0 overall=100.0 prefill_tok_s=450.94 decode_tok_s=6.89 resident_bytes=396492800
+[19:13:26 +  404.8s] == sgf_orb_3.jsonl.summary.json
+[19:13:26 +  404.8s]   sgf_orb@16384: n=2 errors=0 overall=100.0 prefill_tok_s=442.37 decode_tok_s=5.81 resident_bytes=396492800
+[19:13:26 +  404.8s] out files: {"sgf_nb.log": 1947, "sgf_orb.jsonl": 28057, "sgf_orb.jsonl.summary.json": 427, "sgf_orb.log": 849, "sgf_orb_1.jsonl": 23611, "sgf_orb_1.jsonl.summary.json": 347, "sgf_orb_1.log": 699, "sgf_orb_2.jsonl": 8382, "sgf_orb_2.jsonl.summary.json": 275, "sgf_orb_2.log": 364, "sgf_orb_3.jsonl": 8660, "sgf_orb_3.jsonl.summary.json": 279, "sgf_orb_3.log": 366}

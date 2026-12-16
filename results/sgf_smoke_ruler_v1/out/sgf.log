@@ -1,0 +1,28 @@
+[17:19:56] arm=sgf devices=('cuda:1',) dtype=fp16 anchor_len=24 sinks=2955 stops=[166101, 166102] overhead=35
+[17:20:21] sgf L=4096 niah_single_1 #0 score=0.0 prefill=383.23 tok/s decode=8.84 tok/s
+[17:20:47] sgf L=4096 niah_single_2 #0 score=0.0 prefill=349.36 tok/s decode=8.76 tok/s
+[17:21:14] sgf L=4096 niah_single_3 #0 score=0.0 prefill=347.13 tok/s decode=8.6 tok/s
+[17:21:41] sgf L=4096 niah_multikey_1 #0 score=0.0 prefill=343.6 tok/s decode=8.42 tok/s
+[17:22:06] sgf L=4096 niah_multikey_2 #0 score=0.0 prefill=393.02 tok/s decode=8.54 tok/s
+[17:22:31] sgf L=4096 niah_multikey_3 #0 score=0.0 prefill=403.59 tok/s decode=8.54 tok/s
+[17:22:54] sgf L=4096 niah_multivalue #0 score=25.0 prefill=411.93 tok/s decode=8.47 tok/s
+[17:23:21] sgf L=4096 niah_multiquery #0 score=0.0 prefill=344.18 tok/s decode=8.48 tok/s
+[17:23:34] sgf L=4096 vt #0 score=100.0 prefill=446.74 tok/s decode=8.84 tok/s
+[17:23:58] sgf L=4096 cwe #0 score=100.0 prefill=409.87 tok/s decode=8.53 tok/s
+[17:24:10] sgf L=4096 fwe #0 score=100.0 prefill=469.31 tok/s decode=8.49 tok/s
+[17:24:15] sgf L=4096 qa_1 #0 score=100.0 prefill=582.02 tok/s decode=8.63 tok/s
+[17:24:26] sgf L=4096 qa_2 #0 score=100.0 prefill=422.11 tok/s decode=8.23 tok/s
+[17:25:46] sgf L=16384 niah_single_1 #0 score=0.0 prefill=255.38 tok/s decode=7.85 tok/s
+[17:28:05] sgf L=16384 niah_single_2 #0 score=0.0 prefill=133.18 tok/s decode=7.79 tok/s
+[17:30:17] sgf L=16384 niah_single_3 #0 score=0.0 prefill=135.05 tok/s decode=7.82 tok/s
+[17:32:36] sgf L=16384 niah_multikey_1 #0 score=0.0 prefill=133.01 tok/s decode=7.79 tok/s
+[17:34:18] sgf L=16384 niah_multikey_2 #0 score=0.0 prefill=190.77 tok/s decode=7.88 tok/s
+[17:35:57] sgf L=16384 niah_multikey_3 #0 score=0.0 prefill=194.81 tok/s decode=7.77 tok/s
+[17:38:15] sgf L=16384 niah_multivalue #0 score=0.0 prefill=133.63 tok/s decode=7.74 tok/s
+[17:40:34] sgf L=16384 niah_multiquery #0 score=0.0 prefill=133.75 tok/s decode=7.71 tok/s
+[17:41:44] sgf L=16384 vt #0 score=0.0 prefill=244.79 tok/s decode=7.96 tok/s
+[17:43:46] sgf L=16384 cwe #0 score=100.0 prefill=151.81 tok/s decode=8.0 tok/s
+[17:44:50] sgf L=16384 fwe #0 score=66.66666666666667 prefill=261.99 tok/s decode=7.76 tok/s
+[17:46:49] sgf L=16384 qa_1 #0 score=100.0 prefill=136.07 tok/s decode=7.65 tok/s
+[17:48:37] sgf L=16384 qa_2 #0 score=100.0 prefill=152.58 tok/s decode=7.96 tok/s
+[17:48:37] summary -> /kaggle/working/out/sgf.jsonl.summary.json

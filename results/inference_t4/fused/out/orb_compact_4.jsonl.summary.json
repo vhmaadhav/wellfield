@@ -1,0 +1,17 @@
+{
+ "orb_compact@131072": {
+  "arm": "orb_compact",
+  "length": 131072,
+  "n": 3,
+  "errors": 0,
+  "per_task": {
+   "niah_multivalue": 100.0,
+   "niah_single_2": 100.0,
+   "vt": 100.0
+  },
+  "overall": 100.0,
+  "median_prefill_tok_s": 468.92,
+  "median_decode_tok_s": 14.44,
+  "median_resident_bytes": 135708672
+ }
+}

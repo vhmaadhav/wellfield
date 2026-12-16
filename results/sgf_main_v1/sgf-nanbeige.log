@@ -1,0 +1,49 @@
+[{"stream_name":"stdout","time":8.062365437,"data":"[18:19:02 +    0.0s] sgf_nb start: budget=9.5 h, out=/kaggle/working/out, stages=['ruler']\n"}
+,{"stream_name":"stdout","time":8.344296326,"data":"[18:19:02 +    0.3s] env: {\"python\": \"3.13.16\", \"torch\": \"2.11.0+cu130\", \"cuda\": \"13.0\", \"gpus\": [\"Tesla T4 14.6 GiB\", \"Tesla T4 14.6 GiB\"], \"disk_free_gb\": {\"/tmp\": 2698.4, \"/kaggle/working\": 20.9}, \"transformers\": \"5.20.2\", \"accelerate\": \"1.15.0\", \"tokenizers\": \"0.23.3\", \"huggingface_hub\": \"1.33.0\"}\n"}
+,{"stream_name":"stdout","time":8.375783947,"data":"[18:19:02 +    0.3s] src: ['sgf/__init__.py', 'sgf/caches.py', 'sgf/nb_model.py', 'sgf/orbital.py', 'sgf/report.py', 'sgf/ruler_gen.py', 'sgf/run_ruler.py']\n"}
+,{"stream_name":"stderr","time":12.296995171,"data":"\rFetching 12 files:   0%|          | 0/12 [00:00\u003c?, ?it/s]Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.\n"}
+,{"stream_name":"stderr","time":68.808229001,"data":"\rFetching 12 files:  17%|█▋        | 2/12 [00:00\u003c00:00, 17.17it/s]\rFetching 12 files:  75%|███████▌  | 9/12 [00:00\u003c00:00, 17.54it/s]\rFetching 12 files:  83%|████████▎ | 10/12 [00:20\u003c00:00, 17.54it/s]\rFetching 12 files:  92%|█████████▏| 11/12 [00:31\u003c00:03,  3.99s/it]\rFetching 12 files: 100%|██████████| 12/12 [00:56\u003c00:00,  7.21s/it]\rFetching 12 files: 100%|██████████| 12/12 [00:56\u003c00:00,  4.72s/it]\n"}
+,{"stream_name":"stdout","time":68.809434495,"data":"[18:20:03 +   60.7s] downloaded Nanbeige/Nanbeige4.3-3B -\u003e /tmp/nb43: 8.36 GB\n"}
+,{"stream_name":"stderr","time":99.433623796,"data":"download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json (download failed: http://curtis.ml.cmu.edu/datasets/hotpot/hotpot_dev_distractor_v1.json: \u003curlopen error [Errno -2] Name or service not known\u003e)\n"}
+,{"stream_name":"stdout","time":131.102506737,"data":"[18:21:05 +  123.0s] data L=4096 n=2: 62 s\n"}
+,{"stream_name":"stdout","time":134.072368971,"data":"[18:21:08 +  126.0s] data L=4096 n=5: 3 s\n"}
+,{"stream_name":"stdout","time":138.882622764,"data":"[18:21:13 +  130.8s] data L=8192 n=5: 5 s\n"}
+,{"stream_name":"stdout","time":146.1981323,"data":"[18:21:20 +  138.1s] data L=16384 n=2: 7 s\n"}
+,{"stream_name":"stdout","time":155.279031114,"data":"[18:21:29 +  147.2s] data L=16384 n=5: 9 s\n"}
+,{"stream_name":"stdout","time":174.649814325,"data":"[18:21:49 +  166.6s] data L=32768 n=5: 19 s\n"}
+,{"stream_name":"stdout","time":209.639008713,"data":"[18:22:24 +  201.6s] data L=65536 n=2: 35 s\n"}
+,{"stream_name":"stdout","time":291.396875596,"data":"[18:23:45 +  283.3s] data L=131072 n=2: 82 s\n"}
+,{"stream_name":"stdout","time":291.39919377,"data":"[18:23:45 +  283.3s] launch sgf_orb: budget 9.09 h, devices cuda:0[18:23:45 +  283.3s] launch full: budget 9.09 h, devices cuda:1\n"}
+,{"stream_name":"stdout","time":291.399213665,"data":"\n"}
+,{"stream_name":"stdout","time":12085.31587655,"data":"[21:40:19 +12077.3s] done full: rc=0 in 11793.9 s\n"}
+,{"stream_name":"stdout","time":12085.317597374,"data":"[21:40:19 +12077.3s] launch stream: budget 5.81 h, devices cuda:1\n"}
+,{"stream_name":"stdout","time":19386.697119604,"data":"[23:42:01 +19378.6s] done stream: rc=0 in 7301.4 s\n"}
+,{"stream_name":"stdout","time":19386.698553621,"data":"[23:42:01 +19378.6s] launch sgf: budget 3.78 h, devices cuda:1\n"}
+,{"stream_name":"stdout","time":24296.759099675,"data":"[01:03:51 +24288.7s] done sgf: rc=0 in 4910.1 s\n"}
+,{"stream_name":"stdout","time":33139.496470182,"data":"[03:31:14 +33131.4s] done sgf_orb: rc=0 in 32848.1 s\n"}
+,{"stream_name":"stdout","time":33139.499023913,"data":"[03:31:14 +33131.4s] == full.jsonl.summary.json\n"}
+,{"stream_name":"stdout","time":33139.49918039,"data":"[03:31:14 +33131.4s]   full@4096: n=65 errors=0 overall=94.8718 prefill_tok_s=848.89 decode_tok_s=12.93 resident_bytes=728465408\n"}
+,{"stream_name":"stdout","time":33139.499244162,"data":"[03:31:14 +33131.4s]   full@8192: n=65 errors=0 overall=90.2051 prefill_tok_s=696.04 decode_tok_s=11.26 resident_bytes=1463959552\n"}
+,{"stream_name":"stdout","time":33139.499382557,"data":"[03:31:14 +33131.4s]   full@16384: n=65 errors=0 overall=91.7692 prefill_tok_s=516.18 decode_tok_s=9.1 resident_bytes=2938732544\n"}
+,{"stream_name":"stdout","time":33139.499460549,"data":"[03:31:14 +33131.4s]   full@32768: n=65 errors=0 overall=88.9487 prefill_tok_s=332.99 decode_tok_s=6.64 resident_bytes=5887918080\n"}
+,{"stream_name":"stdout","time":33139.499690757,"data":"[03:31:14 +33131.4s] == sgf.jsonl.summary.json\n"}
+,{"stream_name":"stdout","time":33139.500836669,"data":"[03:31:14 +33131.4s]   sgf@4096: n=26 errors=0 overall=59.6154 prefill_tok_s=165.43 decode_tok_s=8.975 resident_bytes=396492800\n"}
+,{"stream_name":"stdout","time":33139.500852713,"data":"[03:31:14 +33131.4s]   sgf@16384: n=26 errors=0 overall=32.4359 prefill_tok_s=111.335 decode_tok_s=7.46 resident_bytes=396492800\n"}
+,{"stream_name":"stdout","time":33139.500858425,"data":"[03:31:14 +33131.4s] == sgf_orb.jsonl.summary.json\n"}
+,{"stream_name":"stdout","time":33139.50086301,"data":"[03:31:14 +33131.4s]   sgf_orb@4096: n=65 errors=0 overall=91.0256 prefill_tok_s=165.28 decode_tok_s=8.05 resident_bytes=396492800\n"}
+,{"stream_name":"stdout","time":33139.50086826,"data":"[03:31:14 +33131.4s]   sgf_orb@8192: n=65 errors=0 overall=82.3077 prefill_tok_s=126.49 decode_tok_s=6.79 resident_bytes=396492800\n"}
+,{"stream_name":"stdout","time":33139.500872787,"data":"[03:31:14 +33131.4s]   sgf_orb@16384: n=65 errors=0 overall=84.2564 prefill_tok_s=111.5 decode_tok_s=6.79 resident_bytes=396492800\n"}
+,{"stream_name":"stdout","time":33139.50087776,"data":"[03:31:14 +33131.4s]   sgf_orb@32768: n=50 errors=0 overall=82.1 prefill_tok_s=103.405 decode_tok_s=6.905 resident_bytes=396492800\n"}
+,{"stream_name":"stdout","time":33139.500882209,"data":"[03:31:14 +33131.4s] == stream.jsonl.summary.json\n"}
+,{"stream_name":"stdout","time":33139.500886165,"data":"[03:31:14 +33131.4s]   stream@4096: n=65 errors=0 overall=51.9231 prefill_tok_s=851.0 decode_tok_s=10.19 resident_bytes=327286784\n"}
+,{"stream_name":"stdout","time":33139.500890473,"data":"[03:31:14 +33131.4s]   stream@8192: n=65 errors=0 overall=42.1026 prefill_tok_s=819.45 decode_tok_s=10.18 resident_bytes=327286784\n"}
+,{"stream_name":"stdout","time":33139.500894616,"data":"[03:31:14 +33131.4s]   stream@16384: n=65 errors=0 overall=24.8462 prefill_tok_s=804.47 decode_tok_s=10.18 resident_bytes=327286784\n"}
+,{"stream_name":"stdout","time":33139.500898744,"data":"[03:31:14 +33131.4s]   stream@32768: n=65 errors=0 overall=17.6667 prefill_tok_s=796.56 decode_tok_s=10.18 resident_bytes=327286784\n"}
+,{"stream_name":"stdout","time":33139.500903547,"data":"[03:31:14 +33131.4s] out files: {\"full.jsonl\": 213132, \"full.jsonl.summary.json\": 2145, \"full.log\": 23294, \"sgf.jsonl\": 213774, \"sgf.jsonl.summary.json\": 1051, \"sgf.log\": 4684, \"sgf_nb.log\": 3457, \"sgf_orb.jsonl\": 1012493, \"sgf_orb.jsonl.summary.json\": 2106, \"sgf_orb.log\": 22698, \"stream.jsonl\": 233458, \"stream.jsonl.summary.json\": 2115, \"stream.log\": 23700}\n"}
+,{"stream_name":"stderr","time":33141.87028302,"data":"/usr/local/lib/python3.13/dist-packages/mistune.py:435: SyntaxWarning: invalid escape sequence '\\|'\n"}
+,{"stream_name":"stderr","time":33141.870307776,"data":"  cells[i][c] = re.sub('\\\\\\\\\\|', '|', cell)\n"}
+,{"stream_name":"stderr","time":33142.094905286,"data":"/usr/local/lib/python3.13/dist-packages/nbconvert/filters/filter_links.py:36: SyntaxWarning: invalid escape sequence '\\_'\n"}
+,{"stream_name":"stderr","time":33142.094942644,"data":"  text = re.sub(r'_', '\\_', text) # Escape underscores in display text\n"}
+,{"stream_name":"stderr","time":33142.851376076,"data":"[NbConvertApp] Converting notebook __script__.ipynb to html\n"}
+,{"stream_name":"stderr","time":33143.854041914,"data":"[NbConvertApp] Writing 427379 bytes to __results__.html\n"}
+]

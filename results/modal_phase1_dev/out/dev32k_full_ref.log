@@ -1,0 +1,16 @@
+[21:35:48] SGF CUDA kernels=[True, True] setup=2.99s
+[21:35:48] arm=full devices=('cuda:0', 'cuda:1') tp2=False quant=none fast=True ward_fp16=False merge_cuda=False graph=False recall_v2=False recall_cap=None well_cap=None rec_boost=0.0 dtype=fp16 anchor_len=24 sinks=0 stops=[166101, 166102] overhead=35
+[21:36:55] full L=32768 niah_single_1 #0 score=100.0 prefill=612.19 tok/s decode=7.51 tok/s
+[21:38:03] full L=32768 niah_single_2 #0 score=100.0 prefill=613.38 tok/s decode=7.51 tok/s
+[21:39:13] full L=32768 niah_single_3 #0 score=100.0 prefill=613.22 tok/s decode=7.56 tok/s
+[21:40:23] full L=32768 niah_multikey_1 #0 score=100.0 prefill=610.62 tok/s decode=7.5 tok/s
+[21:41:26] full L=32768 niah_multikey_2 #0 score=100.0 prefill=615.47 tok/s decode=7.57 tok/s
+[21:42:31] full L=32768 niah_multikey_3 #0 score=100.0 prefill=639.54 tok/s decode=7.85 tok/s
+[21:43:41] full L=32768 niah_multivalue #0 score=75.0 prefill=608.86 tok/s decode=7.55 tok/s
+[21:44:50] full L=32768 niah_multiquery #0 score=100.0 prefill=616.21 tok/s decode=7.65 tok/s
+[21:45:48] full L=32768 vt #0 score=100.0 prefill=607.35 tok/s decode=7.74 tok/s
+[21:46:58] full L=32768 cwe #0 score=100.0 prefill=608.75 tok/s decode=7.56 tok/s
+[21:47:53] full L=32768 fwe #0 score=100.0 prefill=637.54 tok/s decode=7.94 tok/s
+[21:48:47] full L=32768 qa_1 #0 score=100.0 prefill=609.67 tok/s decode=7.3 tok/s
+[21:49:41] full L=32768 qa_2 #0 score=100.0 prefill=628.88 tok/s decode=7.93 tok/s
+[21:49:41] summary -> /vol/runs/modal_phase1_dev/out/dev32k_full_ref.jsonl.summary.json
